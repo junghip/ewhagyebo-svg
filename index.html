@@ -54,16 +54,13 @@ body{display:flex;align-items:center;justify-content:center}
 .i{display:inline-block;vertical-align:middle;flex:none}
 
 .topbar{height:64px;display:flex;align-items:center;padding:0 16px}
-.logo{display:flex;align-items:center;gap:6px;font-size:19px;font-weight:600}
-.logo .dots{position:relative;width:22px;height:14px}
-.logo .dots:before,.logo .dots:after{content:"";position:absolute;top:0;width:14px;height:14px;border-radius:50%}
-.logo .dots:before{left:0;background:#3E9C78}.logo .dots:after{left:8px;background:var(--gd)}
-.topbar .icons{margin-left:auto;display:flex;gap:10px;position:relative}
-.topbar .icons .red{position:absolute;left:43px;top:0;width:7px;height:7px;border-radius:50%;background:#E5484D}
+.logo{display:flex;align-items:center;gap:8px;font-size:20px;font-weight:600;color:#111;letter-spacing:-.3px}
+.topbar .icons{margin-left:auto;display:flex;gap:14px;position:relative;color:#1A1A1A}
+.topbar .icons .red{position:absolute;left:53px;top:1px;width:6px;height:6px;border-radius:50%;background:#E5484D}
 .board{margin:0 16px;height:42px;border:1px solid var(--border);border-radius:10px;display:flex;align-items:center;justify-content:space-between;padding:0 14px 0 20px;font-size:14px;color:#333}
 .title{padding:26px 16px 0}
-.title h2{margin:0;font-size:24px;font-weight:600;color:#333;letter-spacing:-.3px}
-.title p{margin:6px 0 0;font-size:12px;color:var(--sub)}
+.title h2{margin:0;font-size:25px;font-weight:600;color:#333;letter-spacing:-.4px}
+.title p{margin:12px 0 0;font-size:14px;color:#8E949A;letter-spacing:-.2px}
 .notice{margin:12px 16px 0;height:38px;border-radius:8px;background:#F6F7F6;display:flex;align-items:center;gap:8px;padding:0 14px;font-size:13px;color:#333}
 
 .srow{display:flex;gap:6px;padding:16px 16px 0}
@@ -117,10 +114,11 @@ body{display:flex;align-items:center;justify-content:center}
 
 .fab{position:absolute;right:18px;bottom:calc(84px + var(--sbot));width:56px;height:56px;border-radius:28px;background:#1E9E7A;color:#fff;display:grid;place-items:center;box-shadow:0 3px 8px rgba(0,0,0,.18);transition:bottom .3s cubic-bezier(.2,.8,.2,1);z-index:3}
 .fab.up{bottom:calc(148px + var(--sbot))}
-.tabbar{position:absolute;left:0;right:0;bottom:0;height:calc(68px + var(--sbot));padding-bottom:var(--sbot);background:#fff;border-top:1px solid var(--line);display:flex;z-index:4}
-.tabbar div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;padding-top:11px;font-size:11px;color:var(--sub)}
-.tabbar div .i{color:#9A9A9A}
-.tabbar div.on{color:var(--g);font-weight:600}.tabbar div.on .i{color:var(--g)}
+.tabbar{position:absolute;left:0;right:0;bottom:0;height:calc(68px + var(--sbot));padding-bottom:var(--sbot);background:#fff;border-top:1px solid #EEEFF0;display:flex;z-index:4}
+.tabbar button{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px;padding-top:10px;font-size:12px;color:#8E949A;letter-spacing:-.2px}
+.tabbar button svg{color:#A6ACB1;transition:color .2s,transform .2s}
+.tabbar button.on{color:#00A37A;font-weight:500}.tabbar button.on svg{color:#00A37A}
+.tabbar button:active svg{transform:scale(.9)}
 
 /* empty */
 .empty{text-align:center;padding:48px 28px 0}
@@ -179,18 +177,60 @@ body{display:flex;align-items:center;justify-content:center}
 .txt{display:flex;align-items:center;gap:10px;margin:0 16px;height:48px;font-size:14px;color:#444;width:calc(100% - 32px);text-align:left}
 
 /* timetable */
-.ttnav{display:flex;align-items:center;gap:8px;height:56px;padding:0 12px;border-bottom:1px solid var(--line)}
-.ttnav h3{margin:0;font-size:18px;font-weight:600}
-.ttnav span{font-size:12px;color:var(--sub);margin-left:4px}
-.ttgrid{position:relative;margin:14px 16px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;height:432px}
-.ttgrid .hd{display:grid;grid-template-columns:28px repeat(5,1fr);height:28px;border-bottom:1px solid var(--line);font-size:12px;color:var(--sub);text-align:center;line-height:28px}
-.ttgrid .hr{position:absolute;left:0;right:0;border-top:1px solid #F0F1F0;font-size:10px;color:var(--mute);padding:2px 0 0 8px}
-.ttgrid .vl{position:absolute;top:0;bottom:0;border-left:1px solid #F0F1F0}
-.blk{position:absolute;border-radius:6px;background:var(--gl);border-left:3px solid var(--g);padding:5px 6px;font-size:11px;line-height:14px;font-weight:600;color:var(--gd);overflow:hidden}
-.blk small{display:block;font-weight:400;color:var(--sub)}
+/* 홈 */
+.banner{margin:14px 16px 0;padding:8px;border:1px solid #EEEEE6;border-radius:12px;background:#F7F6EC}
+.paper{position:relative;height:66px;border:1.5px solid #8F8F84;background-color:#F4F3E7;
+  background-image:repeating-linear-gradient(90deg,transparent 0 21px,#B4B3A6 21px 22px),repeating-linear-gradient(0deg,transparent 0 21px,#B4B3A6 21px 22px)}
+.btag{position:absolute;left:7px;top:6px;display:flex;align-items:center;gap:3px;background:#fff;padding:3px 6px 3px 4px;border-radius:2px;font-size:11px;font-weight:600;color:#1E4D33;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.bcard{position:absolute;left:50%;top:5px;width:124px;height:54px;margin-left:-58px}
+.bback{position:absolute;left:-18px;top:12px;width:116px;height:50px;background:#1F5C3D;transform:rotate(-1.5deg)}
+.bfront{position:absolute;inset:0;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.18);padding:4px 10px}
+.bfront small{display:block;font-size:6px;font-weight:600;color:#1F5C3D}
+.bfront b{display:block;font-size:15px;line-height:17px;font-weight:600;color:#1F6B3A;margin-left:12px;text-decoration:underline;text-decoration-color:#E0403A;text-decoration-thickness:1.5px;text-underline-offset:2px}
+.bfront b.b2{text-decoration:none;text-align:right;margin:0}
+.bpin{position:absolute;right:-6px;top:-7px}
+.bdate{position:absolute;right:8px;bottom:4px;font-size:10px;font-weight:500;color:#333;background:#F4F3E7;padding:0 2px}
+.tip{margin:14px 16px 0;height:42px;border:1px solid #EDEEF0;border-radius:8px;background:#F8F9FA;display:flex;align-items:center;gap:10px;padding:0 16px;font-size:15px;color:#333;letter-spacing:-.3px}
+.sect{padding:40px 16px 0}
+.sect h2{margin:0;font-size:22px;font-weight:600;color:#333;letter-spacing:-.4px}
+.sect p{margin:14px 0 0;font-size:14px;color:#8E949A}
+.issues{margin:22px 16px 24px;border:1px solid #EDEEF0;border-radius:12px;overflow:hidden}
+.issue{display:block;width:100%;text-align:left;padding:18px 20px 18px;border-bottom:1px solid #EDEEF0;animation:fadeUp .35s both}
+.issue:last-child{border-bottom:0}
+.issue:nth-child(2){animation-delay:.06s}.issue:nth-child(3){animation-delay:.12s}
+.issue .h{display:flex;align-items:center;gap:8px}
+.issue .h b{font-size:15px;font-weight:500;color:#222;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.3px}
+.issue .tag{flex:none;height:24px;padding:0 7px;border-radius:4px;background:#E6F7F0;color:#00A37A;font-size:12px;font-weight:500;display:flex;align-items:center}
+.issue .pv{margin-top:10px;font-size:15px;color:#333;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.3px}
+.issue .mt{margin-top:10px;display:flex;align-items:center;gap:6px;font-size:13px;color:#A6ACB1}
+.issue .mt .cm{color:#00A37A;display:flex;align-items:center;gap:4px}
+.issue .mt span{display:flex;align-items:center;gap:4px}
+.issue .mt i{font-style:normal;color:#D5D8DB;margin:0 2px}
+
+/* 시간표 */
+.sem{display:flex;align-items:center;padding:30px 16px 0 14px}
+.sem button{padding:4px;color:#222}
+.sem h3{margin:0 10px;font-size:21px;font-weight:600;color:#333;letter-spacing:-.3px}
+.sem .add{margin-left:auto;font-size:15px;font-weight:500;color:#00A37A;padding:0}
+.ttcard{margin:20px 16px 0;border:1px solid #EDEEF0;border-radius:10px;padding:16px 16px;display:grid;grid-template-columns:100px 1fr auto;row-gap:14px;font-size:15px;align-items:center}
+.ttcard .k{color:#A6ACB1}.ttcard .v{color:#222}
+.ttcard .lk{display:flex;gap:14px;color:#777;grid-column:3;grid-row:1}
+.ttcard .k{grid-column:1}.ttcard .v{grid-column:2}
+.ttcard .lk span{display:flex;align-items:center;gap:6px}
+.ttbtns{display:flex;gap:6px;margin:20px 16px 0}
+.ttbtns button{flex:1;height:42px;border-radius:8px;font-size:15px;letter-spacing:-.2px}
+.ttbtns .p{background:#00A67E;color:#fff;font-weight:500}
+.ttbtns .s{background:#F8F9FA;color:#333;border:1px solid #F1F2F4}
+.tt{margin:20px 16px 0;border:1px solid #E7E9EB;border-right:0;position:relative}
+.tt .row{display:grid;grid-template-columns:34px repeat(7,1fr)}
+.tt .row>div{border-right:1px solid #E7E9EB;border-bottom:1px solid #E7E9EB}
+.tt .hd>div{height:28px;font-size:15px;color:#333;display:flex;align-items:center;justify-content:center}
+.tt .hr>div{height:56px}
+.tt .hr>div:first-child{font-size:15px;color:#333;padding:14px 0 0 5px}
+.tt .blk{position:absolute;padding:9px 4px 0;background:#A9F0D5;overflow:hidden;font-size:14px;font-weight:600;color:#111;line-height:18px}
+.tt .blk small{display:block;margin-top:6px;font-size:12px;font-weight:400;color:#333}
 .blk.grow{animation:grow .45s cubic-bezier(.2,.8,.2,1) both;transform-origin:top}
-.ttinfo{margin:14px 16px 0;padding:12px 14px;border-radius:10px;background:var(--gl);color:var(--gd);font-size:13px;font-weight:500;display:flex;gap:8px;align-items:center}
-.ttadd{margin:12px 16px 0;width:calc(100% - 32px)}
+.ttnote{margin:12px 16px 24px;font-size:12px;color:#8E949A}
 
 /* transitions */
 .fx-push{animation:pushIn .34s cubic-bezier(.2,.8,.2,1) both}
@@ -248,6 +288,14 @@ horn:'<path d="M3 10v4h3l8 5V5L6 10z"/>',
 user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',
 plus:'<path d="M12 5v14M5 12h14"/>',
 };
+const F={
+home:'<path d="M3.4 10.3 12 3.2l8.6 7.1V20a1 1 0 0 1-1 1H15v-5.6a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1V21H4.4a1 1 0 0 1-1-1z"/>',
+cap:'<path d="M12 4 1.5 9 12 14.2 20.5 10v5.5H22V9z"/><path d="M5.5 12.7v3.4c0 .5.3 1 .8 1.3 1.6.9 3.6 1.5 5.7 1.5s4.1-.6 5.7-1.5c.5-.3.8-.8.8-1.3v-3.4L12 16z"/>',
+doc:'<path fill-rule="evenodd" d="M6 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm2.5 5h7v1.7h-7zm0 3.6h7v1.7h-7zm0 3.6H13v1.7H8.5z"/>',
+horn:'<path d="M2.5 10a1 1 0 0 1 1-1h3.2L19 4v15.6L6.7 14.6H3.5a1 1 0 0 1-1-1z"/><path d="M7.2 15.6h3.4l.9 4.2a.8.8 0 0 1-.8 1H9a.8.8 0 0 1-.8-.6z"/>',
+user:'<circle cx="12" cy="7.4" r="4.4"/><path d="M3.2 20.3c0-3.9 3.9-6.3 8.8-6.3s8.8 2.4 8.8 6.3v.7H3.2z"/>'};
+const icf=(n,s=26)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="currentColor">${F[n]}</svg>`;
+const logoSvg=(s=30)=>`<svg width="${s}" height="${s}" viewBox="0 0 30 30"><path d="M14.6 14.6C10 15 4.4 13.3 3.4 8.6 2.6 4.8 5.2 2.4 8.6 3c4.4.8 6.2 6.6 6 11.6z" fill="#2B8A57"/><path d="M15.4 14.6c.2-4.6 2.6-10.6 7.4-11.4 3.6-.6 5.6 2.2 4.6 5.6-1.2 4.2-7 6.2-12 5.8z" fill="#46B06F"/><path d="M14.6 15.4C14.4 20 12 26 7.2 26.8c-3.6.6-5.6-2.2-4.6-5.6 1.2-4.2 7-6.2 12-5.8z" fill="#7BC99A"/><path d="M15.4 15.4c4.6-.4 10.2 1.3 11.2 6 .8 3.8-1.8 6.2-5.2 5.6-4.4-.8-6.2-6.6-6-11.6z" fill="#1F6E45"/></svg>`;
 const ic=(n,s=20,sw=2)=>`<svg class="i" width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round">${P[n]}</svg>`;
 const heart=(on,cls='')=>`<svg class="i ${cls}" width="15" height="13" viewBox="-1 -1 16 14" fill="${on?'currentColor':'none'}" stroke="${on?'currentColor':'#9AA19E'}" stroke-width="1.4"><path d="M7 12 C2 8 0 6 0 3.6 C0 1.6 1.6 0 3.5 0 C5 0 6.2 1 7 2.2 C7.8 1 9 0 10.5 0 C12.4 0 14 1.6 14 3.6 C14 6 12 8 7 12 Z"/></svg>`;
 const mark=(on,cls='')=>`<svg class="i ${cls}" width="13" height="15" viewBox="0 0 12 14" fill="${on?'currentColor':'none'}" stroke="${on?'currentColor':'#9AA19E'}" stroke-width="1.4" stroke-linejoin="round"><path d="M1 1 H11 V13 L6 9.5 L1 13 Z"/></svg>`;
@@ -309,24 +357,29 @@ const SCREENS=[
   script:[['wait',1600],['tap','[data-act=toastMine]'],['wait',1900]],
   notes:['시간표 추가 완료 표시','실행취소 알림','내 과목 개수 갱신']},
  {row:2,t:'⑧ 내 과목 탭 (0개)',init:s=>(s.tab='mine',s),
-  script:[['wait',1200],['tap','.btnp[data-act=goTT]'],['wait',1000],['tap','[data-act=ttAdd]'],['wait',1300],['tap','[data-act=back]'],['wait',1800]],
+  script:[['wait',1200],['tap','.btnp[data-act=goTT]'],['wait',1000],['tap','.ttbtns .p'],['wait',1300],['tap','[data-act=nav][data-v=board]'],['wait',1800]],
   notes:['내 과목 빈 화면 안내','시간표로 이동','과목 검색해서 추가']},
  {row:2,t:'⑨ 내 과목 탭 (1개 이상)',init:s=>(s.tab='mine',s.mine=[COURSES[0]],s.chip=COURSES[0].n,s),
   script:[['wait',900],['tap','[data-act=chip][data-v=all]'],['wait',900],['tap','[data-act=chip][data-v="통합적사고와글쓰기"]'],['wait',900],['tap','[data-act=scrap]'],['wait',1100],['tap','[data-act=scrap]'],['wait',700],['tap','[data-act=addCourse]'],['wait',1500]],
   notes:['2줄 띠: 모두 / 과목 칩 / + 과목 추가','3줄: 공감·스크랩 토글, 수강년도순','시간표 바로가기 (1줄 오른쪽)']},
  {row:2,t:'⑩ 시간표 (기존 화면)',init:s=>(s.view='tt',s.tab='mine',s.ttFrom='list',s),
-  script:[['wait',1000],['tap','[data-act=ttAdd]'],['wait',1400],['tap','[data-act=back]'],['wait',1800]],
+  script:[['wait',1000],['tap','.ttbtns .p'],['wait',1400],['tap','[data-act=nav][data-v=board]'],['wait',1800]],
   notes:['시간표 등록 과목 = 내 과목 (연동)']},
 ];
 const ROWS=['필터 흐름','검색 → 시간표에 추가 흐름','내 과목 탭'];
 
 /* ---------- render pieces ---------- */
 const statusBar='<div style="height:var(--sb)"></div>';const _unusedStatus=`<div class="status"><span>9:41</span><span class="r"><svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#1E2420"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#1E2420"/><rect x="10" y="2" width="3" height="10" rx="1" fill="#1E2420"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#1E2420"/></svg><span class="bat"></span></span></div>`;
-const topbar=`<div class="topbar"><div class="logo"><span class="dots"></span>이화이언</div><div class="icons">${ic('search',22)}${ic('bell',22)}${ic('chat',22)}${ic('menu',22)}<span class="red"></span></div></div>`;
-const header=`${topbar}<div class="board">이화 계보 <span style="color:#888">${ic('chev',16)}</span></div>
+const topbar=`<div class="topbar"><div class="logo">${logoSvg(28)}이화이언</div><div class="icons">${ic('search',25,1.9)}${ic('bell',25,1.9)}${ic('chat',25,1.9)}${ic('menu',25,1.9)}<span class="red"></span></div></div>`;
+const selectBox=t=>`<div class="board">${t} <span style="color:#B5BABE">${ic('chev',16)}</span></div>`;
+const header=`${topbar}${selectBox('이화 계보')}
 <div class="title"><h2>이화 계보</h2><p>강의에 대한 족보를 확인해 보세요.</p></div>
 <div class="notice"><span style="color:#3E9C78">${ic('mega',18)}</span>이화이언 이화계보 게시판 정책</div>`;
-const tabbar=a=>`<div class="tabbar">${[['home','홈'],['cap','캠퍼스'],['doc','게시판'],['horn','공지사항'],['user','마이페이지']].map(([i,l],k)=>`<div class="${k===a?'on':''}">${ic(i,22)}${l}</div>`).join('')}</div>`;
+const tabbar=a=>`<div class="tabbar">${[['home','홈','home'],['cap','캠퍼스','tt'],['doc','게시판','board'],['horn','공지사항',''],['user','마이페이지','']].map(([i,l,v],k)=>`<button class="${k===a?'on':''}" data-act="nav" data-v="${v}">${icf(i)}${l}</button>`).join('')}</div>`;
+const ISSUES=[
+ {t:'중간 끝났는데 벌써 기말 범위 공지가…',tag:'비밀화원',p:'교수님이 오늘 수업 끝나고 기말 범위까지 미리 알려주셨는데 진짜…',c:6,v:21,ago:'12분 전'},
+ {t:'학관 앞 붕어빵 트럭 오늘 왔어요',tag:'비밀화원',p:'팥 3개 2천원이고 슈크림은 벌써 다 나갔대요',c:9,v:34,ago:'20분 전'},
+ {t:'졸업 프로젝트 팀원 구하는 법 공유해요',tag:'졸업화원',p:'포트폴리오 링크를 먼저 보내면 답장률이 확실히 올라가요',c:4,v:38,ago:'31분 전'}];
 const badge=([t,k])=>`<span class="badge ${k}">${t}</span>`;
 const card=c=>`<div class="card"><div class="badges">${c.b.map(badge).join('')}</div><div class="ct">${c.t}</div>${c.p?`<div class="cp">${esc(c.p)}</div>`:''}
 <div class="meta">${c.img?`<span class="mi">${ic('img',13)}${c.img}</span><i>|</i>`:''}<span>${ic('eye',13)}${c.v}</span><i>|</i><span>${c.ago}</span></div></div>`;
@@ -419,7 +472,8 @@ class Phone{
       case 'undo': s.mine=s.mine.filter(c=>c.n!==s.selected?.n); return this.hideToast();
       case 'toastMine': clearTimeout(this.toastT); s.toast=false; s.tab='mine'; s.chip=s.mine.length?s.mine[s.mine.length-1].n:'all'; s.selected=null; s.sort=null; fx.add('fade'); fx.add('cards'); break;
       case 'tab': if(s.tab===d.v) return; s.tab=d.v; s.sort=null; fx.add('cards'); fx.add('fadeBody'); break;
-      case 'goTT': s.view='tt'; fx.add('push'); break;
+      case 'goTT': s.view='tt'; fx.add('fade'); break;
+      case 'nav': { const to={home:'home',tt:'tt',board:'list'}[d.v]; if(!to||s.view===to) return; s.view=to; s.sheet=false; s.toast=false; fx.add('fade'); if(to==='list'&&s.mine.length&&s.tab==='mine'&&s.chip==='all') s.chip=s.mine[0].n; break; }
       case 'ttAdd': if(!s.mine.some(c=>c.n===COURSES[0].n)){ s.mine.push(COURSES[0]); fx.add('grow'); } break;
       case 'chip': s.chip=d.v; fx.add('cards'); break;
       case 'addCourse': s.view='search'; s.q=''; fx.add('push'); break;
@@ -508,23 +562,42 @@ class Phone{
       <label class="sin ${q?'has':''}"><span style="color:#444">${ic('search',18)}</span><input class="q-input" placeholder="과목명 또는 교수명" value="${esc(q)}" autocomplete="off"><span class="x" data-act="clearQ">${ic('x',14)}</span></label></div>
       <div class="scroll" style="top:calc(var(--sb) + 120px)"><div class="results">${this.searchResults()}</div></div>${tabbar(2)}`;
   }
+  homeView(){
+    const pin=`<svg class="bpin" width="22" height="24" viewBox="0 0 22 24"><path d="M9 13 3 22" stroke="#9A9A9A" stroke-width="1.6" stroke-linecap="round"/><circle cx="13" cy="8" r="6.5" fill="#E5302A"/><circle cx="11" cy="6" r="2" fill="#FF8A80"/></svg>`;
+    return `${statusBar}<div class="scroll">${topbar}${selectBox('바로가기')}
+      <div class="banner"><div class="paper"><span class="btag">${logoSvg(14)}이화이언</span>
+        <div class="bcard"><div class="bback"></div><div class="bfront"><small>제 1회</small><b>백일장</b><b class="b2">이벤트</b></div>${pin}</div>
+        <span class="bdate">2026.11.13–12.14</span></div></div>
+      <div class="tip"><span style="color:#555">${ic('horn',20,1.7)}</span><span style="font-size:17px">📒</span>알아두면 유용한 이화이언 이용 TIP</div>
+      <div class="sect"><h2>실시간 이슈글</h2><p>지금 공감을 얻고 있는 이슈글을 확인해 보세요.</p></div>
+      <div class="issues">${ISSUES.map(x=>`<button class="issue"><div class="h"><b>${esc(x.t)}</b><span class="tag">${x.tag}</span></div>
+        <div class="pv">${esc(x.p)}</div>
+        <div class="mt"><span class="cm"><svg width="20" height="18" viewBox="0 0 20 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M2 2h16v11H8l-6 4z"/></svg>${x.c}</span>
+        <span style="margin-left:8px">${ic('eye',18,1.5)}${x.v}</span><i>|</i><span>${x.ago}</span></div></button>`).join('')}</div>
+      <div style="height:20px"></div></div>${tabbar(0)}`;
+  }
   ttView(){
-    const s=this.s, has=s.mine.some(c=>c.n===COURSES[0].n), top=28, hh=50, days=['월','화','수','목','금'];
-    const col=i=>`calc(28px + (100% - 28px) * ${i} / 5 + 2px)`, w=`calc((100% - 28px) / 5 - 4px)`;
-    const blk=(day,start,dur,cls)=>`<div class="blk ${cls}" style="left:${col(day)};width:${w};top:${top+(start-9)*hh+2}px;height:${dur*hh-4}px">통합적사고와<br>글쓰기<small>김수경</small></div>`;
-    let g=`<div class="hd"><span></span>${days.map(d=>`<span>${d}</span>`).join('')}</div>`;
-    for(let h=9;h<=16;h++) g+=`<div class="hr" style="top:${top+(h-9)*hh}px">${h}</div>`;
-    for(let i=0;i<5;i++) g+=`<div class="vl" style="left:${col(i)}"></div>`;
-    if(has){ const c=this.fx.has('grow')?'grow':''; g+=blk(1,10.5,1.5,c)+blk(3,10.5,1.5,c); }
-    return `${statusBar}<div class="ttnav"><button data-act="back">${ic('back',22)}</button><h3>시간표</h3><span>캠퍼스 › 시간표</span></div>
-      <div class="scroll" style="top:calc(var(--sb) + 56px)"><div class="ttgrid">${g}</div>
-      <div class="ttinfo">${ic('check',16,2.4)}여기에 등록한 과목 = 내 과목 (${s.mine.length}개)</div>
-      ${has?'':`<button class="btnp ttadd" data-act="ttAdd">${ic('plus',18)}수업 추가</button>`}</div>${tabbar(1)}`;
+    const s=this.s, days=['월','화','수','목','금','토','일'], H0=8, H1=18, hh=56, top=29;
+    const credits=(s.mine.length*3).toFixed(1);
+    const col=d=>`calc(34px + (100% - 34px) * ${d} / 7 + 1px)`, w=`calc((100% - 34px) / 7 - 1px)`;
+    const blk=(c,d,st,du,cls)=>`<div class="blk ${cls}" style="left:${col(d)};width:${w};top:${top+(st-H0)*(hh+1)}px;height:${du*(hh+1)-1}px">${esc(c.n.length>3?c.n.slice(0,2)+' …':c.n)}<small>${c.p||''}</small></div>`;
+    let g=`<div class="row hd"><div></div>${days.map(d=>`<div>${d}</div>`).join('')}</div>`;
+    for(let h=H0;h<H1;h++) g+=`<div class="row hr"><div>${String(h).padStart(2,'0')}</div>${'<div></div>'.repeat(7)}</div>`;
+    const cls=this.fx.has('grow')?'grow':'';
+    s.mine.forEach((c,i)=>{ const st=10.5+i*3; g+=blk(c,1,st,1.5,cls)+blk(c,3,st,1.5,cls); });
+    return `${statusBar}<div class="scroll">${topbar}${selectBox('시간표')}
+      <div class="title"><h2>시간표</h2><p>나만의 시간표, 이화이언에서 간편하게 만들어 보세요.</p></div>
+      <div class="sem"><button>${ic('back',22,2)}</button><h3>2026년 2학기</h3><button style="transform:scaleX(-1)">${ic('back',22,2)}</button><button class="add">시간표 추가</button></div>
+      <div class="ttcard"><span class="k">시간표 제목</span><span class="v">내 시간표</span><span class="lk"><span>설정 ${ic('back',16,2).replace('<svg','<svg style="transform:scaleX(-1)"')}</span><span>삭제 ${ic('back',16,2).replace('<svg','<svg style="transform:scaleX(-1)"')}</span></span>
+        <span class="k">총 학점</span><span class="v ${this.fx.has('grow')?'tick':''}">${credits}</span><span></span></div>
+      <div class="ttbtns"><button class="p" data-act="ttAdd">강의 검색</button><button class="s" data-act="ttAdd">강의 직접 추가</button></div>
+      <div class="tt">${g}</div>
+      <p class="ttnote">여기에 등록한 강의가 이화계보 ‘내 과목’에 자동으로 보여요.</p></div>${tabbar(1)}`;
   }
   render(){
     const s=this.s, fx=this.fx;
     const prev=this.el.querySelector('.scroll'), st=prev?prev.scrollTop:0, sameView=this.lastView===s.view;
-    const html=s.view==='search'?this.searchView():s.view==='tt'?this.ttView():this.listView();
+    const html=s.view==='search'?this.searchView():s.view==='tt'?this.ttView():s.view==='home'?this.homeView():this.listView();
     const vc=fx.has('push')?'fx-push':fx.has('back')?'fx-back':fx.has('fade')?'fx-fade':'';
     this.el.innerHTML=`<div class="view ${vc}">${html}</div>`;
     const sc=this.el.querySelector('.scroll'); if(sc&&sameView&&!fx.has('fade')) sc.scrollTop=st;
@@ -533,9 +606,11 @@ class Phone{
 }
 
 /* ---------- build page ---------- */
-// 첫 화면은 ① 기본 화면. 주소 뒤 #1~#10 으로 다른 화면에서 시작할 수 있음.
+// 첫 화면은 홈. 게시판 탭 = 이화계보 목록, 캠퍼스 탭 = 시간표. 주소 뒤 #1~#10 으로 각 화면에서 바로 시작.
 const app=new Phone(document.getElementById('phone'),()=>{});
-const fromHash=()=>{ const n=parseInt(location.hash.slice(1)); app.load(n>=1&&n<=SCREENS.length?n-1:0); };
+const fromHash=()=>{ const n=parseInt(location.hash.slice(1));
+  if(n>=1&&n<=SCREENS.length) return app.load(n-1);
+  app.load(0); app.s.view='home'; app.render(); };   // 주소만 열면 홈 화면
 addEventListener('hashchange',fromHash); fromHash();
 const dev=document.querySelector('.device');
 const fit=()=>{ dev.style.zoom=innerWidth<=500?'':Math.min(1,(innerHeight-60)/876,(innerWidth-32)/417); };
