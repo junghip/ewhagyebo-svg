@@ -527,7 +527,7 @@ const topbar=`<div class="topbar"><div class="logo">${logoSvg(28)}이화이언</
   <button data-act="msg" data-v="${SOON}" aria-label="검색">${ic('search',25,1.9)}</button><button data-act="msg" data-v="알림이 없어요" aria-label="알림">${ic('bell',25,1.9)}</button>
   <button data-act="msg" data-v="${SOON}" aria-label="쪽지">${ic('chat',25,1.9)}</button><button data-act="drawer" aria-label="메뉴">${ic('menu',25,1.9)}</button><span class="red"></span></div></div>`;
 const MENU=[['board','이화 계보'],['tt','시간표'],['x','강의실'],['x','평점계산기']];
-const selectBox=(t,open)=>`<div class="selwrap"><button class="board" data-act="menu">${t} <span style="color:#B5BABE;transform:rotate(${open?180:0}deg);transition:transform .2s;display:flex">${ic('chev',16)}</span></button>
+const selectBox=(t,open,blocked)=>`<div class="selwrap"><button class="board" ${blocked?`data-act="msg" data-v="${SOON}"`:'data-act="menu"'}>${t} <span style="color:#B5BABE;transform:rotate(${open?180:0}deg);transition:transform .2s;display:flex">${ic('chev',16)}</span></button>
   ${open?`<div class="menu">${MENU.map(([v,l])=>`<button class="${l===t?'on':''}" data-act="nav" data-v="${v}">${l}</button>`).join('')}</div>`:''}</div>`;
 const tabbar=a=>`<div class="tabbar">${[['home','홈','home'],['cap','캠퍼스','board'],['doc','게시판','x'],['horn','공지사항','x'],['user','마이페이지','x']].map(([i,l,v],k)=>`<button class="${k===a?'on':''}" data-act="nav" data-v="${v}">${icf(i)}${l}</button>`).join('')}</div>`;
 const adBanner=()=>`<button class="adbn" data-act="msg" data-v="광고 페이지는 프로토타입에서 열리지 않아요"><span class="adtag">AD</span>
@@ -771,7 +771,7 @@ class Phone{
   }
   homeView(){
     const s=this.s, pin=`<svg class="bpin" width="22" height="24" viewBox="0 0 22 24"><path d="M9 13 3 22" stroke="#9A9A9A" stroke-width="1.6" stroke-linecap="round"/><circle cx="13" cy="8" r="6.5" fill="#E5302A"/><circle cx="11" cy="6" r="2" fill="#FF8A80"/></svg>`;
-    return `${statusBar}<div class="scroll"><div class="stk">${topbar}${selectBox('바로가기',s.menu)}</div>
+    return `${statusBar}<div class="scroll"><div class="stk">${topbar}${selectBox('바로가기',false,true)}</div>
       <button class="banner" data-act="msg" data-v="${SOON}"><div class="paper"><span class="btag">${logoSvg(14)}이화이언</span>
         <div class="bcard"><div class="bback"></div><div class="bfront"><small>제 1회</small><b>백일장</b><b class="b2">이벤트</b></div>${pin}</div>
         <span class="bdate">2026.11.13–12.14</span></div></button>
