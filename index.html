@@ -242,9 +242,10 @@ body{display:flex;align-items:center;justify-content:center}
 .issue{cursor:pointer}
 .card{cursor:pointer;transition:background .15s}.card:active{background:#F7F8F7}
 .selwrap{position:relative;z-index:20}
-.menu{position:absolute;left:16px;right:16px;top:46px;background:#fff;border:1px solid var(--border);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.12);overflow:hidden;animation:dropIn .2s both}
-.menu button{display:flex;width:100%;height:46px;align-items:center;padding:0 20px;font-size:14px;color:#333}
-.menu button.on{color:#00A37A;font-weight:600}.menu button+button{border-top:1px solid #F1F2F3}
+.menu{position:absolute;left:16px;right:16px;top:48px;background:#fff;border:1px solid #E5E7EA;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.08);padding:8px 6px;animation:dropIn .2s both}
+.menu button{display:flex;width:100%;height:32px;align-items:center;padding:0 10px;font-size:14px;color:#333;border-radius:7px;letter-spacing:-.2px}
+.menu button.on{background:#F2F3F5}
+.menu button:hover{background:#F7F8F9}
 .mdim{position:absolute;inset:0;z-index:15}
 @keyframes dropIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 .toast.msg{justify-content:center;text-align:center;bottom:calc(84px + var(--sbot));z-index:30;pointer-events:none}
@@ -258,12 +259,14 @@ body{display:flex;align-items:center;justify-content:center}
 .post{padding:18px 16px 0}
 .post h1{margin:12px 0 0;font-size:20px;font-weight:600;letter-spacing:-.3px}
 .post .pm{margin-top:8px;font-size:12px;color:#8E949A}
-.post .pb{margin-top:18px;font-size:15px;line-height:1.7;color:#333;white-space:pre-line}
-.pimgs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:16px}
-.pimgs div{aspect-ratio:1;border-radius:8px;background:#F1F2F1;display:grid;place-items:center;color:#B5BAB7}
-.pact{display:flex;gap:8px;margin-top:20px;padding-bottom:18px;border-bottom:1px solid var(--line)}
-.pact button{height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--border);display:flex;align-items:center;gap:6px;font-size:13px;color:#555;transition:all .2s}
-.pact button.on{border-color:var(--g);background:var(--gl);color:var(--g);font-weight:600}
+.post .pb{margin-top:20px;font-size:16px;line-height:1.9;color:#333;white-space:pre-line;letter-spacing:-.2px}
+.pimgs{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+.pimgs div{aspect-ratio:4/5;border-radius:8px;background:#F2F3F5;display:flex;align-items:center;justify-content:center;gap:8px;color:#A9AEB3;font-size:14px}
+.pact{display:flex;margin-top:24px;padding:6px 0 18px;border-bottom:1px solid #EDEEF0}
+.pact button{flex:1;height:40px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:15px;color:#333;transition:color .2s}
+.pact button.on{color:#00A37A;font-weight:500}.pact button.dn.on{color:#555}
+.pscrap{position:absolute;right:16px;bottom:calc(28px + var(--sbot));width:56px;height:56px;border-radius:28px;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.14);display:grid;place-items:center;color:#BDC1C5;z-index:5;transition:color .2s}
+.pscrap.on{color:#00A37A}
 .ptag{display:inline-flex;height:24px;padding:0 7px;border-radius:4px;background:#E6F7F0;color:#00A37A;font-size:12px;font-weight:500;align-items:center}
 .cmts{padding:16px 16px 30px}.cmts h4{margin:0 0 6px;font-size:14px;font-weight:600}
 .cmt{padding:12px 0;border-bottom:1px solid #F1F2F1;font-size:14px;color:#333}
@@ -424,7 +427,7 @@ const TT_COLORS=['#A9F0D5','#D9D2FF','#FFE0B8','#CDE6FF','#FFD3DC'];
 
 function base(){return{view:'list',tab:'all',sheet:false,menu:false,filter:newFilter(),draft:newFilter(),
   selected:null,mine:[],chip:'all',liked:false,scrap:false,sort:null,q:'',toast:false,msg:'',
-  likedIds:new Set(INIT_LIKED),scrapIds:new Set(INIT_SCRAP),postId:null,postFrom:'list'}}
+  likedIds:new Set(INIT_LIKED),dislikedIds:new Set(),scrapIds:new Set(INIT_SCRAP),postId:null,postFrom:'list'}}
 
 /* ---------- screens (#1~#10) ---------- */
 const SCREENS=[
@@ -452,10 +455,10 @@ const SOON='프로토타입에서는 아직 준비 중인 화면이에요';
 const topbar=`<div class="topbar"><div class="logo">${logoSvg(28)}이화이언</div><div class="icons">
   <button data-act="openSearch" aria-label="검색">${ic('search',25,1.9)}</button><button data-act="msg" data-v="알림이 없어요" aria-label="알림">${ic('bell',25,1.9)}</button>
   <button data-act="msg" data-v="${SOON}" aria-label="쪽지">${ic('chat',25,1.9)}</button><button data-act="msg" data-v="${SOON}" aria-label="메뉴">${ic('menu',25,1.9)}</button><span class="red"></span></div></div>`;
-const MENU=[['home','바로가기'],['board','이화 계보'],['tt','시간표']];
+const MENU=[['board','이화 계보'],['tt','시간표'],['x','강의실'],['x','평점계산기']];
 const selectBox=(t,open)=>`<div class="selwrap"><button class="board" data-act="menu">${t} <span style="color:#B5BABE;transform:rotate(${open?180:0}deg);transition:transform .2s;display:flex">${ic('chev',16)}</span></button>
   ${open?`<div class="menu">${MENU.map(([v,l])=>`<button class="${l===t?'on':''}" data-act="nav" data-v="${v}">${l}</button>`).join('')}</div>`:''}</div>`;
-const tabbar=a=>`<div class="tabbar">${[['home','홈','home'],['cap','캠퍼스','tt'],['doc','게시판','board'],['horn','공지사항','x'],['user','마이페이지','x']].map(([i,l,v],k)=>`<button class="${k===a?'on':''}" data-act="nav" data-v="${v}">${icf(i)}${l}</button>`).join('')}</div>`;
+const tabbar=a=>`<div class="tabbar">${[['home','홈','home'],['cap','캠퍼스','board'],['doc','게시판','x'],['horn','공지사항','x'],['user','마이페이지','x']].map(([i,l,v],k)=>`<button class="${k===a?'on':''}" data-act="nav" data-v="${v}">${icf(i)}${l}</button>`).join('')}</div>`;
 const badge=([t,k])=>`<span class="badge ${k}">${t}</span>`;
 const card=p=>`<div class="card" data-act="post" data-id="${p.id}"><div class="badges">${badgesOf(p).map(badge).join('')}</div><div class="ct">${p.t}</div>${p.pv?`<div class="cp">${esc(p.pv)}</div>`:''}
 <div class="meta">${p.img?`<span class="mi">${ic('img',13)}${p.img}</span><i>|</i>`:''}<span>${ic('eye',13)}${p.v}</span><i>|</i><span>${ago(p.created)}</span></div></div>`;
@@ -580,7 +583,8 @@ class Phone{
       case 'scrap': s.scrap=!s.scrap; fx.add('cards'); fx.add('scrapfx'); break;
       case 'sort': { const o=['최신순','수강년도순','조회순']; s.sort=o[(o.indexOf(sortOf(s))+1)%3]; fx.add('cards'); fx.add('sortfx'); break; }
       case 'post': s.postFrom=s.view; s.postId=String(d.id).startsWith('i')?d.id:+d.id; s.view='post'; s.menu=false; fx.add('push'); break;
-      case 'pLike': { const set=s.likedIds; set.has(s.postId)?set.delete(s.postId):set.add(s.postId); fx.add('plike'); break; }
+      case 'pLike': { const set=s.likedIds; if(set.has(s.postId)) set.delete(s.postId); else { set.add(s.postId); s.dislikedIds.delete(s.postId); } fx.add('plike'); break; }
+      case 'pDis': { const set=s.dislikedIds; if(set.has(s.postId)) set.delete(s.postId); else { set.add(s.postId); s.likedIds.delete(s.postId); } fx.add('pdis'); break; }
       case 'pScrap': { const set=s.scrapIds; const on=!set.has(s.postId); on?set.add(s.postId):set.delete(s.postId); fx.add('pscrap'); this.showMsg(on?'스크랩했어요 · 목록의 ‘스크랩한 글’에서 모아봐요':'스크랩을 취소했어요'); break; }
       default: return;
     }
@@ -614,8 +618,7 @@ class Phone{
         <button class="addbtn ${added?'done':''} ${fx.has('badge')?'pop':''}" data-act="addTT">${ic(added?'check':'cal',14,added?2.4:2)}${added?'시간표에 있음':'시간표에 추가'}</button></div>`;
     }else if(sel) h+=`<div class="resrow"><b>글 ${l.length}개</b><span>· 제목·내용에 '${esc(s.selected.n)}' 포함</span></div>`;
     h+=`<div class="l1"><button class="tab ${!mine?'on':''}" data-act="tab" data-v="all">전체</button>
-      <button class="tab ${mine?'on':''}" data-act="tab" data-v="mine">내 과목 <em class="${fx.has('badge')?'tick':''}">${s.mine.length}</em></button>
-      <button class="ttl" data-act="goTT">${ic('cal',15,1.8)}시간표</button></div>`;
+      <button class="tab ${mine?'on':''}" data-act="tab" data-v="mine">내 과목 <em class="${fx.has('badge')?'tick':''}">${s.mine.length}</em></button></div>`;
     let body='';
     if(mine&&!s.mine.length){
       body=`<div class="empty"><span style="color:#9AA39E">${ic('cal',36,1.8)}</span><h3>시간표에 등록한 과목이 여기에 보여요</h3>
@@ -639,7 +642,7 @@ class Phone{
       body+=`<div class="cards ${fx.has('cards')?'fx':''}">${l.length?l.map(card).join(''):`<div class="nores">조건에 맞는 글이 없어요<br><button data-act="clearAll">필터 모두 해제</button></div>`}</div><div style="height:90px"></div>`;
     }
     h+=`<div class="${fx.has('fadeBody')?'fx-fade':''}">${body}</div></div>`;
-    h+=`<button class="fab ${s.toast?'up':''}" data-act="msg" data-v="${SOON}">${ic('write',24)}</button>${tabbar(2)}`;
+    h+=`<button class="fab ${s.toast?'up':''}" data-act="msg" data-v="${SOON}">${ic('write',24)}</button>${tabbar(1)}`;
     if(s.toast) h+=`<div class="toast ${fx.has('toast')?'in':''}">시간표에 추가했어요<button class="u" data-act="undo">실행취소</button><button class="m" data-act="toastMine">내 과목 보기</button></div>`;
     if(s.sheet) h+=this.sheet();
     return h;
@@ -665,7 +668,7 @@ class Phone{
     const q=this.s.q;
     return `${statusBar}${topbar}<div class="shead"><button class="back" data-act="back">${ic('back',22)}</button>
       <label class="sin ${q?'has':''}"><span style="color:#444">${ic('search',18)}</span><input class="q-input" placeholder="과목명 또는 교수명" value="${esc(q)}" autocomplete="off"><span class="x" data-act="clearQ">${ic('x',14)}</span></label></div>
-      <div class="scroll" style="top:calc(var(--sb) + 120px)"><div class="results">${this.searchResults()}</div></div>${tabbar(2)}`;
+      <div class="scroll" style="top:calc(var(--sb) + 120px)"><div class="results">${this.searchResults()}</div></div>${tabbar(1)}`;
   }
   homeView(){
     const s=this.s, pin=`<svg class="bpin" width="22" height="24" viewBox="0 0 22 24"><path d="M9 13 3 22" stroke="#9A9A9A" stroke-width="1.6" stroke-linecap="round"/><circle cx="13" cy="8" r="6.5" fill="#E5302A"/><circle cx="11" cy="6" r="2" fill="#FF8A80"/></svg>`;
@@ -684,19 +687,23 @@ class Phone{
   postView(){
     const s=this.s, fx=this.fx, isIssue=String(s.postId).startsWith('i');
     const p=isIssue?ISSUES.find(x=>x.id===s.postId):POSTS[s.postId];
-    const liked=s.likedIds.has(s.postId), scr=s.scrapIds.has(s.postId);
-    const body=isIssue?p.pv:`${p.y}년 ${p.sem}학기 ${p.t} ${p.kind} 정보 공유해요.\n${p.pv||'문제 사진 위주로 올려요.'}\n\n시험 범위와 문항 구성은 사진 참고해 주세요. 도움이 됐다면 공감 눌러주세요!`;
+    const liked=s.likedIds.has(s.postId), disl=s.dislikedIds.has(s.postId), scr=s.scrapIds.has(s.postId);
+    const body=isIssue?p.pv:`${p.y}년 ${p.sem}학기 ${p.t} ${p.kind} 정보 공유해요.\n${p.pv||'문제 사진 위주로 올려요.'}\n시험 범위와 문항 구성은 사진 참고해 주세요.`;
     const cms=['감사합니다! 덕분에 방향 잡았어요','혹시 몇 주차 범위까지였는지 기억나세요?','저도 이 수업 들었는데 거의 비슷했어요','공유 감사해요 🙏','다음 학기에 들을 예정이라 큰 도움 돼요'].slice(0,Math.min(3,p.cm));
+    const nImg=Math.min(3,p.img);
+    const thumb=(on,down)=>`<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" ${down?'style="transform:rotate(180deg)"':''}><path d="M7.5 10.5V21H3.5V10.5z"/><path d="M7.5 10.5 11.6 3c1.6 0 2.7 1.1 2.7 2.7V9.3h5.2a2 2 0 0 1 2 2.3l-1.3 7.7a2 2 0 0 1-2 1.7H7.5z" fill="${on?'currentColor':'none'}"/></svg>`;
     return `${statusBar}<div class="pnav"><button data-act="back" aria-label="뒤로">${ic('back',22)}</button><h3>${isIssue?p.tag:'이화 계보'}</h3><span style="width:38px"></span></div>
-      <div class="scroll" style="top:calc(var(--sb) + 52px)"><div class="post">
+      <div class="scroll" style="top:calc(var(--sb) + 52px);bottom:0"><div class="post">
         ${isIssue?`<span class="ptag">${p.tag}</span>`:`<div class="badges">${badgesOf(p).map(badge).join('')}</div>`}
         <h1>${esc(p.t)}</h1><div class="pm">익명 · ${fullDate(p.created)} · 조회 ${p.v+1}</div>
+        ${nImg?`<div class="pimgs">${Array.from({length:nImg},(_,k)=>`<div>${ic('img',22,1.7)}<span>첨부 이미지${nImg>1?' '+(k+1):''} (시험 문제 사진)</span></div>`).join('')}</div>`:''}
         <div class="pb">${esc(body)}</div>
-        ${p.img?`<div class="pimgs">${Array.from({length:p.img},()=>`<div>${ic('img',22,1.6)}</div>`).join('')}</div>`:''}
-        <div class="pact"><button class="${liked?'on':''}" data-act="pLike">${heart(liked,fx.has('plike')?'pop':'')}공감 ${p.likes+(liked?1:0)}</button>
-          <button class="${scr?'on':''}" data-act="pScrap">${mark(scr,fx.has('pscrap')?'pop':'')}스크랩</button></div></div>
+        <div class="pact"><button class="${liked?'on':''}" data-act="pLike" aria-label="공감"><span class="${fx.has('plike')?'pop':''}" style="display:flex">${thumb(liked)}</span>${p.likes+(liked?1:0)}</button>
+          <button class="dn ${disl?'on':''}" data-act="pDis" aria-label="싫어요"><span class="${fx.has('pdis')?'pop':''}" style="display:flex">${thumb(disl,true)}</span>${(p.dis||0)+(disl?1:0)}</button></div></div>
         <div class="cmts"><h4>댓글 ${cms.length}</h4>${cms.length?cms.map((c,i)=>`<div class="cmt"><b>익명${i+1}</b>${c}</div>`).join(''):'<div class="cmt" style="color:#9AA19E">첫 댓글을 남겨보세요</div>'}</div>
-      </div>${tabbar(isIssue?0:2)}`;
+        <div style="height:calc(96px + var(--sbot))"></div>
+      </div>
+      <button class="pscrap ${scr?'on':''}" data-act="pScrap" aria-label="스크랩"><svg class="${fx.has('pscrap')?'pop':''}" width="20" height="24" viewBox="0 0 12 14" fill="currentColor"><path d="M1.5 1h9a.5.5 0 0 1 .5.5V13L6 9.6 1 13V1.5a.5.5 0 0 1 .5-.5z"/></svg></button>`;
   }
   ttView(){
     const s=this.s, days=['월','화','수','목','금','토','일'], H0=8, H1=19, hh=56, top=29;
