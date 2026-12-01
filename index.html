@@ -286,6 +286,11 @@ body{display:flex;align-items:center;justify-content:center}
 .drawer .it.cur{color:var(--g);font-weight:600}
 .drawer .it:active{background:#EEF0F2}
 /* 계보 작성 */
+.wfield{margin-top:10px;width:100%;height:48px;border:1px solid #E5E7EA;border-radius:8px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 14px;text-align:left}
+.wfield .v{font-size:15px;color:#333;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wfield .ph{font-size:15px;color:#A6ACB1}
+.wfield .chg{flex:none;font-size:13px;font-weight:500;color:var(--g)}
+.whelp{margin-top:6px;font-size:12px;color:#8E949A}
 .wform{padding:8px 16px 24px}
 .wl{margin-top:24px;font-size:14px;font-weight:500;color:#555}
 .wl em{font-style:normal;font-size:12px;color:var(--g);margin-left:4px}
@@ -525,6 +530,9 @@ const MENU=[['board','이화 계보'],['tt','시간표'],['x','강의실'],['x',
 const selectBox=(t,open)=>`<div class="selwrap"><button class="board" data-act="menu">${t} <span style="color:#B5BABE;transform:rotate(${open?180:0}deg);transition:transform .2s;display:flex">${ic('chev',16)}</span></button>
   ${open?`<div class="menu">${MENU.map(([v,l])=>`<button class="${l===t?'on':''}" data-act="nav" data-v="${v}">${l}</button>`).join('')}</div>`:''}</div>`;
 const tabbar=a=>`<div class="tabbar">${[['home','홈','home'],['cap','캠퍼스','board'],['doc','게시판','x'],['horn','공지사항','x'],['user','마이페이지','x']].map(([i,l,v],k)=>`<button class="${k===a?'on':''}" data-act="nav" data-v="${v}">${icf(i)}${l}</button>`).join('')}</div>`;
+const adBanner=()=>`<button class="adbn" data-act="msg" data-v="광고 페이지는 프로토타입에서 열리지 않아요"><span class="adtag">AD</span>
+      <span class="adtx"><b>기말 대비 스터디룸 첫 이용 20% 할인</b><small>정문 앞 스터디카페 · 12월 한정</small></span>
+      <span class="adart"><svg width="56" height="56" viewBox="0 0 56 56"><rect x="8" y="14" width="34" height="26" rx="4" fill="#fff" opacity=".9"/><path d="M14 22h22M14 28h16M14 34h12" stroke="#00A67F" stroke-width="2.4" stroke-linecap="round"/><circle cx="42" cy="38" r="10" fill="#00A67F"/><path d="M38 38l3 3 5-6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>`;
 const badge=([t,k])=>`<span class="badge ${k}">${t}</span>`;
 const card=p=>`<div class="card" data-act="post" data-id="${p.id}"><div class="badges">${badgesOf(p).map(badge).join('')}</div><div class="ct">${p.t}</div>${p.pv?`<div class="cp">${esc(p.pv)}</div>`:''}
 <div class="meta">${p.img?`<span class="mi">${ic('img',13)}${p.img}</span><i>|</i>`:''}<span>${ic('eye',13)}${p.v}</span><i>|</i><span>${ago(p.created)}</span></div></div>`;
@@ -682,9 +690,7 @@ class Phone{
   matches(q){ q=q.trim(); if(!q) return []; const w=this.s.searchFor==='write'; return COURSES.filter(c=>(c.n.includes(q)||(c.p&&c.p.includes(q)))&&(!w||c.p)); }  // 글쓰기에선 '교수 전체' 제외
   searchResults(){
     const q=this.s.q.trim();
-    const ad=this.s.searchFor==='write'?'':`<button class="adbn" data-act="msg" data-v="광고 페이지는 프로토타입에서 열리지 않아요"><span class="adtag">AD</span>
-      <span class="adtx"><b>기말 대비 스터디룸 첫 이용 20% 할인</b><small>정문 앞 스터디카페 · 12월 한정</small></span>
-      <span class="adart"><svg width="56" height="56" viewBox="0 0 56 56"><rect x="8" y="14" width="34" height="26" rx="4" fill="#fff" opacity=".9"/><path d="M14 22h22M14 28h16M14 34h12" stroke="#00A67F" stroke-width="2.4" stroke-linecap="round"/><circle cx="42" cy="38" r="10" fill="#00A67F"/><path d="M38 38l3 3 5-6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>`;
+    const ad=this.s.searchFor==='write'?'':adBanner();
     if(!q) return `${ad}<div class="sec">최근 검색<span>전체 삭제</span></div>
       ${['전자회로II · 김OO','디지털통신 · 박OO'].map(t=>`<button class="rec" data-act="recent" data-v="${t.split(' · ')[0]}"><span style="color:#6B7370">${ic('clock',16)}</span>${t}<span class="x">${ic('x',13)}</span></button>`).join('')}
       <div class="hint">${this.s.searchFor==='write'?'계보를 쓸 과목과 교수님을 정확히 골라주세요.<br>같은 과목이라도 교수님이 다르면 따로 모여요.':'과목명이나 교수명을 입력하면<br>과목과 교수님을 함께 골라 검색할 수 있어요.'}</div>`;
@@ -786,7 +792,7 @@ class Phone{
     const nImg=Math.min(3,p.img);
     const thumb=(on,down)=>`<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" ${down?'style="transform:rotate(180deg)"':''}><path d="M7.5 10.5V21H3.5V10.5z"/><path d="M7.5 10.5 11.6 3c1.6 0 2.7 1.1 2.7 2.7V9.3h5.2a2 2 0 0 1 2 2.3l-1.3 7.7a2 2 0 0 1-2 1.7H7.5z" fill="${on?'currentColor':'none'}"/></svg>`;
     return `${statusBar}<div class="pnav"><button data-act="back" aria-label="뒤로">${ic('back',22)}</button><h3>${isIssue?p.tag:'이화 계보'}</h3><span style="width:38px"></span></div>
-      <div class="scroll" style="top:calc(var(--sb) + 52px);bottom:0"><div class="post">
+      <div class="scroll" style="top:calc(var(--sb) + 52px);bottom:0">${adBanner()}<div class="post">
         ${isIssue?`<span class="ptag">${p.tag}</span>`:`<div class="badges">${badgesOf(p).map(badge).join('')}</div>`}
         <h1>${esc(p.t)}</h1><div class="pm">익명 · ${fullDate(p.created)} · 조회 ${p.v+1}</div>
         ${nImg?`<div class="pimgs">${Array.from({length:nImg},(_,k)=>`<div>${ic('img',22,1.7)}<span>첨부 이미지${nImg>1?' '+(k+1):''} (시험 문제 사진)</span></div>`).join('')}</div>`:''}
@@ -801,14 +807,14 @@ class Phone{
   writeReady(){ const w=this.s.wd; return !!(w.course&&w.kind&&w.content.trim()); }
   writeSummary(){
     const w=this.s.wd, miss=[!w.course&&'과목',!w.kind&&'계보 종류',!w.content.trim()&&'내용'].filter(Boolean);
-    return w.course?`<b>${esc(w.course.n)} · ${esc(w.course.p)} 교수</b><span>${w.year}년 ${w.sem}학기 ${w.kind||'(종류 미선택)'} 계보로 올라가요</span>${miss.length?`<em>${miss.join(', ')}을(를) 입력해 주세요</em>`:''}`
+    return w.course?`<b>${esc(w.course.n)}/${esc(w.course.p)}</b><span>${w.year}년 ${w.sem}학기 ${w.kind||'(종류 미선택)'} 계보로 올라가요</span>${miss.length?`<em>${miss.join(', ')}을(를) 입력해 주세요</em>`:''}`
       :`<em>먼저 어떤 과목의 계보인지 골라주세요</em>`;
   }
   updateWrite(){ const sm=this.q('.wsum'); if(sm) sm.innerHTML=this.writeSummary(); const b=this.q('.wfoot .ok'); if(b) b.disabled=!this.writeReady(); }
   writeView(){
     const s=this.s, w=s.wd, fx=this.fx, mineP=s.mine.filter(m=>m.p);
-    const course=w.course?`<button class="wcourse on ${fx.has('wcourse')?'chip-in':''}" data-act="wPick"><span class="cic">${ic('doc',20,1.8)}</span><span class="ct2"><b>${esc(w.course.n)}</b><small>${esc(w.course.p)} 교수${w.pre?' · 보던 과목으로 자동 선택됨':''}</small></span><span class="chg">변경</span></button>`
-      :`<button class="wcourse" data-act="wPick"><span class="cic" style="color:#A6ACB1">${ic('search',20,2)}</span><span class="ph">과목명 또는 교수명으로 찾기</span></button>`;
+    const course=`<button class="wfield ${w.course?'filled':''} ${fx.has('wcourse')?'chip-in':''}" data-act="wPick">${w.course?`<span class="v">${esc(w.course.n)}/${esc(w.course.p)}</span><span class="chg">변경</span>`:`<span class="ph">과목명 또는 교수명으로 찾기</span><span style="display:flex;color:#9AA0A6">${ic('search',18,2)}</span>`}</button>
+      ${w.course&&w.pre?'<div class="whelp">보던 과목으로 자동 선택했어요</div>':''}`;
     return `${statusBar}<div class="pnav"><button data-act="wCancel" aria-label="닫기">${ic('x',22)}</button><h3>계보 작성</h3><span style="width:38px"></span></div>
       <div class="scroll" style="top:calc(var(--sb) + 52px);bottom:calc(74px + var(--sbot))"><div class="wform">
         <div class="wl">과목 <em>필수</em></div>${course}
