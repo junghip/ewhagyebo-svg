@@ -13,16 +13,33 @@
   --band:#F4F5F6; --line:#E6E8E7; --border:#DADDDB; --arrow:#6E56CF;
   --s:.62;
 }
-*{box-sizing:border-box}
-html,body{margin:0;background:#F3F4F3;color:var(--ink);font-family:Pretendard,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box;font-family:Pretendard,sans-serif}
+html,body{margin:0;background:#F3F4F3;color:var(--ink);font-family:Pretendard,sans-serif;-webkit-font-smoothing:antialiased}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 input{font:inherit;color:inherit}
 
-/* ---------- page: 화면 = 폰 앱 하나 ---------- */
-:root{--sb:env(safe-area-inset-top,0px);--sbot:env(safe-area-inset-bottom,0px)}
-html,body{height:100%;overflow:hidden;background:#fff}
-.device{position:fixed;top:0;bottom:0;left:0;right:0;margin:0 auto;width:100%;max-width:430px;background:#fff;overflow:clip}
-@media (min-width:431px){ html,body{background:#E9EBEA} .device{box-shadow:0 0 0 1px #DADDDB} }
+/* ---------- page: 컴퓨터에선 아이폰 목업, 폰에선 화면 전체 ---------- */
+:root{--sb:54px;--sbot:34px}
+html,body{height:100%;overflow:hidden;background:#ECECEE}
+body{display:flex;align-items:center;justify-content:center}
+.device{position:relative;flex:none;width:417px;height:876px;padding:12px;border-radius:66px;background:#111;
+  box-shadow:0 0 0 2px #2a2a2a inset,0 30px 60px rgba(0,0,0,.18),0 8px 18px rgba(0,0,0,.10)}
+.screen{position:relative;width:100%;height:100%;border-radius:54px;overflow:clip;background:#fff}
+#phone{position:absolute;inset:0}
+.sbar{position:absolute;left:0;right:0;top:0;height:54px;display:flex;align-items:center;justify-content:space-between;padding:4px 34px 0 50px;z-index:60;pointer-events:none;
+  font-size:17px;font-weight:600;color:#000;letter-spacing:-.2px}
+.sbar .r{display:flex;gap:6px;align-items:center}
+.island{position:absolute;top:11px;left:50%;width:124px;height:36px;margin-left:-62px;border-radius:20px;background:#000;z-index:61;pointer-events:none}
+.homebar{position:absolute;bottom:8px;left:50%;width:138px;height:5px;margin-left:-69px;border-radius:3px;background:#111;z-index:61;pointer-events:none}
+/* 실제 폰: 프레임 없이 화면 전체 */
+@media (max-width:500px){
+  :root{--sb:env(safe-area-inset-top,0px);--sbot:env(safe-area-inset-bottom,0px)}
+  html,body{background:#fff}
+  body{display:block}
+  .device{position:fixed;inset:0;width:auto;height:auto;padding:0;border-radius:0;background:#fff;box-shadow:none;zoom:1!important}
+  .screen{border-radius:0}
+  .sbar,.island,.homebar{display:none}
+}
 
 /* ---------- phone ---------- */
 .phone{position:relative;width:100%;height:100%;border-radius:0;overflow:clip;background:#fff;isolation:isolate}
@@ -197,7 +214,15 @@ html,body{height:100%;overflow:hidden;background:#fff}
 </style>
 </head>
 <body>
-<div class="device"><div class="phone" id="phone"></div></div>
+<div class="device"><div class="screen">
+  <div class="phone" id="phone"></div>
+  <div class="sbar"><span>9:41</span><span class="r">
+    <svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+    <svg width="16" height="12" viewBox="0 0 16 12"><path d="M8 11.5l2.4-2.9a3.6 3.6 0 0 0-4.8 0z"/><path d="M8 4.6a7 7 0 0 1 4.9 2l1.4-1.7a9.2 9.2 0 0 0-12.6 0l1.4 1.7A7 7 0 0 1 8 4.6z"/><path d="M8 0a12.5 12.5 0 0 1 8 2.9L14.6 4.6A10.3 10.3 0 0 0 8 2.2a10.3 10.3 0 0 0-6.6 2.4L0 2.9A12.5 12.5 0 0 1 8 0z"/></svg>
+    <svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.5" fill="none" stroke="#000" opacity=".4"/><rect x="2" y="2" width="20" height="9" rx="2"/><path d="M25 4.5v4a2 2 0 0 0 0-4z" opacity=".4"/></svg>
+  </span></div>
+  <div class="island"></div><div class="homebar"></div>
+</div></div>
 <script>
 /* ---------- icons ---------- */
 const P={
@@ -296,7 +321,7 @@ const SCREENS=[
 const ROWS=['필터 흐름','검색 → 시간표에 추가 흐름','내 과목 탭'];
 
 /* ---------- render pieces ---------- */
-const statusBar='';const _unusedStatus=`<div class="status"><span>9:41</span><span class="r"><svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#1E2420"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#1E2420"/><rect x="10" y="2" width="3" height="10" rx="1" fill="#1E2420"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#1E2420"/></svg><span class="bat"></span></span></div>`;
+const statusBar='<div style="height:var(--sb)"></div>';const _unusedStatus=`<div class="status"><span>9:41</span><span class="r"><svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#1E2420"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#1E2420"/><rect x="10" y="2" width="3" height="10" rx="1" fill="#1E2420"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#1E2420"/></svg><span class="bat"></span></span></div>`;
 const topbar=`<div class="topbar"><div class="logo"><span class="dots"></span>이화이언</div><div class="icons">${ic('search',22)}${ic('bell',22)}${ic('chat',22)}${ic('menu',22)}<span class="red"></span></div></div>`;
 const header=`${topbar}<div class="board">이화 계보 <span style="color:#888">${ic('chev',16)}</span></div>
 <div class="title"><h2>이화 계보</h2><p>강의에 대한 족보를 확인해 보세요.</p></div>
@@ -512,6 +537,9 @@ class Phone{
 const app=new Phone(document.getElementById('phone'),()=>{});
 const fromHash=()=>{ const n=parseInt(location.hash.slice(1)); app.load(n>=1&&n<=SCREENS.length?n-1:0); };
 addEventListener('hashchange',fromHash); fromHash();
+const dev=document.querySelector('.device');
+const fit=()=>{ dev.style.zoom=innerWidth<=500?'':Math.min(1,(innerHeight-60)/876,(innerWidth-32)/417); };
+addEventListener('resize',fit); fit();
 </script>
 </body>
 </html>
