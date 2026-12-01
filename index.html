@@ -233,6 +233,58 @@ body{display:flex;align-items:center;justify-content:center}
 .tt .hr>div:first-child{font-size:15px;color:#333;padding:14px 0 0 5px}
 .tt .blk{position:absolute;padding:9px 4px 0;background:#A9F0D5;overflow:hidden;font-size:14px;font-weight:600;color:#111;line-height:18px}
 .tt .blk small{display:block;margin-top:6px;font-size:12px;font-weight:400;color:#333}
+/* 강의 검색 (시간표) */
+.lecv{position:absolute;top:var(--sb);left:0;right:0;bottom:0;display:flex;flex-direction:column;background:#fff}
+.lechd{display:flex;justify-content:flex-end;padding:6px 10px 0;flex:none}
+.lechd button{width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:#333}
+.lectt{flex:none;height:300px;overflow-y:auto;scrollbar-width:none;box-shadow:0 10px 14px -12px rgba(0,0,0,.18);position:relative;z-index:1}
+.lectt::-webkit-scrollbar{display:none}
+.lectt .tt{margin:0 16px 0}
+.lecbody{flex:1;overflow-y:auto;scrollbar-width:none;padding:18px 16px 8px}
+.lecbody::-webkit-scrollbar{display:none}
+.lctl{display:flex;gap:8px;align-items:center}
+.lctl .dd{height:44px;min-width:122px;border:1px solid #E7E9EB;border-radius:8px;display:flex;align-items:center;gap:10px;padding:0 16px;font-size:16px;color:#333}
+.lctl .dd .i{color:#9AA19E}
+.lctl .fl{margin-left:auto;height:44px;border:1px solid #E7E9EB;border-radius:8px;display:flex;align-items:center;gap:6px;padding:0 14px;font-size:16px;color:#333}
+.lctl .fl .i{color:#9AA19E}
+.lhr{height:1px;background:#EEEFF0;margin:20px 0}
+.lsin{flex:1;min-width:0;height:44px;border-radius:22px;background:#F8F9FA;display:flex;align-items:center;gap:8px;padding:0 12px;color:#B5BABE}
+.lsin input{flex:1;min-width:0;border:0;background:none;outline:0;font:inherit;font-size:15px;color:#222}
+.lsin input::placeholder{color:#B5BABE}
+.lgo{width:44px;height:44px;border-radius:50%;background:var(--g);color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
+.lrs{width:44px;height:44px;border-radius:50%;background:#F4F5F6;color:#8E949A;display:flex;align-items:center;justify-content:center;flex:none}
+.lec{display:flex;align-items:center;padding:20px 12px;border-bottom:1px solid #EEEFF0}
+.lec .in{flex:1;min-width:0}
+.lec .m1{font-size:14px;color:#555;display:flex;gap:12px}
+.lec .nm{margin-top:8px;font-size:18px;font-weight:600;color:#333;letter-spacing:-.3px}
+.lec .m2{margin-top:10px;font-size:13px;color:#666;display:flex;gap:12px}
+.lec .bt{display:flex;flex-direction:column;gap:6px;flex:none}
+.lec .bt button{height:30px;min-width:72px;padding:0 10px;border-radius:8px;font-size:14px}
+.lec .dt{background:#F4F5F6;color:#333}
+.lec .ad{background:var(--g);color:#fff;font-weight:500}
+.lec .ad.done{background:#E5F6F1;color:var(--g)}
+.lnone{padding:40px 0;text-align:center;font-size:14px;color:#9AA19E}
+.pager{flex:none;display:flex;justify-content:center;align-items:center;gap:6px;padding:8px 0 calc(8px + var(--sbot));border-top:1px solid #F1F2F4;background:#fff}
+.pager button{min-width:36px;height:36px;border-radius:6px;font-size:16px;color:#AEB3B7;display:flex;align-items:center;justify-content:center}
+.pager button.on{background:#EEF0F1;color:#333;font-weight:500}
+.pager button.ar{color:#333}.pager button:disabled{opacity:.3}
+/* 강의 상세 모달 */
+.lmdim{position:absolute;inset:0;background:rgba(0,0,0,.12);z-index:30;animation:fadeIn .2s both}
+.lmd{position:absolute;left:12px;right:12px;top:50%;transform:translateY(-50%);background:#fff;border-radius:16px;padding:22px 20px 20px;z-index:31;box-shadow:0 8px 30px rgba(0,0,0,.12);animation:lmdIn .22s both}
+@keyframes lmdIn{from{opacity:0;transform:translateY(-50%) scale(.94)}to{opacity:1;transform:translateY(-50%)}}
+.lmd .h{display:flex;align-items:center;justify-content:space-between}
+.lmd h3{margin:0;font-size:19px;font-weight:600;color:#333}
+.lmd .h button{width:36px;height:36px;display:flex;align-items:center;justify-content:center;color:#333;margin-right:-8px}
+.kv{border:1px solid #EDEEF0;border-radius:10px;padding:16px 18px;display:grid;grid-template-columns:112px 1fr;row-gap:14px;font-size:15px;margin-top:20px}
+.kv .k{color:#A6ACB1}.kv .v{color:#222;word-break:keep-all}
+.lmd .go{margin-top:20px;width:100%;height:48px;border-radius:10px;background:var(--g);color:#fff;font-size:16px;font-weight:500}
+/* 강의실 */
+.rbtns{display:flex;gap:8px;margin:24px 16px 0}
+.rbtns button{flex:1;height:42px;border-radius:8px;background:var(--g);color:#fff;font-size:14px;font-weight:500;letter-spacing:-.3px;white-space:nowrap}
+.room .kv{margin:28px 16px 0}
+.rsec{margin:32px 16px 0;font-size:17px;font-weight:600;color:#333}
+.rstat{margin:14px 16px 24px;background:#F8F9FA;border-radius:10px;padding:16px 18px;display:grid;grid-template-columns:112px 1fr;row-gap:14px;font-size:15px}
+.rstat .k{color:#A6ACB1}.rstat .v{color:#222}
 .blk.grow{animation:grow .45s cubic-bezier(.2,.8,.2,1) both;transform-origin:top}
 .ttnote{margin:12px 16px 24px;font-size:12px;line-height:1.5;color:#8E949A}
 .tt .blk{border:0;text-align:left;cursor:pointer}
@@ -495,7 +547,19 @@ const ofCourse=(p,c)=>p.n===c.n&&(!c.p||p.p===c.p);
 
 /* 시간표: 강의 검색으로 차례대로 추가되는 강의와 시간 */
 const TT_POOL=[{n:'통합적사고와글쓰기',p:'김수경'},{n:'자료구조',p:'최OO'},{n:'UX디자인',p:'정OO'},{n:'일반화학',p:'한OO'}].map(x=>COURSES.find(c=>c.n===x.n&&c.p===x.p));
-const SLOTS={'통합적사고와글쓰기':[[1,3],10.5,1.5],'자료구조':[[0,2],13,1.5],'UX디자인':[[3],15,3],'일반화학':[[1,4],9,1.5]};
+const SLOTS={'통합적사고와글쓰기 · 김수경':[[1,3],10.5,1.5],'통합적사고와글쓰기 · 홍성훈':[[0,2],9,1.5],'통합과학의이해 · 이OO':[[4],13,3],
+ '전자회로II · 김OO':[[0,2],15,1.5],'디지털통신 · 박OO':[[1,3],13,1.5],'주제로살펴보는서양사 · 김OO':[[2],10.5,2.5],'자료구조 · 최OO':[[0,2],13,1.5],
+ '미시경제원론 · 정OO':[[1,3],15,1.5],'UX디자인 · 정OO':[[0],10.5,2.5],'일반화학 · 한OO':[[1,4],9,1.5]};
+/* 시간표 '강의 검색'에 나오는 강의 정보 (COURSES 객체에 그대로 붙임 → 내 과목·계보 검색과 같은 과목) */
+const LEC_META={'통합적사고와글쓰기':['교양','호크마교양대학',1],'통합과학의이해':['교양','호크마교양대학',1],'전자회로II':['전공','공과대학',3],
+ '디지털통신':['전공','공과대학',3],'주제로살펴보는서양사':['교양','인문과학대학',2],'자료구조':['전공','인공지능대학',2],'미시경제원론':['전공','사회과학대학',1],
+ 'UX디자인':['전공','조형예술대학',3],'일반화학':['교양','자연과학대학',1]};
+const PLACES=['ECC B142','공학관 B161','포스코관 B152','학관 304','조형예술관 A동 201','종합과학관 C동 101'];
+const hm=h=>`${pad(Math.floor(h))}:${pad(Math.round(h%1*60))}`;
+const LECS=COURSES.filter(c=>c.p).map((c,i)=>{ const [kind,col,gr]=LEC_META[c.n], sl=SLOTS[label(c)];
+  return Object.assign(c,{code:String(39520+i*7),sec:pad(1+COURSES.filter(x=>x.p&&x.n===c.n).indexOf(c)),kind,col,gr,cr:3,place:PLACES[i%PLACES.length],
+    time:sl?`${sl[0].map(d=>'월화수목금토일'[d]).join('')} ${hm(sl[1])}–${hm(sl[1]+sl[2])}`:'-'}); });
+const lecOf=l=>LECS.find(c=>label(c)===l);
 const TT_COLORS=['#A9F0D5','#D9D2FF','#FFE0B8','#CDE6FF','#FFD3DC'];
 
 function base(){return{view:'list',tab:'all',sheet:false,menu:false,filter:newFilter(),draft:newFilter(),
@@ -515,11 +579,11 @@ const SCREENS=[
  {t:'⑥ 과목·교수 선택 결과',init:s=>(s.selected=COURSES[0],s),script:[['wait',1200],['tap','[data-act=sort]'],['wait',2200]]},
  {t:'⑦ 검색 해제',init:s=>(s.selected=COURSES[0],s),script:[['wait',1600],['tap','[data-act=clearSel]'],['wait',1900]]},
  {t:'⑧ 내 과목 탭 (0개)',init:s=>(s.tab='mine',s),
-  script:[['wait',1200],['tap','.btnp[data-act=goTT]'],['wait',1000],['tap','.ttbtns .p'],['wait',1300],['tap','[data-act=nav][data-v=board]'],['wait',1800]]},
+  script:[['wait',1200],['tap','.btnp[data-act=goTT]'],['wait',1000],['tap','.ttbtns .p'],['wait',1300],['tap','[data-act=lecAdd]'],['wait',1200],['tap','[data-act=lecClose]'],['wait',900],['tap','[data-act=nav][data-v=board]'],['wait',1800]]},
  {t:'⑨ 내 과목 탭 (1개 이상)',init:s=>(s.tab='mine',s.mine=[COURSES[0]],s.chip=label(COURSES[0]),s),
   script:[['wait',900],['wait',900],['tap','[data-act=scrap]'],['wait',1100],['tap','[data-act=scrap]'],['wait',700],['tap','[data-act=addCourse]'],['wait',1500]]},
  {t:'⑩ 시간표',init:s=>(s.view='tt',s.tab='mine',s),
-  script:[['wait',1000],['tap','.ttbtns .p'],['wait',1400],['tap','[data-act=nav][data-v=board]'],['wait',1800]]},
+  script:[['wait',1000],['tap','.ttbtns .p'],['wait',1300],['tap','[data-act=lecDetail]'],['wait',1300],['tap','[data-act=roomOpen]'],['wait',1500],['tap','[data-act=roomBoard]'],['wait',1800]]},
 ];
 
 /* ---------- render pieces ---------- */
@@ -528,7 +592,7 @@ const SOON='프로토타입에서는 아직 준비 중인 화면이에요';
 const topbar=`<div class="topbar"><div class="logo">${logoSvg(28)}이화이언</div><div class="icons">
   <button data-act="msg" data-v="${SOON}" aria-label="검색">${ic('search',25,1.9)}</button><button data-act="msg" data-v="알림이 없어요" aria-label="알림">${ic('bell',25,1.9)}</button>
   <button data-act="msg" data-v="${SOON}" aria-label="쪽지">${ic('chat',25,1.9)}</button><button data-act="drawer" aria-label="메뉴">${ic('menu',25,1.9)}</button><span class="red"></span></div></div>`;
-const MENU=[['board','이화 계보'],['tt','시간표'],['x','강의실'],['x','평점계산기']];
+const MENU=[['board','이화 계보'],['tt','시간표'],['room','강의실'],['x','평점계산기']];
 const selectBox=(t,open,blocked)=>`<div class="selwrap"><button class="board" ${blocked?`data-act="msg" data-v="${SOON}"`:'data-act="menu"'}>${t} <span style="color:#B5BABE;transform:rotate(${open?180:0}deg);transition:transform .2s;display:flex">${ic('chev',16)}</span></button>
   ${open?`<div class="menu">${MENU.map(([v,l])=>`<button class="${l===t?'on':''}" data-act="nav" data-v="${v}">${l}</button>`).join('')}</div>`:''}</div>`;
 const tabbar=a=>`<div class="tabbar">${[['home','홈','home'],['cap','캠퍼스','board'],['doc','게시판','x'],['horn','공지사항','x'],['user','마이페이지','x']].map(([i,l,v],k)=>`<button class="${k===a?'on':''}" data-act="nav" data-v="${v}">${icf(i)}${l}</button>`).join('')}</div>`;
@@ -559,7 +623,7 @@ class Phone{
     this.el.addEventListener('pointerdown',e=>{ if(e.isTrusted&&this.demoing) this.stopDemo(); });
     this.el.addEventListener('click',e=>{const t=e.target.closest('[data-act]'); if(t) this.act(t.dataset.act,t.dataset,t);});
     this.el.addEventListener('input',e=>this.onInput(e));
-    this.el.addEventListener('keydown',e=>{ if(e.key==='Enter'&&e.target.classList.contains('q-input')&&this.s.q.trim()) this.act('textSearch',{}); });
+    this.el.addEventListener('keydown',e=>{ if(e.key==='Enter'&&e.target.classList.contains('q-input')&&this.s.q.trim()) this.act('textSearch',{}); if(e.key==='Enter'&&e.target.dataset.lq!==undefined) e.target.blur(); });
   }
   load(i){ this.def=SCREENS[i]; this.stopDemo(); this.reset(); this.fx.add('fade'); this.render(); }
   reset(){ clearTimeout(this.toastT); clearTimeout(this.msgT); this.s=this.def.init(base()); this.fx.clear(); this.lastCount=null; this.render(); }
@@ -593,6 +657,7 @@ class Phone{
   onInput(e){
     const t=e.target, s=this.s;
     if(t.classList.contains('q-input')){ s.q=t.value; this.q('.results').innerHTML=this.searchResults(); this.q('.sin').classList.toggle('has',!!t.value); }
+    else if(t.dataset.lq!==undefined){ s.lq=t.value; s.lecPage=0; this.q('.lecres').innerHTML=this.lecList(); this.q('.pager').outerHTML=this.pager(); }
     else if(t.dataset.wf){ s.wd[t.dataset.wf]=t.dataset.wf==='year'?+t.value:t.value; this.updateWrite(); }
     else if(t.dataset.w){
       s.draft[t.dataset.w]=(t.dataset.w==='from'||t.dataset.w==='to')?+t.value:t.value;
@@ -648,14 +713,28 @@ class Phone{
       case 'nav': {
         s.menu=false; s.drawer=false;
         if(d.v==='x'){ this.showMsg(SOON); break; }
-        const to={home:'home',tt:'tt',board:'list'}[d.v]; if(!to) return;
+        if(d.v==='room'&&!s.room){ this.showMsg('시간표 > 강의 검색에서 강의를 골라 강의실에 들어가요'); break; }
+        const to={home:'home',tt:'tt',board:'list',room:'room'}[d.v]; if(!to) return;
         if(s.view===to){ this.render(); return; }
         s.view=to; s.sheet=false; s.toast=false; fx.add('fade');
         if(to==='list'&&s.chip!=='all'&&!s.mine.some(c=>label(c)===s.chip)) s.chip='all';
         break; }
-      case 'ttAdd': { const nx=TT_POOL.find(c=>!s.mine.some(m=>label(m)===label(c)));
+      case 'ttAdd': { const nx=TT_POOL.find(c=>!s.mine.some(m=>label(m)===label(c)))||LECS.find(c=>!s.mine.some(m=>label(m)===label(c)));
         if(!nx){ this.showMsg('추가할 수 있는 예시 강의를 모두 넣었어요'); break; }
         s.mine.push(nx); this.lastAdded=label(nx); fx.add('grow'); break; }
+      case 'lecOpen': s.view='lec'; s.lq=''; s.lecBy=s.lecBy||'강의명'; s.lecPage=0; s.lecDetail=null; s.menu=false; fx.add('push'); break;
+      case 'lecClose': s.view='tt'; s.lecDetail=null; fx.add('back'); break;
+      case 'lecBy': s.lecBy=s.lecBy==='강의명'?'교수명':'강의명'; s.lecPage=0; break;
+      case 'lecGo': s.lq=(this.q('.lsin input')?.value||''); s.lecPage=0; break;
+      case 'lecReset': s.lq=''; s.lecPage=0; break;
+      case 'lecPage': s.lecPage=Math.max(0,Math.min(+d.v,this.lecPages()-1)); this.q('.lecbody')&&(this.q('.lecbody').scrollTop=0); break;
+      case 'lecAdd': { const c=lecOf(d.v); if(!c) return;
+        if(s.mine.some(m=>label(m)===d.v)){ this.showMsg('이미 시간표에 있는 강의예요'); break; }
+        s.mine.push(c); this.lastAdded=d.v; fx.add('grow'); this.showMsg('시간표에 추가했어요 · 이화 계보 ‘내 과목’에도 보여요'); break; }
+      case 'lecDetail': s.lecDetail=d.v; break;
+      case 'lecDetailClose': s.lecDetail=null; break;
+      case 'roomOpen': s.room=s.lecDetail; s.lecDetail=null; s.view='room'; s.menu=false; fx.add('push'); break;
+      case 'roomBoard': { const c=lecOf(s.room); s.selected=c; s.view='list'; s.tab='all'; s.sort=null; s.liked=s.scrap=false; s.menu=false; fx.add('push'); fx.add('cards'); break; }
       case 'ttRemove': s.mine=s.mine.filter(c=>label(c)!==d.v); if(s.chip===d.v) s.chip='all'; this.showMsg('시간표에서 뺐어요 · 내 과목에서도 빠져요'); break;
       case 'chip': s.chip=d.v; fx.add('cards'); break;
       case 'addCourse': s.view='tt'; s.menu=false; fx.add('fade'); break;
@@ -672,6 +751,7 @@ class Phone{
         let pre=null;
         if(s.view==='list'&&s.tab!=='mine'&&s.selected&&!s.selected.text&&s.selected.p) pre=s.selected;
         if(s.view==='list'&&s.tab==='mine'&&s.chip!=='all'){ const c=s.mine.find(m=>label(m)===s.chip); if(c&&c.p) pre=c; }
+        if(s.view==='room') pre=lecOf(s.room)||null;
         s.wd={course:pre,year:2026,sem:2,kind:null,content:'',img:0,pre:!!pre}; s.writeFrom=s.view; s.view='write'; s.toast=false; fx.add('push'); break; }
       case 'wPick': s.searchFor='write'; s.q=''; s.view='search'; fx.add('push'); break;
       case 'wCourse': s.wd.course=s.mine.filter(m=>m.p)[+d.i]; s.wd.pre=false; fx.add('wcourse'); break;
@@ -830,42 +910,100 @@ class Phone{
       </div></div>
       <div class="wfoot"><button class="no" data-act="wCancel">취소</button><button class="ok" data-act="wSubmit" ${this.writeReady()?'':'disabled'}>등록</button></div>`;
   }
-  ttView(){
+  ttGrid(){
     const s=this.s, days=['월','화','수','목','금','토','일'], H0=8, H1=19, hh=56, top=29;
     const col=d=>`calc(34px + (100% - 34px) * ${d} / 7 + 1px)`, w=`calc((100% - 34px) / 7 - 1px)`;
     let g=`<div class="row hd"><div></div>${days.map(d=>`<div>${d}</div>`).join('')}</div>`;
     for(let h=H0;h<H1;h++) g+=`<div class="row hr"><div>${pad(h)}</div>${'<div></div>'.repeat(7)}</div>`;
     s.mine.forEach((c,i)=>{
-      const [ds,st,du]=SLOTS[c.n]||[[4],9+i*1.5,1.5], cls=this.fx.has('grow')&&this.lastAdded===label(c)?'grow':'';
+      const [ds,st,du]=SLOTS[label(c)]||[[5],9+i*1.5,1.5], cls=this.fx.has('grow')&&this.lastAdded===label(c)?'grow':'';
       ds.forEach(dd=>{ g+=`<button class="blk ${cls}" data-act="ttRemove" data-v="${esc(label(c))}" title="누르면 시간표에서 빼요" style="background:${TT_COLORS[i%TT_COLORS.length]};left:${col(dd)};width:${w};top:${top+(st-H0)*(hh+1)}px;height:${du*(hh+1)-1}px"><b>${esc(c.n)}</b><small>${c.p||'교수 전체'}</small></button>`; });
     });
+    return `<div class="tt">${g}</div>`;
+  }
+  lecFiltered(){ const s=this.s, q=(s.lq||'').trim(); return q?LECS.filter(c=>(s.lecBy==='교수명'?c.p:c.n).includes(q)):LECS; }
+  lecPages(){ return Math.max(1,Math.ceil(this.lecFiltered().length/5)); }
+  lecList(){
+    const s=this.s, l=this.lecFiltered(), pg=Math.min(s.lecPage||0,this.lecPages()-1);
+    if(!l.length) return `<div class="lnone">‘${esc(s.lq.trim())}’ ${s.lecBy==='교수명'?'교수님의':''} 강의가 없어요</div>`;
+    return l.slice(pg*5,pg*5+5).map(c=>{ const on=s.mine.some(m=>label(m)===label(c)), L=esc(label(c));
+      return `<div class="lec"><div class="in"><div class="m1"><span>${c.sec}</span><span>${esc(c.p)}</span><span>${c.col}</span></div>
+        <div class="nm">${esc(c.n)}</div><div class="m2"><span>${c.gr}학년</span><span>${c.kind}</span><span>${c.cr} 학점</span><span>${c.code}</span></div></div>
+        <div class="bt"><button class="dt" data-act="lecDetail" data-v="${L}">상세</button><button class="ad ${on?'done':''}" data-act="lecAdd" data-v="${L}">${on?'추가됨':'강의 추가'}</button></div></div>`; }).join('');
+  }
+  pager(){
+    const n=this.lecPages(), pg=Math.min(this.s.lecPage||0,n-1);
+    const dbl=d=>`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ${d?'style="transform:scaleX(-1)"':''}><path d="M11 17l-5-5 5-5M18 17l-5-5 5-5"/></svg>`;
+    const one=d=>ic('back',20,2).replace('<svg',`<svg ${d?'style="transform:scaleX(-1)"':''}`);
+    return `<div class="pager"><button class="ar" data-act="lecPage" data-v="0" ${pg?'':'disabled'}>${dbl()}</button><button class="ar" data-act="lecPage" data-v="${pg-1}" ${pg?'':'disabled'}>${one()}</button>
+      ${Array.from({length:n},(_,k)=>`<button class="${k===pg?'on':''}" data-act="lecPage" data-v="${k}">${k+1}</button>`).join('')}
+      <button class="ar" data-act="lecPage" data-v="${pg+1}" ${pg<n-1?'':'disabled'}>${one(1)}</button><button class="ar" data-act="lecPage" data-v="${n-1}" ${pg<n-1?'':'disabled'}>${dbl(1)}</button></div>`;
+  }
+  lecView(){
+    const s=this.s, c=s.lecDetail&&lecOf(s.lecDetail);
+    const reset=`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>`;
+    let h=`${statusBar}<div class="lecv"><div class="lechd"><button data-act="lecClose" aria-label="닫기">${ic('x',26,1.8)}</button></div>
+      <div class="lectt">${this.ttGrid()}</div>
+      <div class="lecbody">
+        <div class="lctl"><button class="dd" data-act="msg" data-v="시간표 보기 방식은 준비 중이에요">${ic('chev',16)}기본</button><button class="fl" data-act="msg" data-v="강의 필터는 준비 중이에요">${ic('filter',18,1.6)}필터</button></div>
+        <div class="lhr"></div>
+        <div class="lctl"><button class="dd" data-act="lecBy" style="min-width:110px">${ic('chev',16)}${s.lecBy}</button>
+          <label class="lsin">${ic('search',18)}<input data-lq value="${esc(s.lq||'')}" placeholder="검색어를 입력하세요."></label>
+          <button class="lgo" data-act="lecGo" aria-label="검색">${ic('search',20,2.2)}</button><button class="lrs" data-act="lecReset" aria-label="초기화">${reset}</button></div>
+        <div class="lhr" style="margin-bottom:0"></div>
+        <div class="lecres">${this.lecList()}</div>
+      </div>${this.pager()}</div>`;
+    if(c) h+=`<div class="lmdim" data-act="lecDetailClose"></div><div class="lmd"><div class="h"><h3>강의 상세</h3><button data-act="lecDetailClose" aria-label="닫기">${ic('x',22,1.8)}</button></div>
+      <div class="kv"><span class="k">학수번호/분반</span><span class="v">${c.code}/${c.sec}</span><span class="k">교과목 구분</span><span class="v">${c.kind}</span>
+        <span class="k">강의명</span><span class="v">${esc(c.n)}</span><span class="k">교수명</span><span class="v">${esc(c.p)}</span>
+        <span class="k">장소명</span><span class="v">${c.place}</span><span class="k">시간/요일</span><span class="v">${c.time}</span><span class="k">평점 및 응답 수</span><span class="v">-</span></div>
+      <button class="go" data-act="roomOpen">자세히 보기</button></div>`;
+    return h;
+  }
+  roomView(){
+    const s=this.s, c=lecOf(s.room);
+    return `${statusBar}<div class="scroll room"><div class="stk">${topbar}${selectBox('강의실',s.menu)}</div>
+      <div class="title"><h2>강의실</h2></div>
+      <div class="rbtns"><button data-act="msg" data-v="강의평가 작성은 준비 중이에요">강의평가 작성</button><button data-act="write">계보 작성</button><button data-act="roomBoard">계보 모아보기</button></div>
+      <div class="kv"><span class="k">학수번호/분반</span><span class="v">${c.code}/${c.sec}</span><span class="k">교과목 구분</span><span class="v">${c.kind}</span>
+        <span class="k">강의명</span><span class="v">${esc(c.n)}</span><span class="k">(구)강의명</span><span class="v">-</span>
+        <span class="k">개설학부/전공</span><span class="v">${c.col}</span><span class="k">학년</span><span class="v">${c.gr}</span>
+        <span class="k">최종 개설 년도 및 학기</span><span class="v">2026년도 2학기</span><span class="k">교수명</span><span class="v">${esc(c.p)}</span><span class="k">학점</span><span class="v">${c.cr.toFixed(1)}</span></div>
+      <div class="rsec">강의평가 통계</div>
+      <div class="rstat"><span class="k">평점 및 응답 수</span><span class="v">-</span><span class="k">학점</span><span class="v">-</span><span class="k">과제</span><span class="v">-</span><span class="k">조모임</span><span class="v">-</span><span class="k">성적</span><span class="v">-</span></div>
+      <div style="height:20px"></div></div>${tabbar(1)}`;
+  }
+  ttView(){
+    const s=this.s;
     const arrow=ic('back',16,2).replace('<svg','<svg style="transform:scaleX(-1)"');
     return `${statusBar}<div class="scroll"><div class="stk">${topbar}${selectBox('시간표',s.menu)}</div>
       <div class="title"><h2>시간표</h2><p>나만의 시간표, 이화이언에서 간편하게 만들어 보세요.</p></div>
       <div class="sem"><button data-act="msg" data-v="이전 학기 시간표는 준비 중이에요">${ic('back',22,2)}</button><h3>2026년 2학기</h3><button data-act="msg" data-v="다음 학기 시간표는 준비 중이에요" style="transform:scaleX(-1)">${ic('back',22,2)}</button><button class="add" data-act="msg" data-v="${SOON}">시간표 추가</button></div>
       <div class="ttcard"><span class="k">시간표 제목</span><span class="v">내 시간표</span><span class="lk"><button data-act="msg" data-v="${SOON}">설정 ${arrow}</button><button data-act="msg" data-v="${SOON}">삭제 ${arrow}</button></span>
         <span class="k">총 학점</span><span class="v ${this.fx.has('grow')?'tick':''}" style="display:inline-block">${(s.mine.length*3).toFixed(1)}</span><span></span></div>
-      <div class="ttbtns"><button class="p" data-act="ttAdd">강의 검색</button><button class="s" data-act="msg" data-v="예시에서는 ‘강의 검색’으로 추가해 주세요">강의 직접 추가</button></div>
-      <div class="tt">${g}</div>
+      <div class="ttbtns"><button class="p" data-act="lecOpen">강의 검색</button><button class="s" data-act="ttAdd">강의 직접 추가</button></div>
+      ${this.ttGrid()}
       <p class="ttnote">여기에 등록한 강의가 이화계보 ‘내 과목’에 자동으로 보여요. 강의 블록을 누르면 시간표에서 빠져요.</p></div>${tabbar(1)}`;
   }
   drawer(){
     const an=this.fx.has('drawer')?'in':'', v=this.s.view;
     const grp=(t,open)=>`<button class="gh ${open?'on':''}" ${open?'':`data-act="msg" data-v="${SOON}"`}>${t}<span style="display:flex;${open?'transform:rotate(180deg)':''}">${ic('chev',18,2)}</span></button>`;
-    const item=(t,act)=>`<button class="it ${act&&((act==='tt'&&v==='tt')||(act==='board'&&v==='list'))?'cur':''}" ${act?`data-act="nav" data-v="${act}"`:`data-act="msg" data-v="${SOON}"`}>${t}</button>`;
+    const item=(t,act)=>`<button class="it ${act&&((act==='tt'&&v==='tt')||(act==='board'&&v==='list')||(act==='room'&&v==='room'))?'cur':''}" ${act?`data-act="nav" data-v="${act}"`:`data-act="msg" data-v="${SOON}"`}>${t}</button>`;
     return `<div class="ddim ${an}" data-act="drawerClose"></div><aside class="drawer ${an}">
       <div class="dh"><h3>메뉴</h3><button data-act="drawerClose" aria-label="메뉴 닫기"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 17l-5-5 5-5M18 17l-5-5 5-5"/></svg></button></div>
       <div class="prof"><span class="av"></span>닉네임</div><div class="lv"><i></i></div>
-      <nav>${grp('이화이언')}${grp('캠퍼스',true)}<div class="items">${item('시간표','tt')}${item('평점계산기')}${item('강의실')}${item('이화 계보','board')}</div>
+      <nav>${grp('이화이언')}${grp('캠퍼스',true)}<div class="items">${item('시간표','tt')}${item('평점계산기')}${item('강의실','room')}${item('이화 계보','board')}</div>
       ${grp('벗들의 화원')}${grp('라이프화원')}${grp('진로화원')}</nav></aside>`;
   }
   render(){
     const s=this.s, fx=this.fx;
     const prev=this.el.querySelector('.scroll'), st=prev?prev.scrollTop:0, sameView=this.lastView===s.view;
-    const v=s.view, html=v==='search'?this.searchView():v==='tt'?this.ttView():v==='home'?this.homeView():v==='post'?this.postView():v==='write'?this.writeView():this.listView();
+    const keep=['.lectt','.lecbody'].map(k=>[k,this.el.querySelector(k)?.scrollTop||0]);
+    const v=s.view, html=v==='search'?this.searchView():v==='tt'?this.ttView():v==='home'?this.homeView():v==='post'?this.postView():v==='write'?this.writeView():v==='lec'?this.lecView():v==='room'?this.roomView():this.listView();
     const vc=fx.has('push')?'fx-push':fx.has('back')?'fx-back':fx.has('fade')?'fx-fade':'';
     this.el.innerHTML=`<div class="view ${vc}">${html}${s.menu?'<div class="mdim" data-act="menuClose"></div>':''}${s.drawer?this.drawer():''}${s.msg?`<div class="toast msg ${fx.has('msg')?'in':''}">${esc(s.msg)}</div>`:''}</div>`;
     const sc=this.el.querySelector('.scroll'); if(sc&&sameView&&!fx.has('fade')) sc.scrollTop=st;
+    if(sameView) for(const [k,y] of keep){ const e=this.el.querySelector(k); if(e) e.scrollTop=y; }
     this.lastView=v; if(!s.sheet) this.lastCount=null; fx.clear();
   }
 }
