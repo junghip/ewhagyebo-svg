@@ -91,6 +91,8 @@ body{display:flex;align-items:center;justify-content:center}
 .band .c{height:30px;padding:0 10px;border-radius:15px;font-size:14px;font-weight:500;color:var(--sub);display:inline-flex;align-items:center;gap:4px;flex:none;transition:background .2s,color .2s}
 .band .c.on{background:var(--gl);color:var(--g);font-weight:600;padding:0 12px}
 .band .cnt{font-size:13px;font-weight:500;color:var(--sub);padding:0 6px 0 4px;flex:none}
+.band.mc .c.on{background:var(--g);color:#fff}
+.band.mc .c.add{background:#5A615E;color:#fff;padding:0 12px}
 .band .clr{margin-left:auto;font-size:13px;font-weight:500;color:var(--g);padding:0 4px;flex:none}
 .l3{display:flex;align-items:center;height:48px;margin-top:10px;padding:0 20px;border-bottom:1px solid var(--line);font-size:13px;color:var(--sub)}
 .l3 .t{display:flex;align-items:center;gap:5px;height:48px;transition:color .2s}
@@ -515,7 +517,7 @@ const SCREENS=[
  {t:'⑧ 내 과목 탭 (0개)',init:s=>(s.tab='mine',s),
   script:[['wait',1200],['tap','.btnp[data-act=goTT]'],['wait',1000],['tap','.ttbtns .p'],['wait',1300],['tap','[data-act=nav][data-v=board]'],['wait',1800]]},
  {t:'⑨ 내 과목 탭 (1개 이상)',init:s=>(s.tab='mine',s.mine=[COURSES[0]],s.chip=label(COURSES[0]),s),
-  script:[['wait',900],['tap','[data-act=chip][data-v=all]'],['wait',900],['tap','[data-act=chip][data-i="0"]'],['wait',900],['tap','[data-act=scrap]'],['wait',1100],['tap','[data-act=scrap]'],['wait',700],['tap','[data-act=addCourse]'],['wait',1500]]},
+  script:[['wait',900],['wait',900],['tap','[data-act=scrap]'],['wait',1100],['tap','[data-act=scrap]'],['wait',700],['tap','[data-act=addCourse]'],['wait',1500]]},
  {t:'⑩ 시간표',init:s=>(s.view='tt',s.tab='mine',s),
   script:[['wait',1000],['tap','.ttbtns .p'],['wait',1400],['tap','[data-act=nav][data-v=board]'],['wait',1800]]},
 ];
@@ -704,6 +706,7 @@ class Phone{
   /* ----- views ----- */
   listView(){
     const s=this.s, fx=this.fx, c=conds(s.filter), mine=s.tab==='mine', sel=s.selected&&!mine;
+    if(s.mine.length&&!s.mine.some(m=>label(m)===s.chip)) s.chip=label(s.mine[0]); /* '모두' 없음: 항상 과목 하나 선택 */
     const l=listFor(s,s.filter);
     let h=`${statusBar}<div class="scroll"><div class="stk">${topbar}${selectBox('이화 계보',s.menu)}</div>
       <div class="title"><h2>이화 계보</h2><p>강의에 대한 족보를 확인해 보세요.</p></div>
@@ -719,9 +722,9 @@ class Phone{
         <button class="btnp" data-act="goTT">${ic('cal',18)}시간표로 이동</button></div>`;
     }else{
       if(mine){
-        body+=`<div class="band"><button class="c ${s.chip==='all'?'on':''}" data-act="chip" data-v="all">모두</button>
+        body+=`<div class="band mc">
           ${s.mine.map((m,i)=>`<button class="c ${s.chip===label(m)?'on':''}" data-act="chip" data-i="${i}" data-v="${esc(label(m))}">${esc(m.n)}</button>`).join('')}
-          <button class="c" data-act="addCourse">+ 과목 추가</button></div>`;
+          <button class="c add" data-act="addCourse">+ 과목 추가</button></div>`;
       }
       if(c.length){
         body+=`<div class="band"><span class="cnt">글 ${l.length}개</span>
