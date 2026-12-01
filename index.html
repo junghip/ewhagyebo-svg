@@ -666,9 +666,10 @@ class Phone{
   }
   searchView(){
     const q=this.s.q;
-    return `${statusBar}${topbar}<div class="shead"><button class="back" data-act="back">${ic('back',22)}</button>
+    return `${statusBar}<div class="pnav" style="border-bottom:0"><button data-act="back" aria-label="뒤로">${ic('back',22)}</button><h3>강의 검색</h3><span style="width:38px"></span></div>
+      <div class="shead" style="padding:4px 16px 12px">
       <label class="sin ${q?'has':''}"><span style="color:#444">${ic('search',18)}</span><input class="q-input" placeholder="과목명 또는 교수명" value="${esc(q)}" autocomplete="off"><span class="x" data-act="clearQ">${ic('x',14)}</span></label></div>
-      <div class="scroll" style="top:calc(var(--sb) + 120px)"><div class="results">${this.searchResults()}</div></div>${tabbar(1)}`;
+      <div class="scroll" style="top:calc(var(--sb) + 113px)"><div class="results">${this.searchResults()}</div></div>${tabbar(1)}`;
   }
   homeView(){
     const s=this.s, pin=`<svg class="bpin" width="22" height="24" viewBox="0 0 22 24"><path d="M9 13 3 22" stroke="#9A9A9A" stroke-width="1.6" stroke-linecap="round"/><circle cx="13" cy="8" r="6.5" fill="#E5302A"/><circle cx="11" cy="6" r="2" fill="#FF8A80"/></svg>`;
