@@ -1,0 +1,987 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2920" height="4084" viewBox="0 0 2920 4084">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6E56CF"/></marker></defs>
+<rect id="배경" width="2920" height="4084" fill="#F3F4F3"/>
+<text x="320" y="60" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="40" font-weight="600" fill="#111111">이화계보 목록 개선안 — 화면 흐름</text>
+<text x="320" y="92" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="400" fill="#555555">보라색 화살표 = 누르면 이동하는 화면 · 점선 원 = 누르는 곳 · 노란 메모 = 바뀐 기능</text>
+<g id="① 기본 화면">
+<clipPath id="clip1"><rect x="320" y="260" width="390" height="844" rx="0"/></clipPath>
+<g clip-path="url(#clip1)">
+<rect x="320.0" y="260.0" width="390.0" height="844.0" rx="0" fill="#FFFFFF" stroke="#D0D3D1" stroke-width="1"/>
+<circle cx="344.0" cy="292.0" r="7" fill="#3E9C78"/>
+<circle cx="352.0" cy="292.0" r="7" fill="#22775A"/>
+<text x="364.0" y="299.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="19" font-weight="600" fill="#222222" text-anchor="start">이화이언</text>
+<g transform="translate(582.0,281.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<g transform="translate(614.0,281.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></g>
+<g transform="translate(646.0,281.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 7 0 1 1 3 5.5L4 20l1-4a7 7 0 0 1-1-4z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></g>
+<g transform="translate(678.0,281.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></g>
+<circle cx="625.0" cy="282.0" r="3.5" fill="#E5484D"/>
+<rect x="336.0" y="322.0" width="358.0" height="42.0" rx="10" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="356.0" y="348.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#333333" text-anchor="start">이화 계보</text>
+<g transform="translate(664.0,335.0) scale(0.6667)" fill="none" stroke="#888888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></g>
+<text x="336.0" y="406.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="24" font-weight="600" fill="#333333" text-anchor="start">이화 계보</text>
+<text x="336.0" y="428.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">강의에 대한 족보를 확인해 보세요.</text>
+<rect x="336.0" y="442.0" width="358.0" height="38.0" rx="8" fill="#F6F7F6"/>
+<g transform="translate(350.0,452.0) scale(0.7500)" fill="none" stroke="#3E9C78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h4l6 4V6L7 10z"/><path d="M17 9a4 4 0 0 1 0 6"/></g>
+<text x="376.0" y="466.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="start">이화이언 이화계보 게시판 정책</text>
+<rect x="336.0" y="496.0" width="308.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<g transform="translate(352.0,509.0) scale(0.7500)" fill="none" stroke="#444444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<text x="378.0" y="523.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#666666" text-anchor="start">강의 찾기</text>
+<rect x="650.0" y="496.0" width="44.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<g transform="translate(663.0,509.0) scale(0.7500)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16l-6 7v6l-4 2v-8z"/></g>
+<text x="336.0" y="572.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="600" fill="#222222" text-anchor="start">전체</text>
+<text x="384.0" y="572.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="500" fill="#767676" text-anchor="start">내 과목 0</text>
+<rect x="336.0" y="594.0" width="76.0" height="30.0" rx="15.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="348.0" y="613.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">공감한 글</text>
+<rect x="418.0" y="594.0" width="88.1" height="30.0" rx="15.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="430.0" y="613.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">스크랩한 글</text>
+<text x="694.0" y="614.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#333333" text-anchor="end">최신순</text>
+<g transform="translate(639.7,602.0) scale(0.5833)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></g>
+<rect x="336.0" y="648.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="342.0" y="663.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2026년도</text>
+<rect x="401.2" y="648.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="407.2" y="663.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2학기</text>
+<rect x="446.2" y="648.0" width="56.6" height="22.0" rx="3" fill="#E6F3EC"/>
+<text x="452.2" y="663.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">중간고사</text>
+<text x="336.0" y="692.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">전자회로II/김OO</text>
+<g transform="translate(336.0,710.0) scale(0.5417)" fill="none" stroke="#1F6F52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-8 7"/></g>
+<text x="353.0" y="721.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">2</text>
+<text x="370.0" y="721.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<g transform="translate(382.0,710.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="399.0" y="721.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">5</text>
+<text x="413.7" y="721.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="423.7" y="721.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">3시간 전</text>
+<path d="M320 738 H710" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="336.0" y="752.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="342.0" y="767.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2026년도</text>
+<rect x="401.2" y="752.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="407.2" y="767.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2학기</text>
+<rect x="446.2" y="752.0" width="34.3" height="22.0" rx="3" fill="#E6F3EC"/>
+<text x="452.2" y="767.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">퀴즈</text>
+<text x="336.0" y="796.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">디지털통신/박OO</text>
+<text x="336.0" y="820.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">세번째 퀴즈 (만점 10점) systematic code인 경우이고, 각각 …</text>
+<g transform="translate(336.0,838.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="353.0" y="849.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">11</text>
+<text x="374.4" y="849.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="384.4" y="849.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">3시간 전</text>
+<path d="M320 866 H710" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="336.0" y="880.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="342.0" y="895.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2026년도</text>
+<rect x="401.2" y="880.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="407.2" y="895.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2학기</text>
+<rect x="446.2" y="880.0" width="56.6" height="22.0" rx="3" fill="#E6F3EC"/>
+<text x="452.2" y="895.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">중간고사</text>
+<text x="336.0" y="924.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">주제로살펴보는서양사/김OO</text>
+<g transform="translate(336.0,942.0) scale(0.5417)" fill="none" stroke="#1F6F52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-8 7"/></g>
+<text x="353.0" y="953.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">4</text>
+<text x="370.0" y="953.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<g transform="translate(382.0,942.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="399.0" y="953.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">18</text>
+<text x="420.4" y="953.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="430.4" y="953.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">3시간 전</text>
+<path d="M320 970 H710" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="666.0" cy="994.0" r="28" fill="#000000" fill-opacity="0.12"/>
+<circle cx="666.0" cy="992.0" r="28" fill="#1E9E7A"/>
+<g transform="translate(654.0,980.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"/><path d="M9 15l1-4 8-8 3 3-8 8z"/></g>
+<rect x="320.0" y="1036.0" width="390.0" height="68.0" rx="0" fill="#FFFFFF"/>
+<path d="M320 1036 H710" fill="none" stroke="#ECEDEC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(348.0,1048.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9H4z"/></g>
+<text x="359.0" y="1088.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">홈</text>
+<g transform="translate(426.0,1048.0) scale(0.9167)" fill="none" stroke="#22775A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></g>
+<text x="437.0" y="1088.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="600" fill="#22775A" text-anchor="middle">캠퍼스</text>
+<g transform="translate(504.0,1048.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></g>
+<text x="515.0" y="1088.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">게시판</text>
+<g transform="translate(582.0,1048.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h3l8 5V5L6 10z"/></g>
+<text x="593.0" y="1088.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">공지사항</text>
+<g transform="translate(660.0,1048.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></g>
+<text x="671.0" y="1088.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">마이페이지</text>
+</g></g>
+<text x="320.0" y="242.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="600" fill="#333333" text-anchor="start">① 기본 화면</text>
+<g id="② 필터 버튼을 누름">
+<clipPath id="clip94"><rect x="940" y="260" width="390" height="844" rx="0"/></clipPath>
+<g clip-path="url(#clip94)">
+<rect x="940.0" y="260.0" width="390.0" height="844.0" rx="0" fill="#FFFFFF" stroke="#D0D3D1" stroke-width="1"/>
+<circle cx="964.0" cy="292.0" r="7" fill="#3E9C78"/>
+<circle cx="972.0" cy="292.0" r="7" fill="#22775A"/>
+<text x="984.0" y="299.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="19" font-weight="600" fill="#222222" text-anchor="start">이화이언</text>
+<g transform="translate(1202.0,281.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<g transform="translate(1234.0,281.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></g>
+<g transform="translate(1266.0,281.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 7 0 1 1 3 5.5L4 20l1-4a7 7 0 0 1-1-4z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></g>
+<g transform="translate(1298.0,281.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></g>
+<circle cx="1245.0" cy="282.0" r="3.5" fill="#E5484D"/>
+<rect x="956.0" y="322.0" width="358.0" height="42.0" rx="10" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="976.0" y="348.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#333333" text-anchor="start">이화 계보</text>
+<g transform="translate(1284.0,335.0) scale(0.6667)" fill="none" stroke="#888888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></g>
+<text x="956.0" y="406.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="24" font-weight="600" fill="#333333" text-anchor="start">이화 계보</text>
+<text x="956.0" y="428.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">강의에 대한 족보를 확인해 보세요.</text>
+<rect x="956.0" y="442.0" width="358.0" height="38.0" rx="8" fill="#F6F7F6"/>
+<g transform="translate(970.0,452.0) scale(0.7500)" fill="none" stroke="#3E9C78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h4l6 4V6L7 10z"/><path d="M17 9a4 4 0 0 1 0 6"/></g>
+<text x="996.0" y="466.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="start">이화이언 이화계보 게시판 정책</text>
+<rect x="956.0" y="496.0" width="308.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<g transform="translate(972.0,509.0) scale(0.7500)" fill="none" stroke="#444444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<text x="998.0" y="523.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#666666" text-anchor="start">강의 찾기</text>
+<rect x="1270.0" y="496.0" width="44.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<g transform="translate(1283.0,509.0) scale(0.7500)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16l-6 7v6l-4 2v-8z"/></g>
+<text x="956.0" y="572.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="600" fill="#222222" text-anchor="start">전체</text>
+<text x="1004.0" y="572.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="500" fill="#767676" text-anchor="start">내 과목 0</text>
+<rect x="956.0" y="594.0" width="76.0" height="30.0" rx="15.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="968.0" y="613.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">공감한 글</text>
+<rect x="1038.0" y="594.0" width="88.1" height="30.0" rx="15.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1050.0" y="613.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">스크랩한 글</text>
+<text x="1314.0" y="614.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#333333" text-anchor="end">최신순</text>
+<g transform="translate(1259.7,602.0) scale(0.5833)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></g>
+<rect x="956.0" y="648.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="962.0" y="663.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2026년도</text>
+<rect x="1021.2" y="648.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1027.2" y="663.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2학기</text>
+<rect x="1066.2" y="648.0" width="56.6" height="22.0" rx="3" fill="#E6F3EC"/>
+<text x="1072.2" y="663.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">중간고사</text>
+<text x="956.0" y="692.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">전자회로II/김OO</text>
+<g transform="translate(956.0,710.0) scale(0.5417)" fill="none" stroke="#1F6F52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-8 7"/></g>
+<text x="973.0" y="721.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">2</text>
+<text x="990.0" y="721.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<g transform="translate(1002.0,710.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1019.0" y="721.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">5</text>
+<text x="1033.7" y="721.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="1043.7" y="721.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">3시간 전</text>
+<path d="M940 738 H1330" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="956.0" y="752.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="962.0" y="767.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2026년도</text>
+<rect x="1021.2" y="752.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1027.2" y="767.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2학기</text>
+<rect x="1066.2" y="752.0" width="34.3" height="22.0" rx="3" fill="#E6F3EC"/>
+<text x="1072.2" y="767.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">퀴즈</text>
+<text x="956.0" y="796.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">디지털통신/박OO</text>
+<text x="956.0" y="820.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">세번째 퀴즈 (만점 10점) systematic code인 경우이고, 각각 …</text>
+<g transform="translate(956.0,838.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="973.0" y="849.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">11</text>
+<text x="994.4" y="849.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="1004.4" y="849.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">3시간 전</text>
+<path d="M940 866 H1330" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="956.0" y="880.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="962.0" y="895.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2026년도</text>
+<rect x="1021.2" y="880.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1027.2" y="895.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2학기</text>
+<rect x="1066.2" y="880.0" width="56.6" height="22.0" rx="3" fill="#E6F3EC"/>
+<text x="1072.2" y="895.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">중간고사</text>
+<text x="956.0" y="924.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">주제로살펴보는서양사/김OO</text>
+<g transform="translate(956.0,942.0) scale(0.5417)" fill="none" stroke="#1F6F52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-8 7"/></g>
+<text x="973.0" y="953.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">4</text>
+<text x="990.0" y="953.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<g transform="translate(1002.0,942.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1019.0" y="953.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">18</text>
+<text x="1040.4" y="953.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="1050.4" y="953.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">3시간 전</text>
+<path d="M940 970 H1330" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="940.0" y="260.0" width="390.0" height="844.0" rx="0" fill="#000000" fill-opacity="0.45"/>
+<path d="M940 600 Q940 582 958 582 H1312 Q1330 582 1330 600 V1104 H940 Z" fill="#FFFFFF" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1115.0" y="592.0" width="40.0" height="4.0" rx="2" fill="#D5D8D5"/>
+<text x="960.0" y="628.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="18" font-weight="600" fill="#222222" text-anchor="start">상세 검색</text>
+<g transform="translate(1288.0,612.0) scale(0.8333)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></g>
+<text x="960.0" y="658.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="600" fill="#222222" text-anchor="start">기간</text>
+<text x="990.0" y="658.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start">· 수강년도 기준</text>
+<rect x="960.0" y="670.0" width="48.2" height="34.0" rx="17.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="972.0" y="691.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">전체</text>
+<rect x="1014.2" y="670.0" width="71.2" height="34.0" rx="17.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1026.2" y="691.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">최근 1년</text>
+<rect x="1091.4" y="670.0" width="71.2" height="34.0" rx="17.0" fill="#E8F4EE" stroke="#22775A" stroke-width="1"/>
+<text x="1103.4" y="691.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#175C45" text-anchor="start">최근 3년</text>
+<rect x="1168.6" y="670.0" width="71.2" height="34.0" rx="17.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1180.6" y="691.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">최근 5년</text>
+<rect x="960.0" y="710.0" width="94.0" height="34.0" rx="17.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<g transform="translate(970.0,720.0) scale(0.5833)" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></g>
+<text x="990.0" y="731.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">직접 선택</text>
+<text x="960.0" y="766.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="600" fill="#222222" text-anchor="start">계보 종류</text>
+<text x="1018.0" y="766.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start">· 여러 개 선택</text>
+<rect x="960.0" y="778.0" width="48.2" height="34.0" rx="17.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="972.0" y="799.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">전체</text>
+<rect x="1014.2" y="778.0" width="72.4" height="34.0" rx="17.0" fill="#E8F4EE" stroke="#22775A" stroke-width="1"/>
+<text x="1026.2" y="799.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#175C45" text-anchor="start">중간고사</text>
+<rect x="1092.5" y="778.0" width="72.4" height="34.0" rx="17.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1104.5" y="799.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">기말고사</text>
+<rect x="1170.9" y="778.0" width="48.2" height="34.0" rx="17.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1182.9" y="799.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">퀴즈</text>
+<rect x="1225.1" y="778.0" width="51.8" height="34.0" rx="17.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1237.1" y="799.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">그 외</text>
+<text x="960.0" y="840.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="600" fill="#222222" text-anchor="start">단어</text>
+<rect x="960.0" y="852.0" width="350.0" height="44.0" rx="10" fill="#F4F5F4"/>
+<text x="974.0" y="879.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#444444" text-anchor="start">포함할 단어</text>
+<text x="1058.0" y="879.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#9A9A9A" text-anchor="start">예: 서술형</text>
+<rect x="960.0" y="904.0" width="350.0" height="44.0" rx="10" fill="#F4F5F4"/>
+<text x="974.0" y="931.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#444444" text-anchor="start">제외할 단어</text>
+<text x="1058.0" y="931.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#9A9A9A" text-anchor="start">이 단어가 들어간 글은 빼요</text>
+<rect x="960.0" y="964.0" width="92.0" height="52.0" rx="10" fill="#F4F5F4"/>
+<text x="1006.0" y="995.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="500" fill="#333333" text-anchor="middle">초기화</text>
+<rect x="1060.0" y="964.0" width="250.0" height="52.0" rx="10" fill="#22775A"/>
+<text x="1185.0" y="995.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">글 128개 보기</text>
+</g></g>
+<text x="940.0" y="242.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="600" fill="#333333" text-anchor="start">② 필터 버튼을 누름</text>
+<g id="③ 필터 적용 후">
+<clipPath id="clip213"><rect x="1560" y="260" width="390" height="844" rx="0"/></clipPath>
+<g clip-path="url(#clip213)">
+<rect x="1560.0" y="260.0" width="390.0" height="844.0" rx="0" fill="#FFFFFF" stroke="#D0D3D1" stroke-width="1"/>
+<circle cx="1584.0" cy="292.0" r="7" fill="#3E9C78"/>
+<circle cx="1592.0" cy="292.0" r="7" fill="#22775A"/>
+<text x="1604.0" y="299.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="19" font-weight="600" fill="#222222" text-anchor="start">이화이언</text>
+<g transform="translate(1822.0,281.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<g transform="translate(1854.0,281.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></g>
+<g transform="translate(1886.0,281.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 7 0 1 1 3 5.5L4 20l1-4a7 7 0 0 1-1-4z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></g>
+<g transform="translate(1918.0,281.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></g>
+<circle cx="1865.0" cy="282.0" r="3.5" fill="#E5484D"/>
+<rect x="1576.0" y="322.0" width="358.0" height="42.0" rx="10" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1596.0" y="348.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#333333" text-anchor="start">이화 계보</text>
+<g transform="translate(1904.0,335.0) scale(0.6667)" fill="none" stroke="#888888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></g>
+<text x="1576.0" y="406.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="24" font-weight="600" fill="#333333" text-anchor="start">이화 계보</text>
+<text x="1576.0" y="428.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">강의에 대한 족보를 확인해 보세요.</text>
+<rect x="1576.0" y="442.0" width="358.0" height="38.0" rx="8" fill="#F6F7F6"/>
+<g transform="translate(1590.0,452.0) scale(0.7500)" fill="none" stroke="#3E9C78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h4l6 4V6L7 10z"/><path d="M17 9a4 4 0 0 1 0 6"/></g>
+<text x="1616.0" y="466.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="start">이화이언 이화계보 게시판 정책</text>
+<rect x="1576.0" y="496.0" width="308.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<g transform="translate(1592.0,509.0) scale(0.7500)" fill="none" stroke="#444444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<text x="1618.0" y="523.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#666666" text-anchor="start">강의 찾기</text>
+<rect x="1890.0" y="496.0" width="44.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#22775A" stroke-width="1"/>
+<g transform="translate(1903.0,509.0) scale(0.7500)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16l-6 7v6l-4 2v-8z"/></g>
+<circle cx="1928.0" cy="500.0" r="9" fill="#22775A"/>
+<text x="1928.0" y="504.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="1576.0" y="569.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#555555" text-anchor="start">글 128개</text>
+<rect x="1632.0" y="550.0" width="83.6" height="28.0" rx="14" fill="#E8F4EE" stroke="#22775A" stroke-width="1"/>
+<text x="1644.0" y="568.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#175C45" text-anchor="start">최근 3년</text>
+<g transform="translate(1693.6,558.0) scale(0.5000)" fill="none" stroke="#175C45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></g>
+<rect x="1721.6" y="550.0" width="84.6" height="28.0" rx="14" fill="#E8F4EE" stroke="#22775A" stroke-width="1"/>
+<text x="1733.6" y="568.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#175C45" text-anchor="start">중간고사</text>
+<g transform="translate(1784.2,558.0) scale(0.5000)" fill="none" stroke="#175C45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></g>
+<text x="1934.0" y="569.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#22775A" text-anchor="end">모두 해제</text>
+<text x="1576.0" y="608.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="600" fill="#222222" text-anchor="start">전체</text>
+<text x="1624.0" y="608.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="500" fill="#767676" text-anchor="start">내 과목 0</text>
+<rect x="1576.0" y="630.0" width="76.0" height="30.0" rx="15.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1588.0" y="649.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">공감한 글</text>
+<rect x="1658.0" y="630.0" width="88.1" height="30.0" rx="15.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1670.0" y="649.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">스크랩한 글</text>
+<text x="1934.0" y="650.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#333333" text-anchor="end">최신순</text>
+<g transform="translate(1879.7,638.0) scale(0.5833)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></g>
+<rect x="1576.0" y="684.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1582.0" y="699.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2026년도</text>
+<rect x="1641.2" y="684.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1647.2" y="699.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2학기</text>
+<rect x="1686.2" y="684.0" width="56.6" height="22.0" rx="3" fill="#E6F3EC"/>
+<text x="1692.2" y="699.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">중간고사</text>
+<text x="1576.0" y="728.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">전자회로II/김OO</text>
+<g transform="translate(1576.0,746.0) scale(0.5417)" fill="none" stroke="#1F6F52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-8 7"/></g>
+<text x="1593.0" y="757.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">2</text>
+<text x="1610.0" y="757.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<g transform="translate(1622.0,746.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1639.0" y="757.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">5</text>
+<text x="1653.7" y="757.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="1663.7" y="757.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">3시간 전</text>
+<path d="M1560 774 H1950" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1576.0" y="788.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1582.0" y="803.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2026년도</text>
+<rect x="1641.2" y="788.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1647.2" y="803.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2학기</text>
+<rect x="1686.2" y="788.0" width="56.6" height="22.0" rx="3" fill="#E6F3EC"/>
+<text x="1692.2" y="803.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">중간고사</text>
+<text x="1576.0" y="832.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">주제로살펴보는서양사/김OO</text>
+<g transform="translate(1576.0,850.0) scale(0.5417)" fill="none" stroke="#1F6F52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-8 7"/></g>
+<text x="1593.0" y="861.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">4</text>
+<text x="1610.0" y="861.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<g transform="translate(1622.0,850.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1639.0" y="861.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">18</text>
+<text x="1660.4" y="861.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="1670.4" y="861.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">3시간 전</text>
+<path d="M1560 878 H1950" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1576.0" y="892.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1582.0" y="907.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2025년도</text>
+<rect x="1641.2" y="892.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1647.2" y="907.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2학기</text>
+<rect x="1686.2" y="892.0" width="56.6" height="22.0" rx="3" fill="#E6F3EC"/>
+<text x="1692.2" y="907.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">중간고사</text>
+<text x="1576.0" y="936.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">디지털통신/박OO</text>
+<text x="1576.0" y="960.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">2번 문제 증명 과정까지 적었어요</text>
+<g transform="translate(1576.0,978.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1593.0" y="989.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">27</text>
+<text x="1614.4" y="989.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="1624.4" y="989.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">25.10.24</text>
+<path d="M1560 1006 H1950" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="1906.0" cy="994.0" r="28" fill="#000000" fill-opacity="0.12"/>
+<circle cx="1906.0" cy="992.0" r="28" fill="#1E9E7A"/>
+<g transform="translate(1894.0,980.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"/><path d="M9 15l1-4 8-8 3 3-8 8z"/></g>
+<rect x="1560.0" y="1036.0" width="390.0" height="68.0" rx="0" fill="#FFFFFF"/>
+<path d="M1560 1036 H1950" fill="none" stroke="#ECEDEC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(1588.0,1048.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9H4z"/></g>
+<text x="1599.0" y="1088.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">홈</text>
+<g transform="translate(1666.0,1048.0) scale(0.9167)" fill="none" stroke="#22775A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></g>
+<text x="1677.0" y="1088.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="600" fill="#22775A" text-anchor="middle">캠퍼스</text>
+<g transform="translate(1744.0,1048.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></g>
+<text x="1755.0" y="1088.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">게시판</text>
+<g transform="translate(1822.0,1048.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h3l8 5V5L6 10z"/></g>
+<text x="1833.0" y="1088.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">공지사항</text>
+<g transform="translate(1900.0,1048.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></g>
+<text x="1911.0" y="1088.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">마이페이지</text>
+</g></g>
+<text x="1560.0" y="242.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="600" fill="#333333" text-anchor="start">③ 필터 적용 후</text>
+<g id="④ 검색창을 누름">
+<clipPath id="clip316"><rect x="320" y="1620" width="390" height="844" rx="0"/></clipPath>
+<g clip-path="url(#clip316)">
+<rect x="320.0" y="1620.0" width="390.0" height="844.0" rx="0" fill="#FFFFFF" stroke="#D0D3D1" stroke-width="1"/>
+<circle cx="344.0" cy="1652.0" r="7" fill="#3E9C78"/>
+<circle cx="352.0" cy="1652.0" r="7" fill="#22775A"/>
+<text x="364.0" y="1659.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="19" font-weight="600" fill="#222222" text-anchor="start">이화이언</text>
+<g transform="translate(582.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<g transform="translate(614.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></g>
+<g transform="translate(646.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 7 0 1 1 3 5.5L4 20l1-4a7 7 0 0 1-1-4z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></g>
+<g transform="translate(678.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></g>
+<circle cx="625.0" cy="1642.0" r="3.5" fill="#E5484D"/>
+<g transform="translate(334.0,1690.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></g>
+<rect x="368.0" y="1680.0" width="326.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#22775A" stroke-width="2"/>
+<g transform="translate(384.0,1693.0) scale(0.7500)" fill="none" stroke="#444444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<path d="M411 1692 V1712" fill="none" stroke="#22775A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="417.0" y="1707.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="400" fill="#9A9A9A" text-anchor="start">과목명 또는 교수명</text>
+<path d="M320 1736 H710" fill="none" stroke="#ECEDEC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="336.0" y="1770.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="600" fill="#222222" text-anchor="start">최근 검색</text>
+<text x="694.0" y="1770.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#555555" text-anchor="end">전체 삭제</text>
+<g transform="translate(336.0,1801.0) scale(0.6667)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g>
+<text x="362.0" y="1814.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#222222" text-anchor="start">전자회로II · 김OO</text>
+<g transform="translate(676.0,1803.0) scale(0.5417)" fill="none" stroke="#888888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></g>
+<path d="M336 1836 H694" fill="none" stroke="#F0F1F0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(336.0,1853.0) scale(0.6667)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g>
+<text x="362.0" y="1866.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#222222" text-anchor="start">디지털통신 · 박OO</text>
+<g transform="translate(676.0,1855.0) scale(0.5417)" fill="none" stroke="#888888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></g>
+<path d="M336 1888 H694" fill="none" stroke="#F0F1F0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="336.0" y="1922.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start">과목명이나 교수명을 입력하면</text>
+<text x="336.0" y="1942.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start">과목과 교수님을 함께 골라 검색할 수 있어요.</text>
+<rect x="320.0" y="2396.0" width="390.0" height="68.0" rx="0" fill="#FFFFFF"/>
+<path d="M320 2396 H710" fill="none" stroke="#ECEDEC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(348.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9H4z"/></g>
+<text x="359.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">홈</text>
+<g transform="translate(426.0,2408.0) scale(0.9167)" fill="none" stroke="#22775A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></g>
+<text x="437.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="600" fill="#22775A" text-anchor="middle">캠퍼스</text>
+<g transform="translate(504.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></g>
+<text x="515.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">게시판</text>
+<g transform="translate(582.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h3l8 5V5L6 10z"/></g>
+<text x="593.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">공지사항</text>
+<g transform="translate(660.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></g>
+<text x="671.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">마이페이지</text>
+</g></g>
+<text x="320.0" y="1602.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="600" fill="#333333" text-anchor="start">④ 검색창을 누름</text>
+<g id="⑤ '통합' 입력 중">
+<clipPath id="clip360"><rect x="940" y="1620" width="390" height="844" rx="0"/></clipPath>
+<g clip-path="url(#clip360)">
+<rect x="940.0" y="1620.0" width="390.0" height="844.0" rx="0" fill="#FFFFFF" stroke="#D0D3D1" stroke-width="1"/>
+<circle cx="964.0" cy="1652.0" r="7" fill="#3E9C78"/>
+<circle cx="972.0" cy="1652.0" r="7" fill="#22775A"/>
+<text x="984.0" y="1659.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="19" font-weight="600" fill="#222222" text-anchor="start">이화이언</text>
+<g transform="translate(1202.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<g transform="translate(1234.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></g>
+<g transform="translate(1266.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 7 0 1 1 3 5.5L4 20l1-4a7 7 0 0 1-1-4z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></g>
+<g transform="translate(1298.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></g>
+<circle cx="1245.0" cy="1642.0" r="3.5" fill="#E5484D"/>
+<g transform="translate(954.0,1690.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></g>
+<rect x="988.0" y="1680.0" width="326.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#22775A" stroke-width="2"/>
+<g transform="translate(1004.0,1693.0) scale(0.7500)" fill="none" stroke="#444444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<text x="1030.0" y="1707.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="500" fill="#222222" text-anchor="start">통합</text>
+<path d="M1060.9 1692 V1712" fill="none" stroke="#22775A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(1290.0,1695.0) scale(0.5833)" fill="none" stroke="#888888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></g>
+<path d="M940 1736 H1330" fill="none" stroke="#ECEDEC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="956.0" y="1766.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#555555" text-anchor="start">과목 · 교수 선택</text>
+<text x="956.0" y="1802.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="600" fill="#22775A" text-anchor="start">통합</text>
+<text x="982.0" y="1802.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#222222" text-anchor="start">적사고와글쓰기</text>
+<text x="956.0" y="1822.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start">김수경 교수</text>
+<text x="1314.0" y="1812.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="end">글 24</text>
+<path d="M956 1836 H1314" fill="none" stroke="#F0F1F0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="956.0" y="1860.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="600" fill="#22775A" text-anchor="start">통합</text>
+<text x="982.0" y="1860.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#222222" text-anchor="start">적사고와글쓰기</text>
+<text x="956.0" y="1880.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start">홍성훈 교수</text>
+<text x="1314.0" y="1870.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="end">글 12</text>
+<path d="M956 1894 H1314" fill="none" stroke="#F0F1F0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="956.0" y="1918.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="600" fill="#22775A" text-anchor="start">통합</text>
+<text x="982.0" y="1918.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#222222" text-anchor="start">적사고와글쓰기</text>
+<text x="956.0" y="1938.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start">교수 전체</text>
+<text x="1314.0" y="1928.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="end">글 61</text>
+<path d="M956 1952 H1314" fill="none" stroke="#F0F1F0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="956.0" y="1976.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="600" fill="#22775A" text-anchor="start">통합</text>
+<text x="982.0" y="1976.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#222222" text-anchor="start">과학의이해</text>
+<text x="956.0" y="1996.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start">이OO 교수</text>
+<text x="1314.0" y="1986.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="end">글 3</text>
+<path d="M956 2010 H1314" fill="none" stroke="#F0F1F0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="956.0" y="2040.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#555555" text-anchor="start">교수명이 '통합'인 결과 없음</text>
+<g transform="translate(956.0,2068.0) scale(0.6667)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<text x="982.0" y="2081.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#444444" text-anchor="start">'통합'이 제목·내용에 들어간 글 보기</text>
+<rect x="940.0" y="2396.0" width="390.0" height="68.0" rx="0" fill="#FFFFFF"/>
+<path d="M940 2396 H1330" fill="none" stroke="#ECEDEC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(968.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9H4z"/></g>
+<text x="979.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">홈</text>
+<g transform="translate(1046.0,2408.0) scale(0.9167)" fill="none" stroke="#22775A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></g>
+<text x="1057.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="600" fill="#22775A" text-anchor="middle">캠퍼스</text>
+<g transform="translate(1124.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></g>
+<text x="1135.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">게시판</text>
+<g transform="translate(1202.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h3l8 5V5L6 10z"/></g>
+<text x="1213.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">공지사항</text>
+<g transform="translate(1280.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></g>
+<text x="1291.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">마이페이지</text>
+</g></g>
+<text x="940.0" y="1602.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="600" fill="#333333" text-anchor="start">⑤ '통합' 입력 중</text>
+<g id="⑥ 과목·교수 선택 결과">
+<clipPath id="clip417"><rect x="1560" y="1620" width="390" height="844" rx="0"/></clipPath>
+<g clip-path="url(#clip417)">
+<rect x="1560.0" y="1620.0" width="390.0" height="844.0" rx="0" fill="#FFFFFF" stroke="#D0D3D1" stroke-width="1"/>
+<circle cx="1584.0" cy="1652.0" r="7" fill="#3E9C78"/>
+<circle cx="1592.0" cy="1652.0" r="7" fill="#22775A"/>
+<text x="1604.0" y="1659.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="19" font-weight="600" fill="#222222" text-anchor="start">이화이언</text>
+<g transform="translate(1822.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<g transform="translate(1854.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></g>
+<g transform="translate(1886.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 7 0 1 1 3 5.5L4 20l1-4a7 7 0 0 1-1-4z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></g>
+<g transform="translate(1918.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></g>
+<circle cx="1865.0" cy="1642.0" r="3.5" fill="#E5484D"/>
+<rect x="1576.0" y="1682.0" width="358.0" height="42.0" rx="10" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1596.0" y="1708.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#333333" text-anchor="start">이화 계보</text>
+<g transform="translate(1904.0,1695.0) scale(0.6667)" fill="none" stroke="#888888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></g>
+<text x="1576.0" y="1766.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="24" font-weight="600" fill="#333333" text-anchor="start">이화 계보</text>
+<text x="1576.0" y="1788.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">강의에 대한 족보를 확인해 보세요.</text>
+<rect x="1576.0" y="1802.0" width="358.0" height="38.0" rx="8" fill="#F6F7F6"/>
+<g transform="translate(1590.0,1812.0) scale(0.7500)" fill="none" stroke="#3E9C78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h4l6 4V6L7 10z"/><path d="M17 9a4 4 0 0 1 0 6"/></g>
+<text x="1616.0" y="1826.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="start">이화이언 이화계보 게시판 정책</text>
+<rect x="1576.0" y="1856.0" width="308.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<g transform="translate(1592.0,1869.0) scale(0.7500)" fill="none" stroke="#444444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<text x="1618.0" y="1883.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="500" fill="#222222" text-anchor="start">통합적사고와글쓰기 · 김수경</text>
+<g transform="translate(1858.0,1871.0) scale(0.5833)" fill="none" stroke="#888888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></g>
+<rect x="1890.0" y="1856.0" width="44.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<g transform="translate(1903.0,1869.0) scale(0.7500)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16l-6 7v6l-4 2v-8z"/></g>
+<text x="1576.0" y="1933.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="600" fill="#222222" text-anchor="start">글 24개</text>
+<text x="1630.0" y="1933.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">· 수강년도순</text>
+<rect x="1813.8" y="1912.0" width="120.2" height="34.0" rx="17" fill="#FFFFFF" stroke="#22775A" stroke-width="1"/>
+<g transform="translate(1825.8,1922.0) scale(0.5833)" fill="none" stroke="#175C45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></g>
+<text x="1843.8" y="1934.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="600" fill="#175C45" text-anchor="start">시간표에 추가</text>
+<text x="1576.0" y="1976.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="600" fill="#222222" text-anchor="start">전체</text>
+<text x="1624.0" y="1976.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="500" fill="#767676" text-anchor="start">내 과목 0</text>
+<rect x="1576.0" y="1998.0" width="76.0" height="30.0" rx="15.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1588.0" y="2017.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">공감한 글</text>
+<rect x="1658.0" y="1998.0" width="88.1" height="30.0" rx="15.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1670.0" y="2017.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">스크랩한 글</text>
+<text x="1934.0" y="2018.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#333333" text-anchor="end">수강년도순</text>
+<g transform="translate(1855.5,2006.0) scale(0.5833)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></g>
+<rect x="1576.0" y="2052.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1582.0" y="2067.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2026년도</text>
+<rect x="1641.2" y="2052.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1647.2" y="2067.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">1학기</text>
+<rect x="1686.2" y="2052.0" width="56.6" height="22.0" rx="3" fill="#E6F3EC"/>
+<text x="1692.2" y="2067.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">중간고사</text>
+<text x="1576.0" y="2096.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">통합적사고와글쓰기/김수경</text>
+<text x="1576.0" y="2120.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">교수님이 올려주신 기출 그대로 캡처했어요</text>
+<g transform="translate(1576.0,2138.0) scale(0.5417)" fill="none" stroke="#1F6F52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-8 7"/></g>
+<text x="1593.0" y="2149.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">3</text>
+<text x="1610.0" y="2149.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<g transform="translate(1622.0,2138.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1639.0" y="2149.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">42</text>
+<text x="1660.4" y="2149.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="1670.4" y="2149.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">5월 2일</text>
+<path d="M1560 2166 H1950" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1576.0" y="2180.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1582.0" y="2195.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2025년도</text>
+<rect x="1641.2" y="2180.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1647.2" y="2195.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2학기</text>
+<rect x="1686.2" y="2180.0" width="56.6" height="22.0" rx="3" fill="#E7F0FB"/>
+<text x="1692.2" y="2195.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1E5FA8" text-anchor="start">기말고사</text>
+<text x="1576.0" y="2224.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">통합적사고와글쓰기/김수경</text>
+<text x="1576.0" y="2248.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">서술형 2문항, 개요 작성 후 본문</text>
+<g transform="translate(1576.0,2266.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1593.0" y="2277.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">31</text>
+<text x="1614.4" y="2277.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="1624.4" y="2277.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">25.12.20</text>
+<path d="M1560 2294 H1950" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1576.0" y="2308.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1582.0" y="2323.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2025년도</text>
+<rect x="1641.2" y="2308.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1647.2" y="2323.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">1학기</text>
+<rect x="1686.2" y="2308.0" width="56.6" height="22.0" rx="3" fill="#E6F3EC"/>
+<text x="1692.2" y="2323.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">중간고사</text>
+<text x="1576.0" y="2352.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">통합적사고와글쓰기/김수경</text>
+<g transform="translate(1576.0,2370.0) scale(0.5417)" fill="none" stroke="#1F6F52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-8 7"/></g>
+<text x="1593.0" y="2381.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">2</text>
+<text x="1610.0" y="2381.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<g transform="translate(1622.0,2370.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1639.0" y="2381.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">58</text>
+<text x="1660.4" y="2381.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="1670.4" y="2381.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">25.04.25</text>
+<path d="M1560 2398 H1950" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="1906.0" cy="2354.0" r="28" fill="#000000" fill-opacity="0.12"/>
+<circle cx="1906.0" cy="2352.0" r="28" fill="#1E9E7A"/>
+<g transform="translate(1894.0,2340.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"/><path d="M9 15l1-4 8-8 3 3-8 8z"/></g>
+<rect x="1560.0" y="2396.0" width="390.0" height="68.0" rx="0" fill="#FFFFFF"/>
+<path d="M1560 2396 H1950" fill="none" stroke="#ECEDEC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(1588.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9H4z"/></g>
+<text x="1599.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">홈</text>
+<g transform="translate(1666.0,2408.0) scale(0.9167)" fill="none" stroke="#22775A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></g>
+<text x="1677.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="600" fill="#22775A" text-anchor="middle">캠퍼스</text>
+<g transform="translate(1744.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></g>
+<text x="1755.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">게시판</text>
+<g transform="translate(1822.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h3l8 5V5L6 10z"/></g>
+<text x="1833.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">공지사항</text>
+<g transform="translate(1900.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></g>
+<text x="1911.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">마이페이지</text>
+</g></g>
+<text x="1560.0" y="1602.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="600" fill="#333333" text-anchor="start">⑥ 과목·교수 선택 결과</text>
+<g id="⑦ 시간표에 추가한 직후">
+<clipPath id="clip517"><rect x="2180" y="1620" width="390" height="844" rx="0"/></clipPath>
+<g clip-path="url(#clip517)">
+<rect x="2180.0" y="1620.0" width="390.0" height="844.0" rx="0" fill="#FFFFFF" stroke="#D0D3D1" stroke-width="1"/>
+<circle cx="2204.0" cy="1652.0" r="7" fill="#3E9C78"/>
+<circle cx="2212.0" cy="1652.0" r="7" fill="#22775A"/>
+<text x="2224.0" y="1659.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="19" font-weight="600" fill="#222222" text-anchor="start">이화이언</text>
+<g transform="translate(2442.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<g transform="translate(2474.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></g>
+<g transform="translate(2506.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 7 0 1 1 3 5.5L4 20l1-4a7 7 0 0 1-1-4z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></g>
+<g transform="translate(2538.0,1641.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></g>
+<circle cx="2485.0" cy="1642.0" r="3.5" fill="#E5484D"/>
+<rect x="2196.0" y="1682.0" width="358.0" height="42.0" rx="10" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="2216.0" y="1708.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#333333" text-anchor="start">이화 계보</text>
+<g transform="translate(2524.0,1695.0) scale(0.6667)" fill="none" stroke="#888888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></g>
+<text x="2196.0" y="1766.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="24" font-weight="600" fill="#333333" text-anchor="start">이화 계보</text>
+<text x="2196.0" y="1788.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">강의에 대한 족보를 확인해 보세요.</text>
+<rect x="2196.0" y="1802.0" width="358.0" height="38.0" rx="8" fill="#F6F7F6"/>
+<g transform="translate(2210.0,1812.0) scale(0.7500)" fill="none" stroke="#3E9C78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h4l6 4V6L7 10z"/><path d="M17 9a4 4 0 0 1 0 6"/></g>
+<text x="2236.0" y="1826.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="start">이화이언 이화계보 게시판 정책</text>
+<rect x="2196.0" y="1856.0" width="308.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<g transform="translate(2212.0,1869.0) scale(0.7500)" fill="none" stroke="#444444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<text x="2238.0" y="1883.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="500" fill="#222222" text-anchor="start">통합적사고와글쓰기 · 김수경</text>
+<g transform="translate(2478.0,1871.0) scale(0.5833)" fill="none" stroke="#888888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></g>
+<rect x="2510.0" y="1856.0" width="44.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<g transform="translate(2523.0,1869.0) scale(0.7500)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16l-6 7v6l-4 2v-8z"/></g>
+<text x="2196.0" y="1933.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="600" fill="#222222" text-anchor="start">글 24개</text>
+<text x="2250.0" y="1933.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">· 수강년도순</text>
+<rect x="2433.8" y="1912.0" width="120.2" height="34.0" rx="17" fill="#22775A"/>
+<g transform="translate(2445.8,1922.0) scale(0.5833)" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></g>
+<text x="2463.8" y="1934.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">시간표에 있음</text>
+<text x="2196.0" y="1976.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="600" fill="#222222" text-anchor="start">전체</text>
+<text x="2244.0" y="1976.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="500" fill="#767676" text-anchor="start">내 과목 1</text>
+<rect x="2196.0" y="1998.0" width="76.0" height="30.0" rx="15.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="2208.0" y="2017.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">공감한 글</text>
+<rect x="2278.0" y="1998.0" width="88.1" height="30.0" rx="15.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="2290.0" y="2017.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">스크랩한 글</text>
+<text x="2554.0" y="2018.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#333333" text-anchor="end">수강년도순</text>
+<g transform="translate(2475.6,2006.0) scale(0.5833)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></g>
+<rect x="2196.0" y="2052.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="2202.0" y="2067.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2026년도</text>
+<rect x="2261.2" y="2052.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="2267.2" y="2067.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">1학기</text>
+<rect x="2306.2" y="2052.0" width="56.6" height="22.0" rx="3" fill="#E6F3EC"/>
+<text x="2312.2" y="2067.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">중간고사</text>
+<text x="2196.0" y="2096.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">통합적사고와글쓰기/김수경</text>
+<text x="2196.0" y="2120.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">교수님이 올려주신 기출 그대로 캡처했어요</text>
+<g transform="translate(2196.0,2138.0) scale(0.5417)" fill="none" stroke="#1F6F52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-8 7"/></g>
+<text x="2213.0" y="2149.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">3</text>
+<text x="2230.0" y="2149.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<g transform="translate(2242.0,2138.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="2259.0" y="2149.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">42</text>
+<text x="2280.4" y="2149.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="2290.4" y="2149.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">5월 2일</text>
+<path d="M2180 2166 H2570" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="2196.0" y="2180.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="2202.0" y="2195.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2025년도</text>
+<rect x="2261.2" y="2180.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="2267.2" y="2195.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2학기</text>
+<rect x="2306.2" y="2180.0" width="56.6" height="22.0" rx="3" fill="#E7F0FB"/>
+<text x="2312.2" y="2195.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1E5FA8" text-anchor="start">기말고사</text>
+<text x="2196.0" y="2224.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">통합적사고와글쓰기/김수경</text>
+<text x="2196.0" y="2248.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">서술형 2문항, 개요 작성 후 본문</text>
+<g transform="translate(2196.0,2266.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="2213.0" y="2277.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">31</text>
+<text x="2234.4" y="2277.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="2244.4" y="2277.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">25.12.20</text>
+<path d="M2180 2294 H2570" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="2196.0" y="2308.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="2202.0" y="2323.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2025년도</text>
+<rect x="2261.2" y="2308.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="2267.2" y="2323.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">1학기</text>
+<rect x="2306.2" y="2308.0" width="56.6" height="22.0" rx="3" fill="#E6F3EC"/>
+<text x="2312.2" y="2323.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">중간고사</text>
+<text x="2196.0" y="2352.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">통합적사고와글쓰기/김수경</text>
+<g transform="translate(2196.0,2370.0) scale(0.5417)" fill="none" stroke="#1F6F52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-8 7"/></g>
+<text x="2213.0" y="2381.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">2</text>
+<text x="2230.0" y="2381.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<g transform="translate(2242.0,2370.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="2259.0" y="2381.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">58</text>
+<text x="2280.4" y="2381.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="2290.4" y="2381.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">25.04.25</text>
+<path d="M2180 2398 H2570" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="2526.0" cy="2290.0" r="28" fill="#000000" fill-opacity="0.12"/>
+<circle cx="2526.0" cy="2288.0" r="28" fill="#1E9E7A"/>
+<g transform="translate(2514.0,2276.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"/><path d="M9 15l1-4 8-8 3 3-8 8z"/></g>
+<rect x="2196.0" y="2332.0" width="358.0" height="52.0" rx="12" fill="#2B2F2D"/>
+<text x="2212.0" y="2363.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#FFFFFF" text-anchor="start">시간표에 추가했어요</text>
+<text x="2442.0" y="2363.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="600" fill="#8FE0BE" text-anchor="end">실행취소</text>
+<text x="2538.0" y="2363.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#FFFFFF" text-anchor="end">내 과목 보기</text>
+<path d="M2470.27 2367 H2538" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="2180.0" y="2396.0" width="390.0" height="68.0" rx="0" fill="#FFFFFF"/>
+<path d="M2180 2396 H2570" fill="none" stroke="#ECEDEC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(2208.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9H4z"/></g>
+<text x="2219.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">홈</text>
+<g transform="translate(2286.0,2408.0) scale(0.9167)" fill="none" stroke="#22775A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></g>
+<text x="2297.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="600" fill="#22775A" text-anchor="middle">캠퍼스</text>
+<g transform="translate(2364.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></g>
+<text x="2375.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">게시판</text>
+<g transform="translate(2442.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h3l8 5V5L6 10z"/></g>
+<text x="2453.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">공지사항</text>
+<g transform="translate(2520.0,2408.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></g>
+<text x="2531.0" y="2448.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">마이페이지</text>
+</g></g>
+<text x="2180.0" y="1602.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="600" fill="#333333" text-anchor="start">⑦ 시간표에 추가한 직후</text>
+<g id="⑧ 내 과목 탭 (0개)">
+<clipPath id="clip622"><rect x="320" y="2980" width="390" height="844" rx="0"/></clipPath>
+<g clip-path="url(#clip622)">
+<rect x="320.0" y="2980.0" width="390.0" height="844.0" rx="0" fill="#FFFFFF" stroke="#D0D3D1" stroke-width="1"/>
+<circle cx="344.0" cy="3012.0" r="7" fill="#3E9C78"/>
+<circle cx="352.0" cy="3012.0" r="7" fill="#22775A"/>
+<text x="364.0" y="3019.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="19" font-weight="600" fill="#222222" text-anchor="start">이화이언</text>
+<g transform="translate(582.0,3001.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<g transform="translate(614.0,3001.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></g>
+<g transform="translate(646.0,3001.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 7 0 1 1 3 5.5L4 20l1-4a7 7 0 0 1-1-4z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></g>
+<g transform="translate(678.0,3001.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></g>
+<circle cx="625.0" cy="3002.0" r="3.5" fill="#E5484D"/>
+<rect x="336.0" y="3042.0" width="358.0" height="42.0" rx="10" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="356.0" y="3068.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#333333" text-anchor="start">이화 계보</text>
+<g transform="translate(664.0,3055.0) scale(0.6667)" fill="none" stroke="#888888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></g>
+<text x="336.0" y="3126.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="24" font-weight="600" fill="#333333" text-anchor="start">이화 계보</text>
+<text x="336.0" y="3148.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">강의에 대한 족보를 확인해 보세요.</text>
+<rect x="336.0" y="3162.0" width="358.0" height="38.0" rx="8" fill="#F6F7F6"/>
+<g transform="translate(350.0,3172.0) scale(0.7500)" fill="none" stroke="#3E9C78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h4l6 4V6L7 10z"/><path d="M17 9a4 4 0 0 1 0 6"/></g>
+<text x="376.0" y="3186.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="start">이화이언 이화계보 게시판 정책</text>
+<rect x="336.0" y="3216.0" width="308.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<g transform="translate(352.0,3229.0) scale(0.7500)" fill="none" stroke="#444444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<text x="378.0" y="3243.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#666666" text-anchor="start">강의 찾기</text>
+<rect x="650.0" y="3216.0" width="44.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<g transform="translate(663.0,3229.0) scale(0.7500)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16l-6 7v6l-4 2v-8z"/></g>
+<text x="336.0" y="3292.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="500" fill="#767676" text-anchor="start">전체</text>
+<text x="384.0" y="3292.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="600" fill="#222222" text-anchor="start">내 과목 0</text>
+<path d="M384 3310 H442.65" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(497.0,3374.0) scale(1.5000)" fill="none" stroke="#9AA39E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></g>
+<text x="515.0" y="3436.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="600" fill="#222222" text-anchor="middle">시간표에 등록한 과목이 여기에 보여요</text>
+<text x="515.0" y="3462.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="middle">듣는 과목을 시간표에 넣으면</text>
+<text x="515.0" y="3482.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="middle">그 과목 족보만 모아볼 수 있어요.</text>
+<rect x="348.0" y="3510.0" width="334.0" height="50.0" rx="10" fill="#22775A"/>
+<g transform="translate(452.0,3526.0) scale(0.7500)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></g>
+<text x="476.0" y="3541.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="start">시간표로 이동</text>
+<rect x="348.0" y="3570.0" width="334.0" height="50.0" rx="10" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<g transform="translate(436.0,3586.0) scale(0.7500)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<text x="460.0" y="3601.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="500" fill="#333333" text-anchor="start">과목 검색해서 추가</text>
+<circle cx="666.0" cy="3714.0" r="28" fill="#000000" fill-opacity="0.12"/>
+<circle cx="666.0" cy="3712.0" r="28" fill="#1E9E7A"/>
+<g transform="translate(654.0,3700.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"/><path d="M9 15l1-4 8-8 3 3-8 8z"/></g>
+<rect x="320.0" y="3756.0" width="390.0" height="68.0" rx="0" fill="#FFFFFF"/>
+<path d="M320 3756 H710" fill="none" stroke="#ECEDEC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(348.0,3768.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9H4z"/></g>
+<text x="359.0" y="3808.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">홈</text>
+<g transform="translate(426.0,3768.0) scale(0.9167)" fill="none" stroke="#22775A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></g>
+<text x="437.0" y="3808.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="600" fill="#22775A" text-anchor="middle">캠퍼스</text>
+<g transform="translate(504.0,3768.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></g>
+<text x="515.0" y="3808.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">게시판</text>
+<g transform="translate(582.0,3768.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h3l8 5V5L6 10z"/></g>
+<text x="593.0" y="3808.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">공지사항</text>
+<g transform="translate(660.0,3768.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></g>
+<text x="671.0" y="3808.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">마이페이지</text>
+</g></g>
+<text x="320.0" y="2962.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="600" fill="#333333" text-anchor="start">⑧ 내 과목 탭 (0개)</text>
+<g id="⑩ 기존 시간표 화면">
+<rect x="940.0" y="2980.0" width="390.0" height="844.0" rx="0" fill="#F7F8F7" stroke="#B8BDBA" stroke-width="1.5" stroke-dasharray="8 6"/>
+<g transform="translate(1111.0,3320.0) scale(2.0000)" fill="none" stroke="#9AA39E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></g>
+<text x="1135.0" y="3400.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="18" font-weight="600" fill="#444444" text-anchor="middle">기존 시간표 화면</text>
+<text x="1135.0" y="3428.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="middle">캠퍼스 › 시간표</text>
+<text x="1135.0" y="3456.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#175C45" text-anchor="middle">여기에 등록한 과목 = 내 과목</text>
+</g>
+<text x="940.0" y="2962.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="600" fill="#333333" text-anchor="start">⑩ 시간표 (기존 화면)</text>
+<g id="⑨ 내 과목 탭 (1개 이상)">
+<clipPath id="clip685"><rect x="1560" y="2980" width="390" height="844" rx="0"/></clipPath>
+<g clip-path="url(#clip685)">
+<rect x="1560.0" y="2980.0" width="390.0" height="844.0" rx="0" fill="#FFFFFF" stroke="#D0D3D1" stroke-width="1"/>
+<circle cx="1584.0" cy="3012.0" r="7" fill="#3E9C78"/>
+<circle cx="1592.0" cy="3012.0" r="7" fill="#22775A"/>
+<text x="1604.0" y="3019.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="19" font-weight="600" fill="#222222" text-anchor="start">이화이언</text>
+<g transform="translate(1822.0,3001.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<g transform="translate(1854.0,3001.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></g>
+<g transform="translate(1886.0,3001.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 7 0 1 1 3 5.5L4 20l1-4a7 7 0 0 1-1-4z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></g>
+<g transform="translate(1918.0,3001.0) scale(0.9167)" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></g>
+<circle cx="1865.0" cy="3002.0" r="3.5" fill="#E5484D"/>
+<rect x="1576.0" y="3042.0" width="358.0" height="42.0" rx="10" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1596.0" y="3068.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#333333" text-anchor="start">이화 계보</text>
+<g transform="translate(1904.0,3055.0) scale(0.6667)" fill="none" stroke="#888888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></g>
+<text x="1576.0" y="3126.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="24" font-weight="600" fill="#333333" text-anchor="start">이화 계보</text>
+<text x="1576.0" y="3148.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">강의에 대한 족보를 확인해 보세요.</text>
+<rect x="1576.0" y="3162.0" width="358.0" height="38.0" rx="8" fill="#F6F7F6"/>
+<g transform="translate(1590.0,3172.0) scale(0.7500)" fill="none" stroke="#3E9C78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h4l6 4V6L7 10z"/><path d="M17 9a4 4 0 0 1 0 6"/></g>
+<text x="1616.0" y="3186.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="start">이화이언 이화계보 게시판 정책</text>
+<rect x="1576.0" y="3216.0" width="308.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<g transform="translate(1592.0,3229.0) scale(0.7500)" fill="none" stroke="#444444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></g>
+<text x="1618.0" y="3243.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="400" fill="#666666" text-anchor="start">강의 찾기</text>
+<rect x="1890.0" y="3216.0" width="44.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<g transform="translate(1903.0,3229.0) scale(0.7500)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16l-6 7v6l-4 2v-8z"/></g>
+<text x="1576.0" y="3292.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="500" fill="#767676" text-anchor="start">전체</text>
+<text x="1624.0" y="3292.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="15" font-weight="600" fill="#222222" text-anchor="start">내 과목 1</text>
+<path d="M1624 3310 H1682.65" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1576.0" y="3316.0" width="48.2" height="30.0" rx="15.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1588.0" y="3335.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">모두</text>
+<rect x="1630.2" y="3316.0" width="132.8" height="30.0" rx="15.0" fill="#E8F4EE" stroke="#22775A" stroke-width="1"/>
+<text x="1642.2" y="3335.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#175C45" text-anchor="start">통합적사고와글쓰기</text>
+<rect x="1769.0" y="3316.0" width="86.9" height="30.0" rx="15.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1781.0" y="3335.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">＋ 과목 추가</text>
+<text x="1934.0" y="3306.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#22775A" text-anchor="end">시간표</text>
+<g transform="translate(1879.7,3294.0) scale(0.5833)" fill="none" stroke="#22775A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></g>
+<rect x="1576.0" y="3356.0" width="76.0" height="30.0" rx="15.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1588.0" y="3375.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">공감한 글</text>
+<rect x="1658.0" y="3356.0" width="88.1" height="30.0" rx="15.0" fill="#FFFFFF" stroke="#DADDDB" stroke-width="1"/>
+<text x="1670.0" y="3375.7" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">스크랩한 글</text>
+<text x="1934.0" y="3376.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#333333" text-anchor="end">수강년도순</text>
+<g transform="translate(1855.5,3364.0) scale(0.5833)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></g>
+<rect x="1576.0" y="3410.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1582.0" y="3425.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2026년도</text>
+<rect x="1641.2" y="3410.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1647.2" y="3425.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">1학기</text>
+<rect x="1686.2" y="3410.0" width="56.6" height="22.0" rx="3" fill="#E6F3EC"/>
+<text x="1692.2" y="3425.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">중간고사</text>
+<text x="1576.0" y="3454.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">통합적사고와글쓰기/김수경</text>
+<text x="1576.0" y="3478.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">교수님이 올려주신 기출 그대로 캡처했어요</text>
+<g transform="translate(1576.0,3496.0) scale(0.5417)" fill="none" stroke="#1F6F52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-8 7"/></g>
+<text x="1593.0" y="3507.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">3</text>
+<text x="1610.0" y="3507.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<g transform="translate(1622.0,3496.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1639.0" y="3507.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">42</text>
+<text x="1660.4" y="3507.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="1670.4" y="3507.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">5월 2일</text>
+<path d="M1560 3524 H1950" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1576.0" y="3538.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1582.0" y="3553.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2025년도</text>
+<rect x="1641.2" y="3538.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1647.2" y="3553.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2학기</text>
+<rect x="1686.2" y="3538.0" width="56.6" height="22.0" rx="3" fill="#E7F0FB"/>
+<text x="1692.2" y="3553.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1E5FA8" text-anchor="start">기말고사</text>
+<text x="1576.0" y="3582.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">통합적사고와글쓰기/김수경</text>
+<text x="1576.0" y="3606.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#555555" text-anchor="start">서술형 2문항, 개요 작성 후 본문</text>
+<g transform="translate(1576.0,3624.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1593.0" y="3635.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">31</text>
+<text x="1614.4" y="3635.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="1624.4" y="3635.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">25.12.20</text>
+<path d="M1560 3652 H1950" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1576.0" y="3666.0" width="61.2" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1582.0" y="3681.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">2025년도</text>
+<rect x="1641.2" y="3666.0" width="41.0" height="22.0" rx="3" fill="#F1F1F1"/>
+<text x="1647.2" y="3681.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#444444" text-anchor="start">1학기</text>
+<rect x="1686.2" y="3666.0" width="56.6" height="22.0" rx="3" fill="#E6F3EC"/>
+<text x="1692.2" y="3681.5" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">중간고사</text>
+<text x="1576.0" y="3710.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="500" fill="#333333" text-anchor="start">통합적사고와글쓰기/김수경</text>
+<g transform="translate(1576.0,3728.0) scale(0.5417)" fill="none" stroke="#1F6F52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-8 7"/></g>
+<text x="1593.0" y="3739.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="500" fill="#1F6F52" text-anchor="start">2</text>
+<text x="1610.0" y="3739.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<g transform="translate(1622.0,3728.0) scale(0.5417)" fill="none" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1639.0" y="3739.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">58</text>
+<text x="1660.4" y="3739.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#BBBBBB" text-anchor="start">|</text>
+<text x="1670.4" y="3739.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="12" font-weight="400" fill="#767676" text-anchor="start">25.04.25</text>
+<path d="M1560 3756 H1950" fill="none" stroke="#ECEDEC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="1906.0" cy="3714.0" r="28" fill="#000000" fill-opacity="0.12"/>
+<circle cx="1906.0" cy="3712.0" r="28" fill="#1E9E7A"/>
+<g transform="translate(1894.0,3700.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"/><path d="M9 15l1-4 8-8 3 3-8 8z"/></g>
+<rect x="1560.0" y="3756.0" width="390.0" height="68.0" rx="0" fill="#FFFFFF"/>
+<path d="M1560 3756 H1950" fill="none" stroke="#ECEDEC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(1588.0,3768.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9H4z"/></g>
+<text x="1599.0" y="3808.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">홈</text>
+<g transform="translate(1666.0,3768.0) scale(0.9167)" fill="none" stroke="#22775A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></g>
+<text x="1677.0" y="3808.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="600" fill="#22775A" text-anchor="middle">캠퍼스</text>
+<g transform="translate(1744.0,3768.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></g>
+<text x="1755.0" y="3808.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">게시판</text>
+<g transform="translate(1822.0,3768.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h3l8 5V5L6 10z"/></g>
+<text x="1833.0" y="3808.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">공지사항</text>
+<g transform="translate(1900.0,3768.0) scale(0.9167)" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></g>
+<text x="1911.0" y="3808.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="11" font-weight="400" fill="#767676" text-anchor="middle">마이페이지</text>
+</g></g>
+<text x="1560.0" y="2962.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="16" font-weight="600" fill="#333333" text-anchor="start">⑨ 내 과목 탭 (1개 이상)</text>
+<text x="320.0" y="190.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="32" font-weight="600" fill="#111111" text-anchor="start">필터 흐름</text>
+<text x="320.0" y="1550.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="32" font-weight="600" fill="#111111" text-anchor="start">검색 → 시간표에 추가 흐름</text>
+<text x="320.0" y="2910.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="32" font-weight="600" fill="#111111" text-anchor="start">내 과목 탭</text>
+<g id="변경 사항 — base">
+<rect x="320.0" y="1135.0" width="390.0" height="188.0" rx="4" fill="#000000" fill-opacity="0.08"/>
+<rect x="320.0" y="1132.0" width="390.0" height="188.0" rx="4" fill="#FFF4B8" stroke="#F0DE85" stroke-width="1"/>
+<text x="338.0" y="1160.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="600" fill="#5A4A00" text-anchor="start">바뀐 것</text>
+<circle cx="344.0" cy="1182.0" r="2.5" fill="#5A4A00"/>
+<text x="354.0" y="1187.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">연도·학기·종류 배지</text>
+<circle cx="344.0" cy="1206.0" r="2.5" fill="#5A4A00"/>
+<text x="354.0" y="1211.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">제목: 과목/교수</text>
+<circle cx="344.0" cy="1230.0" r="2.5" fill="#5A4A00"/>
+<text x="354.0" y="1235.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">사진 개수 표시</text>
+<circle cx="344.0" cy="1254.0" r="2.5" fill="#5A4A00"/>
+<text x="354.0" y="1259.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">익명벗 삭제</text>
+<circle cx="344.0" cy="1278.0" r="2.5" fill="#5A4A00"/>
+<text x="354.0" y="1283.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">전체 / 내 과목 탭</text>
+<circle cx="344.0" cy="1302.0" r="2.5" fill="#5A4A00"/>
+<text x="354.0" y="1307.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">공감한 글 · 스크랩한 글 칩</text>
+</g>
+<g id="변경 사항 — filter">
+<rect x="940.0" y="1135.0" width="390.0" height="188.0" rx="4" fill="#000000" fill-opacity="0.08"/>
+<rect x="940.0" y="1132.0" width="390.0" height="188.0" rx="4" fill="#FFF4B8" stroke="#F0DE85" stroke-width="1"/>
+<text x="958.0" y="1160.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="600" fill="#5A4A00" text-anchor="start">바뀐 것</text>
+<circle cx="964.0" cy="1182.0" r="2.5" fill="#5A4A00"/>
+<text x="974.0" y="1187.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">기간 빠른 선택 (수강년도 기준)</text>
+<circle cx="964.0" cy="1206.0" r="2.5" fill="#5A4A00"/>
+<text x="974.0" y="1211.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">기간 기본값: 최근 5년</text>
+<circle cx="964.0" cy="1230.0" r="2.5" fill="#5A4A00"/>
+<text x="974.0" y="1235.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">계보 종류 선택</text>
+<circle cx="964.0" cy="1254.0" r="2.5" fill="#5A4A00"/>
+<text x="974.0" y="1259.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">포함할 단어</text>
+<circle cx="964.0" cy="1278.0" r="2.5" fill="#5A4A00"/>
+<text x="974.0" y="1283.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">제외할 단어 (이름 변경)</text>
+<circle cx="964.0" cy="1302.0" r="2.5" fill="#5A4A00"/>
+<text x="974.0" y="1307.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">결과 수 미리보기 버튼</text>
+</g>
+<g id="변경 사항 — applied">
+<rect x="1560.0" y="1135.0" width="390.0" height="164.0" rx="4" fill="#000000" fill-opacity="0.08"/>
+<rect x="1560.0" y="1132.0" width="390.0" height="164.0" rx="4" fill="#FFF4B8" stroke="#F0DE85" stroke-width="1"/>
+<text x="1578.0" y="1160.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="600" fill="#5A4A00" text-anchor="start">바뀐 것</text>
+<circle cx="1584.0" cy="1182.0" r="2.5" fill="#5A4A00"/>
+<text x="1594.0" y="1187.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">적용 조건 칩</text>
+<circle cx="1584.0" cy="1206.0" r="2.5" fill="#5A4A00"/>
+<text x="1594.0" y="1211.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">조건별 해제</text>
+<circle cx="1584.0" cy="1230.0" r="2.5" fill="#5A4A00"/>
+<text x="1594.0" y="1235.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">모두 해제</text>
+<circle cx="1584.0" cy="1254.0" r="2.5" fill="#5A4A00"/>
+<text x="1594.0" y="1259.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">결과 수 표시</text>
+<circle cx="1584.0" cy="1278.0" r="2.5" fill="#5A4A00"/>
+<text x="1594.0" y="1283.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">필터 버튼 숫자 표시</text>
+</g>
+<g id="변경 사항 — focus">
+<rect x="320.0" y="2495.0" width="390.0" height="116.0" rx="4" fill="#000000" fill-opacity="0.08"/>
+<rect x="320.0" y="2492.0" width="390.0" height="116.0" rx="4" fill="#FFF4B8" stroke="#F0DE85" stroke-width="1"/>
+<text x="338.0" y="2520.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="600" fill="#5A4A00" text-anchor="start">바뀐 것</text>
+<circle cx="344.0" cy="2542.0" r="2.5" fill="#5A4A00"/>
+<text x="354.0" y="2547.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">검색 전용 화면</text>
+<circle cx="344.0" cy="2566.0" r="2.5" fill="#5A4A00"/>
+<text x="354.0" y="2571.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">최근 검색</text>
+<circle cx="344.0" cy="2590.0" r="2.5" fill="#5A4A00"/>
+<text x="354.0" y="2595.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">검색 안내 문구</text>
+</g>
+<g id="변경 사항 — typing">
+<rect x="940.0" y="2495.0" width="390.0" height="140.0" rx="4" fill="#000000" fill-opacity="0.08"/>
+<rect x="940.0" y="2492.0" width="390.0" height="140.0" rx="4" fill="#FFF4B8" stroke="#F0DE85" stroke-width="1"/>
+<text x="958.0" y="2520.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="600" fill="#5A4A00" text-anchor="start">바뀐 것</text>
+<circle cx="964.0" cy="2542.0" r="2.5" fill="#5A4A00"/>
+<text x="974.0" y="2547.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">과목·교수 자동완성</text>
+<circle cx="964.0" cy="2566.0" r="2.5" fill="#5A4A00"/>
+<text x="974.0" y="2571.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">교수별 구분</text>
+<circle cx="964.0" cy="2590.0" r="2.5" fill="#5A4A00"/>
+<text x="974.0" y="2595.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">교수 전체 선택</text>
+<circle cx="964.0" cy="2614.0" r="2.5" fill="#5A4A00"/>
+<text x="974.0" y="2619.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">제목·내용 검색</text>
+</g>
+<g id="변경 사항 — result">
+<rect x="1560.0" y="2495.0" width="390.0" height="140.0" rx="4" fill="#000000" fill-opacity="0.08"/>
+<rect x="1560.0" y="2492.0" width="390.0" height="140.0" rx="4" fill="#FFF4B8" stroke="#F0DE85" stroke-width="1"/>
+<text x="1578.0" y="2520.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="600" fill="#5A4A00" text-anchor="start">바뀐 것</text>
+<circle cx="1584.0" cy="2542.0" r="2.5" fill="#5A4A00"/>
+<text x="1594.0" y="2547.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">선택한 과목·교수 유지</text>
+<circle cx="1584.0" cy="2566.0" r="2.5" fill="#5A4A00"/>
+<text x="1594.0" y="2571.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">결과 수 표시</text>
+<circle cx="1584.0" cy="2590.0" r="2.5" fill="#5A4A00"/>
+<text x="1594.0" y="2595.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">수강년도순 정렬</text>
+<circle cx="1584.0" cy="2614.0" r="2.5" fill="#5A4A00"/>
+<text x="1594.0" y="2619.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">시간표에 추가 버튼</text>
+</g>
+<g id="변경 사항 — added">
+<rect x="2180.0" y="2495.0" width="390.0" height="116.0" rx="4" fill="#000000" fill-opacity="0.08"/>
+<rect x="2180.0" y="2492.0" width="390.0" height="116.0" rx="4" fill="#FFF4B8" stroke="#F0DE85" stroke-width="1"/>
+<text x="2198.0" y="2520.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="600" fill="#5A4A00" text-anchor="start">바뀐 것</text>
+<circle cx="2204.0" cy="2542.0" r="2.5" fill="#5A4A00"/>
+<text x="2214.0" y="2547.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">시간표 추가 완료 표시</text>
+<circle cx="2204.0" cy="2566.0" r="2.5" fill="#5A4A00"/>
+<text x="2214.0" y="2571.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">실행취소 알림</text>
+<circle cx="2204.0" cy="2590.0" r="2.5" fill="#5A4A00"/>
+<text x="2214.0" y="2595.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">내 과목 개수 갱신</text>
+</g>
+<g id="변경 사항 — empty">
+<rect x="320.0" y="3855.0" width="390.0" height="116.0" rx="4" fill="#000000" fill-opacity="0.08"/>
+<rect x="320.0" y="3852.0" width="390.0" height="116.0" rx="4" fill="#FFF4B8" stroke="#F0DE85" stroke-width="1"/>
+<text x="338.0" y="3880.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="600" fill="#5A4A00" text-anchor="start">바뀐 것</text>
+<circle cx="344.0" cy="3902.0" r="2.5" fill="#5A4A00"/>
+<text x="354.0" y="3907.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">내 과목 빈 화면 안내</text>
+<circle cx="344.0" cy="3926.0" r="2.5" fill="#5A4A00"/>
+<text x="354.0" y="3931.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">시간표로 이동</text>
+<circle cx="344.0" cy="3950.0" r="2.5" fill="#5A4A00"/>
+<text x="354.0" y="3955.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">과목 검색해서 추가</text>
+</g>
+<g id="변경 사항 — tt">
+<rect x="940.0" y="3855.0" width="390.0" height="68.0" rx="4" fill="#000000" fill-opacity="0.08"/>
+<rect x="940.0" y="3852.0" width="390.0" height="68.0" rx="4" fill="#FFF4B8" stroke="#F0DE85" stroke-width="1"/>
+<text x="958.0" y="3880.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="600" fill="#5A4A00" text-anchor="start">바뀐 것</text>
+<circle cx="964.0" cy="3902.0" r="2.5" fill="#5A4A00"/>
+<text x="974.0" y="3907.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">시간표 등록 과목 = 내 과목 (연동)</text>
+</g>
+<g id="변경 사항 — one">
+<rect x="1560.0" y="3855.0" width="390.0" height="140.0" rx="4" fill="#000000" fill-opacity="0.08"/>
+<rect x="1560.0" y="3852.0" width="390.0" height="140.0" rx="4" fill="#FFF4B8" stroke="#F0DE85" stroke-width="1"/>
+<text x="1578.0" y="3880.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="14" font-weight="600" fill="#5A4A00" text-anchor="start">바뀐 것</text>
+<circle cx="1584.0" cy="3902.0" r="2.5" fill="#5A4A00"/>
+<text x="1594.0" y="3907.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">내 과목 칩</text>
+<circle cx="1584.0" cy="3926.0" r="2.5" fill="#5A4A00"/>
+<text x="1594.0" y="3931.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">과목 추가 칩</text>
+<circle cx="1584.0" cy="3950.0" r="2.5" fill="#5A4A00"/>
+<text x="1594.0" y="3955.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">시간표 바로가기</text>
+<circle cx="1584.0" cy="3974.0" r="2.5" fill="#5A4A00"/>
+<text x="1594.0" y="3979.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="400" fill="#3D3300" text-anchor="start">수강년도순 정렬</text>
+</g>
+<g id="화면 이동 화살표">
+<path d="M694.0 518.0 L911.0 518.0 Q920.0 518.0 929.0 518.0 L938.0 518.0" fill="none" stroke="#6E56CF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<circle cx="694.0" cy="518.0" r="5" fill="#6E56CF"/>
+<rect x="698.0" y="493.0" width="68.0" height="22.0" rx="11" fill="#FFFFFF" stroke="#6E56CF" stroke-width="1.2"/>
+<text x="706.0" y="509.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#6E56CF" text-anchor="start">필터 버튼</text>
+<path d="M1330.0 990.0 L1558.0 990.0" fill="none" stroke="#6E56CF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<circle cx="1330.0" cy="990.0" r="5" fill="#6E56CF"/>
+<rect x="1338.0" y="965.0" width="93.5" height="22.0" rx="11" fill="#FFFFFF" stroke="#6E56CF" stroke-width="1.2"/>
+<text x="1346.0" y="981.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#6E56CF" text-anchor="start">글 128개 보기</text>
+<path d="M320.0 518.0 L214.0 518.0 Q200.0 518.0 200.0 532.0 L200.0 1688.0 Q200.0 1702.0 214.0 1702.0 L318.0 1702.0" fill="none" stroke="#6E56CF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<circle cx="320.0" cy="518.0" r="5" fill="#6E56CF"/>
+<rect x="200.0" y="493.0" width="68.0" height="22.0" rx="11" fill="#FFFFFF" stroke="#6E56CF" stroke-width="1.2"/>
+<text x="208.0" y="509.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#6E56CF" text-anchor="start">강의 찾기</text>
+<path d="M320.0 570.0 L274.0 570.0 Q260.0 570.0 260.0 584.0 L260.0 3266.0 Q260.0 3280.0 274.0 3280.0 L318.0 3280.0" fill="none" stroke="#6E56CF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<circle cx="320.0" cy="570.0" r="5" fill="#6E56CF"/>
+<rect x="260.0" y="545.0" width="66.8" height="22.0" rx="11" fill="#FFFFFF" stroke="#6E56CF" stroke-width="1.2"/>
+<text x="268.0" y="561.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#6E56CF" text-anchor="start">내 과목 0</text>
+<path d="M710.0 1702.0 L938.0 1702.0" fill="none" stroke="#6E56CF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<circle cx="710.0" cy="1702.0" r="5" fill="#6E56CF"/>
+<rect x="718.0" y="1677.0" width="40.2" height="22.0" rx="11" fill="#FFFFFF" stroke="#6E56CF" stroke-width="1.2"/>
+<text x="726.0" y="1693.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#6E56CF" text-anchor="start">입력</text>
+<path d="M1330.0 1808.0 L1558.0 1808.0" fill="none" stroke="#6E56CF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<circle cx="1330.0" cy="1808.0" r="5" fill="#6E56CF"/>
+<rect x="1338.0" y="1783.0" width="96.1" height="22.0" rx="11" fill="#FFFFFF" stroke="#6E56CF" stroke-width="1.2"/>
+<text x="1346.0" y="1799.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#6E56CF" text-anchor="start">과목·교수 선택</text>
+<path d="M1950.0 1929.0 L2178.0 1929.0" fill="none" stroke="#6E56CF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<circle cx="1950.0" cy="1929.0" r="5" fill="#6E56CF"/>
+<rect x="1958.0" y="1904.0" width="92.2" height="22.0" rx="11" fill="#FFFFFF" stroke="#6E56CF" stroke-width="1.2"/>
+<text x="1966.0" y="1920.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#6E56CF" text-anchor="start">시간표에 추가</text>
+<path d="M2570.0 2358.0 L2636.0 2358.0 Q2650.0 2358.0 2650.0 2372.0 L2650.0 3266.0 Q2650.0 3280.0 2636.0 3280.0 L1952.0 3280.0" fill="none" stroke="#6E56CF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<circle cx="2570.0" cy="2358.0" r="5" fill="#6E56CF"/>
+<rect x="2574.0" y="2333.0" width="83.7" height="22.0" rx="11" fill="#FFFFFF" stroke="#6E56CF" stroke-width="1.2"/>
+<text x="2582.0" y="2349.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#6E56CF" text-anchor="start">내 과목 보기</text>
+<path d="M710.0 3535.0 L938.0 3535.0" fill="none" stroke="#6E56CF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<circle cx="710.0" cy="3535.0" r="5" fill="#6E56CF"/>
+<rect x="718.0" y="3510.0" width="92.2" height="22.0" rx="11" fill="#FFFFFF" stroke="#6E56CF" stroke-width="1.2"/>
+<text x="726.0" y="3526.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#6E56CF" text-anchor="start">시간표로 이동</text>
+<path d="M320.0 3595.0 L154.0 3595.0 Q140.0 3595.0 140.0 3581.0 L140.0 1794.0 Q140.0 1780.0 154.0 1780.0 L318.0 1780.0" fill="none" stroke="#6E56CF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<circle cx="320.0" cy="3595.0" r="5" fill="#6E56CF"/>
+<rect x="140.0" y="3602.0" width="120.0" height="22.0" rx="11" fill="#FFFFFF" stroke="#6E56CF" stroke-width="1.2"/>
+<text x="148.0" y="3618.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#6E56CF" text-anchor="start">과목 검색해서 추가</text>
+<path d="M1330.0 3400.0 L1558.0 3400.0" fill="none" stroke="#6E56CF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<circle cx="1330.0" cy="3400.0" r="5" fill="#6E56CF"/>
+<rect x="1338.0" y="3375.0" width="132.1" height="22.0" rx="11" fill="#FFFFFF" stroke="#6E56CF" stroke-width="1.2"/>
+<text x="1346.0" y="3391.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#6E56CF" text-anchor="start">등록한 과목이 표시됨</text>
+<path d="M1812.5 2980.0 L1812.5 2864.0 Q1812.5 2850.0 1798.5 2850.0 L94.0 2850.0 Q80.0 2850.0 80.0 2836.0 L80.0 1874.0 Q80.0 1860.0 94.0 1860.0 L318.0 1860.0" fill="none" stroke="#6E56CF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<circle cx="1812.5" cy="2980.0" r="5" fill="#6E56CF"/>
+<rect x="1812.5" y="2827.0" width="78.9" height="22.0" rx="11" fill="#FFFFFF" stroke="#6E56CF" stroke-width="1.2"/>
+<text x="1820.5" y="2843.0" font-family="Pretendard, 'Pretendard Variable', sans-serif" font-size="13" font-weight="500" fill="#6E56CF" text-anchor="start">＋ 과목 추가</text>
+</g>
+<g id="누르는 곳 표시">
+<circle cx="440.0" cy="518.0" r="22" fill="none" stroke="#6E56CF" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="672.0" cy="518.0" r="22" fill="none" stroke="#6E56CF" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="420.0" cy="556.0" r="22" fill="none" stroke="#6E56CF" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="1185.0" cy="990.0" r="22" fill="none" stroke="#6E56CF" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="520.0" cy="1702.0" r="22" fill="none" stroke="#6E56CF" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="1060.0" cy="1808.0" r="22" fill="none" stroke="#6E56CF" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="1873.9" cy="1929.0" r="22" fill="none" stroke="#6E56CF" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="2502.0" cy="2358.0" r="22" fill="none" stroke="#6E56CF" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="515.0" cy="3535.0" r="22" fill="none" stroke="#6E56CF" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="515.0" cy="3595.0" r="22" fill="none" stroke="#6E56CF" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="1812.5" cy="3331.0" r="22" fill="none" stroke="#6E56CF" stroke-width="2" stroke-dasharray="3 3"/>
+</g>
+</svg>
