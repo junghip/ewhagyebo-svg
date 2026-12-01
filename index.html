@@ -2,7 +2,9 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
 <title>이화계보 목록 개선안 — 폰 프로토타입</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
@@ -17,36 +19,34 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 input{font:inherit;color:inherit}
 
 /* ---------- page ---------- */
-.page-head{padding:36px 40px 8px;max-width:1700px;margin:0 auto}
-.page-head h1{margin:0;font-size:30px;font-weight:600;letter-spacing:-.4px}
-.page-head p{margin:8px 0 0;color:#555;font-size:15px;line-height:1.6}
-.page-head a{color:var(--g)}
-.controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
-.controls button{height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--border);background:#fff;font-size:14px;font-weight:500}
-.controls button.on{background:var(--gl);border-color:var(--g);color:var(--g);font-weight:600}
-.row-title{max-width:1700px;margin:40px auto 0;padding:0 40px;font-size:22px;font-weight:600}
-.grid{max-width:1700px;margin:0 auto;padding:16px 40px 8px;display:flex;flex-wrap:wrap;gap:36px 32px;align-items:flex-start}
-.cell{width:calc(414px*var(--s))}
-.cell-title{font-size:15px;font-weight:600;margin:0 0 10px;display:flex;justify-content:space-between;align-items:center;gap:6px}
-.cell-ctrl{display:flex;gap:4px}
-.cell-ctrl button{font-size:12px;font-weight:500;color:var(--sub);height:24px;padding:0 8px;border-radius:12px;border:1px solid var(--border);background:#fff}
-.cell-ctrl button.on{color:var(--g);border-color:var(--g);background:var(--gl)}
-.wrap{width:calc(414px*var(--s));height:calc(868px*var(--s));position:relative}
-.device{position:absolute;left:0;top:0;width:414px;height:868px;transform:scale(var(--s));transform-origin:0 0;
-  background:#111;border-radius:58px;padding:12px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
-.note{margin-top:14px;background:#FFF4B8;border:1px solid #F0DE85;border-radius:4px;padding:10px 12px 10px 14px;box-shadow:0 3px 0 rgba(0,0,0,.05)}
+html,body{height:100%}
+body{display:flex;justify-content:center;align-items:center;gap:40px;min-height:100vh;padding:24px}
+.side{width:260px;flex:none;align-self:center;max-height:calc(100vh - 48px);overflow-y:auto;scrollbar-width:none}
+.side h1{margin:0;font-size:20px;font-weight:600;line-height:1.35}
+.side .sub{margin:6px 0 0;font-size:13px;color:var(--sub);line-height:1.5}
+.side .sub a{color:var(--g)}
+.list{margin-top:18px;display:flex;flex-direction:column;gap:2px}
+.list button{text-align:left;height:36px;padding:0 12px;border-radius:8px;font-size:14px;font-weight:500;color:#444}
+.list button:hover{background:#E9EBEA}
+.list button.on{background:var(--gl);color:var(--g);font-weight:600}
+.list .grp{font-size:12px;font-weight:600;color:var(--mute);margin:12px 0 4px 12px}
+.demo{margin-top:16px;width:100%;height:40px;border-radius:20px;border:1px solid var(--g);color:var(--g);font-size:14px;font-weight:600;background:#fff}
+.demo.on{background:var(--g);color:#fff}
+.note{margin-top:16px;background:#FFF4B8;border:1px solid #F0DE85;border-radius:4px;padding:10px 12px 10px 14px}
 .note b{display:block;font-size:12px;font-weight:600;color:#5A4A00;margin-bottom:4px}
 .note ul{margin:0;padding-left:14px;font-size:12px;line-height:1.6;color:#3D3300}
+.device{flex:none;width:414px;height:868px;background:#111;border-radius:58px;padding:12px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+:root{--sb:44px;--sbot:0px}
 
 /* ---------- phone ---------- */
-.phone{position:relative;width:390px;height:844px;border-radius:46px;overflow:hidden;background:#fff;isolation:isolate}
+.phone{position:relative;width:100%;height:100%;border-radius:46px;overflow:hidden;background:#fff;isolation:isolate}
 .phone.fading .view{opacity:0;transition:opacity .25s}
 .view{position:absolute;inset:0;background:#fff}
-.status{height:44px;display:flex;align-items:center;justify-content:space-between;padding:6px 30px 0 34px;font-size:15px;font-weight:600}
+.status{height:var(--sb);display:flex;align-items:center;justify-content:space-between;padding:6px 30px 0 34px;font-size:15px;font-weight:600}
 .status .r{display:flex;gap:6px;align-items:center}
 .status .bat{width:24px;height:12px;border:1.5px solid var(--ink);border-radius:3px;position:relative}
 .status .bat:after{content:"";position:absolute;inset:1.5px 4px 1.5px 1.5px;background:var(--ink);border-radius:1px}
-.scroll{position:absolute;top:44px;left:0;right:0;bottom:68px;overflow-y:auto;overflow-x:hidden;scrollbar-width:none}
+.scroll{position:absolute;top:var(--sb);left:0;right:0;bottom:calc(68px + var(--sbot));-webkit-overflow-scrolling:touch;overscroll-behavior:contain;overflow-y:auto;overflow-x:hidden;scrollbar-width:none}
 .scroll::-webkit-scrollbar{display:none}
 .i{display:inline-block;vertical-align:middle;flex:none}
 
@@ -112,9 +112,9 @@ input{font:inherit;color:inherit}
 .cards.fx .card:nth-child(2){animation-delay:.05s}.cards.fx .card:nth-child(3){animation-delay:.1s}.cards.fx .card:nth-child(4){animation-delay:.15s}.cards.fx .card:nth-child(5){animation-delay:.2s}
 .nores{padding:60px 0;text-align:center;font-size:14px;color:var(--mute)}
 
-.fab{position:absolute;right:18px;bottom:84px;width:56px;height:56px;border-radius:28px;background:#1E9E7A;color:#fff;display:grid;place-items:center;box-shadow:0 3px 8px rgba(0,0,0,.18);transition:bottom .3s cubic-bezier(.2,.8,.2,1);z-index:3}
-.fab.up{bottom:148px}
-.tabbar{position:absolute;left:0;right:0;bottom:0;height:68px;background:#fff;border-top:1px solid var(--line);display:flex;z-index:4}
+.fab{position:absolute;right:18px;bottom:calc(84px + var(--sbot));width:56px;height:56px;border-radius:28px;background:#1E9E7A;color:#fff;display:grid;place-items:center;box-shadow:0 3px 8px rgba(0,0,0,.18);transition:bottom .3s cubic-bezier(.2,.8,.2,1);z-index:3}
+.fab.up{bottom:calc(148px + var(--sbot))}
+.tabbar{position:absolute;left:0;right:0;bottom:0;height:calc(68px + var(--sbot));padding-bottom:var(--sbot);background:#fff;border-top:1px solid var(--line);display:flex;z-index:4}
 .tabbar div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;padding-top:11px;font-size:11px;color:var(--sub)}
 .tabbar div .i{color:#9A9A9A}
 .tabbar div.on{color:var(--g);font-weight:600}.tabbar div.on .i{color:var(--g)}
@@ -129,7 +129,7 @@ input{font:inherit;color:inherit}
 
 /* sheet */
 .dim{position:absolute;inset:0;background:rgba(0,0,0,.45);z-index:10}
-.sheet{position:absolute;left:0;right:0;bottom:0;top:322px;background:#fff;border-radius:18px 18px 0 0;z-index:11;padding:0 20px}
+.sheet{position:absolute;left:0;right:0;bottom:0;max-height:calc(100% - var(--sb) - 20px);overflow-y:auto;padding-bottom:calc(28px + var(--sbot))!important;background:#fff;border-radius:18px 18px 0 0;z-index:11;padding:0 20px}
 .dim.in{animation:fadeIn .28s both}.sheet.in{animation:sheetUp .38s cubic-bezier(.2,.8,.2,1) both}
 .dim.out{animation:fadeIn .25s reverse both}.sheet.out{animation:sheetUp .25s reverse both}
 .grab{width:40px;height:4px;border-radius:2px;background:#D5D8D5;margin:10px auto 0}
@@ -150,7 +150,7 @@ input{font:inherit;color:inherit}
 .tick{display:inline-block;animation:tick .3s}
 
 /* toast */
-.toast{position:absolute;left:16px;right:16px;bottom:80px;height:52px;border-radius:12px;background:#2B2F2D;color:#fff;display:flex;align-items:center;padding:0 16px;font-size:13px;z-index:5}
+.toast{position:absolute;left:16px;right:16px;bottom:calc(80px + var(--sbot));height:52px;border-radius:12px;background:#2B2F2D;color:#fff;display:flex;align-items:center;padding:0 16px;font-size:13px;z-index:5}
 .toast.in{animation:toastUp .35s cubic-bezier(.2,.8,.2,1) both}
 .toast.out{animation:toastUp .25s reverse both}
 .toast .u{margin-left:auto;color:#8FE0BE;font-weight:600}
@@ -207,26 +207,30 @@ input{font:inherit;color:inherit}
 @keyframes tick{from{transform:translateY(-8px);opacity:0}to{transform:none;opacity:1}}
 @keyframes grow{from{transform:scaleY(0);opacity:0}to{transform:none;opacity:1}}
 
-@media (max-width:700px){
-  :root{--s:.78}
-  .page-head,.row-title,.grid{padding-left:16px;padding-right:16px}
-  .grid{justify-content:center}
+/* 실제 폰에서는 화면 전체가 앱 */
+@media (max-width:600px), (max-height:700px) and (pointer:coarse){
+  :root{--sb:env(safe-area-inset-top,0px);--sbot:env(safe-area-inset-bottom,0px)}
+  body{display:block;padding:0;min-height:0}
+  .side{display:none}
+  .device{position:fixed;inset:0;width:auto;height:auto;border-radius:0;padding:0;background:#fff;box-shadow:none}
+  .phone{border-radius:0}
+  .status{display:none}
+  .topbar{margin-top:0}
+  input{font-size:16px!important}
 }
+@media (max-width:760px) and (min-width:601px){ .side{display:none} }
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
-<div class="page-head">
-  <h1>이화계보 목록 개선안 — 폰 프로토타입</h1>
-  <p>화면 ①~⑩을 실제 폰 화면으로 만들었습니다. 각 폰은 그 화면의 동작을 혼자 반복 재생하고, 직접 누르면 재생이 멈추고 바로 조작할 수 있어요.<br>
-  보라색 원 = 누르는 곳 · 노란 메모 = 바뀐 기능 · 필터 3단 위계(탭 / 과목 칩 / 보조 토글) 반영 · <a href="flow.html">전체 흐름 SVG 보기</a></p>
-  <div class="controls">
-    <button id="allPlay" class="on">전체 자동 재생</button>
-    <button id="allReset">모두 처음으로</button>
-  </div>
-</div>
-<div id="rows"></div>
-
+<aside class="side">
+  <h1>이화계보 목록 개선안<br>모바일 프로토타입</h1>
+  <p class="sub">한 화면씩 실제 폰 크기(390×844)로 동작합니다. 폰에서 이 주소를 열면 화면 전체가 앱이 돼요. · <a href="flow.html">전체 흐름 SVG</a></p>
+  <div class="list" id="list"></div>
+  <button class="demo" id="demo">▶ 이 화면 동작 보기</button>
+  <div class="note" id="note"></div>
+</aside>
+<div class="device"><div class="phone" id="phone"></div></div>
 <script>
 /* ---------- icons ---------- */
 const P={
@@ -345,41 +349,33 @@ function cardList(s){
 
 /* ---------- phone ---------- */
 class Phone{
-  constructor(cell,def){
-    this.def=def; this.tok=0; this.auto=true; this.fx=new Set();
-    cell.innerHTML=`<div class="cell-title"><span>${def.t}</span><span class="cell-ctrl"><button class="pl on" title="자동 재생 켜기/끄기">재생 중</button><button class="rs" title="처음 상태로">↺</button></span></div>
-      <div class="wrap"><div class="device"><div class="phone"></div></div></div>
-      <div class="note"><b>바뀐 것</b><ul>${def.notes.map(n=>`<li>${n}</li>`).join('')}</ul></div>`;
-    this.el=cell.querySelector('.phone'); this.plBtn=cell.querySelector('.pl');
-    this.plBtn.onclick=()=>this.setAuto(!this.auto);
-    cell.querySelector('.rs').onclick=()=>{this.reset(); if(this.auto) this.run();};
-    this.el.addEventListener('pointerdown',e=>{ if(e.isTrusted && this.auto) this.setAuto(false); });
+  constructor(el,onChange){
+    this.el=el; this.onChange=onChange; this.tok=0; this.demoing=false; this.fx=new Set();
+    this.el.addEventListener('pointerdown',e=>{ if(e.isTrusted && this.demoing) this.stopDemo(); });
     this.el.addEventListener('click',e=>{const t=e.target.closest('[data-act]'); if(t) this.act(t.dataset.act,t.dataset,t);});
     this.el.addEventListener('input',e=>this.onInput(e));
     this.el.addEventListener('keydown',e=>{ if(e.key==='Enter'&&e.target.classList.contains('q-input')&&this.s.q.trim()) this.act('textSearch',{}); });
-    this.reset();
   }
+  load(i){ this.idx=i; this.def=SCREENS[i]; this.stopDemo(); this.reset(); this.fx.add('fade'); this.render(); this.onChange(); }
   reset(){ clearTimeout(this.toastT); this.s=this.def.init(base()); this.fx.clear(); this.lastCount=null; this.render(); }
-  setAuto(on){ this.auto=on; this.plBtn.classList.toggle('on',on); this.plBtn.textContent=on?'재생 중':'▶ 재생'; this.tok++; if(on){this.reset(); this.run();} }
+  stopDemo(){ this.tok++; this.demoing=false; this.el.classList.remove('fading'); this.onChange(); }
   q(sel){return this.el.querySelector(sel)}
   sleep(ms,tok){return new Promise((r,j)=>setTimeout(()=>tok===this.tok?r():j('stop'),ms))}
-  async run(){
-    const tok=++this.tok;
+  async demo(){
+    const tok=++this.tok; this.demoing=true; this.onChange();
     try{
-      while(true){
-        for(const [k,v] of this.def.script){
-          if(k==='wait') await this.sleep(v,tok);
-          else if(k==='tap') await this.tap(v,tok);
-          else if(k==='type') await this.type(v,tok);
-        }
-        this.el.classList.add('fading'); await this.sleep(280,tok);
-        this.reset(); this.el.classList.remove('fading'); this.fx.add('fade'); this.render();
+      this.el.classList.add('fading'); await this.sleep(250,tok); this.reset(); this.el.classList.remove('fading'); this.fx.add('fade'); this.render();
+      for(const [k,v] of this.def.script){
+        if(k==='wait') await this.sleep(v,tok);
+        else if(k==='tap') await this.tap(v,tok);
+        else if(k==='type') await this.type(v,tok);
       }
-    }catch(e){ this.el.classList.remove('fading'); }
+      this.demoing=false; this.onChange();
+    }catch(e){}
   }
   async tap(sel,tok){
     const t=this.q(sel); if(!t) return;
-    let pr=this.el.getBoundingClientRect(), k=pr.width/390;
+    let pr=this.el.getBoundingClientRect(), k=pr.width/this.el.offsetWidth;
     const sc=t.closest('.scroll');   // 페이지는 그대로 두고 폰 안쪽만 스크롤
     if(sc){ const r0=t.getBoundingClientRect(), sr=sc.getBoundingClientRect();
       if(r0.top<sr.top||r0.bottom>sr.bottom){ sc.scrollTo({top:sc.scrollTop+(r0.top-sr.top)/k-sr.height/k/3,behavior:'smooth'}); await this.sleep(420,tok); } }
@@ -518,7 +514,7 @@ class Phone{
     const q=this.s.q;
     return `${statusBar}${topbar}<div class="shead"><button class="back" data-act="back">${ic('back',22)}</button>
       <label class="sin ${q?'has':''}"><span style="color:#444">${ic('search',18)}</span><input class="q-input" placeholder="과목명 또는 교수명" value="${esc(q)}" autocomplete="off"><span class="x" data-act="clearQ">${ic('x',14)}</span></label></div>
-      <div class="scroll" style="top:164px"><div class="results">${this.searchResults()}</div></div>${tabbar(2)}`;
+      <div class="scroll" style="top:calc(var(--sb) + 120px)"><div class="results">${this.searchResults()}</div></div>${tabbar(2)}`;
   }
   ttView(){
     const s=this.s, has=s.mine.some(c=>c.n===COURSES[0].n), top=28, hh=50, days=['월','화','수','목','금'];
@@ -529,7 +525,7 @@ class Phone{
     for(let i=0;i<5;i++) g+=`<div class="vl" style="left:${col(i)}"></div>`;
     if(has){ const c=this.fx.has('grow')?'grow':''; g+=blk(1,10.5,1.5,c)+blk(3,10.5,1.5,c); }
     return `${statusBar}<div class="ttnav"><button data-act="back">${ic('back',22)}</button><h3>시간표</h3><span>캠퍼스 › 시간표</span></div>
-      <div class="scroll" style="top:100px"><div class="ttgrid">${g}</div>
+      <div class="scroll" style="top:calc(var(--sb) + 56px)"><div class="ttgrid">${g}</div>
       <div class="ttinfo">${ic('check',16,2.4)}여기에 등록한 과목 = 내 과목 (${s.mine.length}개)</div>
       ${has?'':`<button class="btnp ttadd" data-act="ttAdd">${ic('plus',18)}수업 추가</button>`}</div>${tabbar(1)}`;
   }
@@ -545,15 +541,24 @@ class Phone{
 }
 
 /* ---------- build page ---------- */
-const rowsEl=document.getElementById('rows'), phones=[];
-ROWS.forEach((t,ri)=>{
-  rowsEl.insertAdjacentHTML('beforeend',`<div class="row-title">${t}</div><div class="grid" id="g${ri}"></div>`);
-  SCREENS.filter(d=>d.row===ri).forEach(d=>{ const c=document.createElement('div'); c.className='cell'; document.getElementById('g'+ri).appendChild(c); phones.push(new Phone(c,d)); });
+const listEl=document.getElementById('list'), noteEl=document.getElementById('note'), demoBtn=document.getElementById('demo');
+const app=new Phone(document.getElementById('phone'),()=>{
+  listEl.querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.i===app.idx));
+  noteEl.innerHTML=`<b>바뀐 것</b><ul>${app.def.notes.map(n=>`<li>${n}</li>`).join('')}</ul>`;
+  demoBtn.classList.toggle('on',app.demoing); demoBtn.textContent=app.demoing?'■ 멈추기':'▶ 이 화면 동작 보기';
 });
-phones.forEach((p,i)=>setTimeout(()=>p.auto&&p.run(),i*180));
-const allBtn=document.getElementById('allPlay');
-allBtn.onclick=()=>{ const on=!allBtn.classList.contains('on'); allBtn.classList.toggle('on',on); allBtn.textContent=on?'전체 자동 재생':'전체 멈춤'; phones.forEach(p=>p.setAuto(on)); };
-document.getElementById('allReset').onclick=()=>phones.forEach(p=>{p.reset(); if(p.auto) p.run();});
+ROWS.forEach((t,ri)=>{
+  listEl.insertAdjacentHTML('beforeend',`<div class="grp">${t}</div>`);
+  SCREENS.forEach((d,i)=>{ if(d.row===ri) listEl.insertAdjacentHTML('beforeend',`<button data-i="${i}">${d.t}</button>`); });
+});
+listEl.onclick=e=>{ const b=e.target.closest('button'); if(b) location.hash=+b.dataset.i+1; };
+demoBtn.onclick=()=>app.demoing?app.stopDemo():app.demo();
+const fromHash=()=>{ const n=parseInt(location.hash.slice(1)); app.load(n>=1&&n<=SCREENS.length?n-1:0); };
+addEventListener('hashchange',fromHash); fromHash();
+// 데스크톱 창이 폰보다 낮으면 폰을 통째로 줄여서 잘리지 않게
+const dev=document.querySelector('.device');
+const fit=()=>{ dev.style.zoom=matchMedia('(max-width:600px), (max-height:700px) and (pointer:coarse)').matches?'':Math.min(1,(innerHeight-32)/868); };
+addEventListener('resize',fit); fit();
 </script>
 </body>
 </html>
