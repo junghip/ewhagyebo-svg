@@ -78,7 +78,7 @@ body{display:flex;align-items:center;justify-content:center}
 .addbtn.done{background:var(--g);color:#fff}
 
 /* 3단 위계 */
-.l1{display:flex;align-items:flex-end;gap:22px;padding:0 20px;margin-top:14px;height:50px;border-bottom:1px solid var(--line)}
+.l1{display:flex;align-items:flex-end;gap:22px;padding:0 20px;margin-top:12px;height:50px;border-bottom:1px solid var(--line)}
 .l1 .tab{position:relative;height:50px;display:flex;align-items:center;font-size:18px;font-weight:500;color:var(--mute);transition:color .2s}
 .l1 .tab em{font-style:normal;color:var(--g)}
 .l1 .tab.on{color:var(--ink);font-weight:600}
@@ -91,7 +91,7 @@ body{display:flex;align-items:center;justify-content:center}
 .band .c.on{background:var(--gl);color:var(--g);font-weight:600;padding:0 12px}
 .band .cnt{font-size:13px;font-weight:500;color:var(--sub);padding:0 6px 0 4px;flex:none}
 .band .clr{margin-left:auto;font-size:13px;font-weight:500;color:var(--g);padding:0 4px;flex:none}
-.l3{display:flex;align-items:center;height:48px;padding:0 20px;border-bottom:1px solid var(--line);font-size:13px;color:var(--sub)}
+.l3{display:flex;align-items:center;height:48px;margin-top:10px;padding:0 20px;border-bottom:1px solid var(--line);font-size:13px;color:var(--sub)}
 .l3 .t{display:flex;align-items:center;gap:5px;height:48px;transition:color .2s}
 .l3 .t.on{color:var(--g);font-weight:600}
 .l3 .sep{width:1px;height:11px;background:var(--line);margin:0 11px}
@@ -108,6 +108,7 @@ body{display:flex;align-items:center;justify-content:center}
 .meta .mi{color:#1F6F52;font-weight:500;display:flex;gap:3px;align-items:center}
 .meta span{display:flex;gap:3px;align-items:center}
 .meta i{font-style:normal;color:#BBB}
+.cards{padding-top:8px}
 .cards.fx .card{animation:fadeUp .35s both}
 .cards.fx .card:nth-child(2){animation-delay:.05s}.cards.fx .card:nth-child(3){animation-delay:.1s}.cards.fx .card:nth-child(4){animation-delay:.15s}.cards.fx .card:nth-child(5){animation-delay:.2s}
 .nores{padding:60px 0;text-align:center;font-size:14px;color:var(--mute)}
@@ -129,8 +130,8 @@ body{display:flex;align-items:center;justify-content:center}
 .btns{border:1px solid var(--border);color:#333;font-weight:500;margin-top:10px}
 
 /* sheet */
-.dim{position:absolute;inset:0;background:rgba(0,0,0,.45);z-index:10}
-.sheet{position:absolute;left:0;right:0;bottom:0;max-height:calc(100% - var(--sb) - 20px);overflow-y:auto;padding-bottom:calc(28px + var(--sbot))!important;background:#fff;border-radius:18px 18px 0 0;z-index:11;padding:0 20px}
+.dim{position:absolute;inset:0;background:rgba(0,0,0,.45);z-index:30}
+.sheet{position:absolute;left:0;right:0;bottom:0;max-height:calc(100% - var(--sb) - 20px);overflow-y:auto;padding-bottom:calc(28px + var(--sbot))!important;background:#fff;border-radius:18px 18px 0 0;z-index:31;padding:0 20px}
 .dim.in{animation:fadeIn .28s both}.sheet.in{animation:sheetUp .38s cubic-bezier(.2,.8,.2,1) both}
 .dim.out{animation:fadeIn .25s reverse both}.sheet.out{animation:sheetUp .25s reverse both}
 .grab{width:40px;height:4px;border-radius:2px;background:#D5D8D5;margin:10px auto 0}
@@ -247,12 +248,34 @@ body{display:flex;align-items:center;justify-content:center}
 .menu button.on{background:#F2F3F5}
 .menu button:hover{background:#F7F8F9}
 .mdim{position:absolute;inset:0;z-index:15}
+.stk{position:sticky;top:0;z-index:16;background:#fff;padding-bottom:12px}
 @keyframes dropIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
-.toast.msg{justify-content:center;text-align:center;bottom:calc(84px + var(--sbot));z-index:30;pointer-events:none}
+.toast.msg{justify-content:center;text-align:center;bottom:calc(84px + var(--sbot));z-index:60;pointer-events:none}
 .sh-head button{width:44px;height:44px;margin-right:-12px;display:grid;place-items:center}
 .range{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:14px;color:#555}
 .range select{height:36px;border:1px solid var(--border);border-radius:8px;padding:0 10px;font:inherit;background:#fff;color:#333}
 .nores button{margin-top:12px;height:34px;padding:0 14px;border-radius:17px;border:1px solid var(--g);color:var(--g);font-size:13px;font-weight:500}
+/* 햄버거 메뉴 */
+.ddim{position:absolute;inset:0;background:rgba(0,0,0,.14);z-index:40}
+.drawer{position:absolute;left:0;top:0;bottom:0;width:82%;background:#fff;z-index:41;padding-top:var(--sb);overflow-y:auto;box-shadow:4px 0 16px rgba(0,0,0,.06)}
+.ddim.in{animation:fadeIn .25s both}.drawer.in{animation:drawerIn .3s cubic-bezier(.2,.8,.2,1) both}
+.ddim.out{animation:fadeIn .2s reverse both}.drawer.out{animation:drawerIn .22s reverse both}
+@keyframes drawerIn{from{transform:translateX(-100%)}to{transform:none}}
+.drawer .dh{display:flex;align-items:center;justify-content:space-between;padding:22px 20px 0 22px}
+.drawer .dh h3{margin:0;font-size:20px;font-weight:600;color:#333}
+.drawer .dh button{display:flex;color:#B5BABE;padding:4px}
+.drawer .prof{display:flex;align-items:center;gap:10px;padding:18px 22px 0;font-size:16px;color:#333}
+.drawer .av{width:36px;height:36px;border-radius:50%;background:#F7DC7E}
+.drawer .lv{margin:14px 22px 0;height:6px;border-radius:3px;background:#F2F3F5;overflow:hidden}
+.drawer .lv i{display:block;width:40%;height:100%;border-radius:3px;background:var(--g)}
+.drawer nav{margin-top:26px}
+.drawer .gh{display:flex;width:100%;align-items:center;justify-content:space-between;height:58px;padding:0 20px 0 22px;font-size:19px;font-weight:600;color:#333}
+.drawer .gh span{color:#C2C6CA}
+.drawer .gh.on{color:var(--g)}.drawer .gh.on span{color:#333}
+.drawer .items{background:#F8F9FA;padding:6px 0}
+.drawer .it{display:block;width:100%;text-align:left;height:50px;padding:0 22px;font-size:16px;color:#444}
+.drawer .it.cur{color:var(--g);font-weight:600}
+.drawer .it:active{background:#EEF0F2}
 /* 계보 작성 */
 .wform{padding:8px 16px 24px}
 .wl{margin-top:24px;font-size:14px;font-weight:500;color:#555}
@@ -371,7 +394,7 @@ user:'<circle cx="12" cy="7.4" r="4.4"/><path d="M3.2 20.3c0-3.9 3.9-6.3 8.8-6.3
 const icf=(n,s=26)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="currentColor">${F[n]}</svg>`;
 const logoSvg=(s=30)=>`<svg width="${s}" height="${s}" viewBox="0 0 30 30"><path d="M14.6 14.6C10 15 4.4 13.3 3.4 8.6 2.6 4.8 5.2 2.4 8.6 3c4.4.8 6.2 6.6 6 11.6z" fill="#2B8A57"/><path d="M15.4 14.6c.2-4.6 2.6-10.6 7.4-11.4 3.6-.6 5.6 2.2 4.6 5.6-1.2 4.2-7 6.2-12 5.8z" fill="#46B06F"/><path d="M14.6 15.4C14.4 20 12 26 7.2 26.8c-3.6.6-5.6-2.2-4.6-5.6 1.2-4.2 7-6.2 12-5.8z" fill="#7BC99A"/><path d="M15.4 15.4c4.6-.4 10.2 1.3 11.2 6 .8 3.8-1.8 6.2-5.2 5.6-4.4-.8-6.2-6.6-6-11.6z" fill="#1F6E45"/></svg>`;
 const ic=(n,s=20,sw=2)=>`<svg class="i" width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round">${P[n]}</svg>`;
-const heart=(on,cls='')=>`<svg class="i ${cls}" width="15" height="13" viewBox="-1 -1 16 14" fill="${on?'currentColor':'none'}" stroke="${on?'currentColor':'#9AA19E'}" stroke-width="1.4"><path d="M7 12 C2 8 0 6 0 3.6 C0 1.6 1.6 0 3.5 0 C5 0 6.2 1 7 2.2 C7.8 1 9 0 10.5 0 C12.4 0 14 1.6 14 3.6 C14 6 12 8 7 12 Z"/></svg>`;
+const heart=(on,cls='')=>`<svg class="i ${cls}" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="${on?'currentColor':'#9AA19E'}" stroke-width="2" stroke-linejoin="round"><path d="M7.5 10.5V21H3.5V10.5z"/><path d="M7.5 10.5 11.6 3c1.6 0 2.7 1.1 2.7 2.7V9.3h5.2a2 2 0 0 1 2 2.3l-1.3 7.7a2 2 0 0 1-2 1.7H7.5z" fill="${on?'currentColor':'none'}"/></svg>`;  /* 공감 = 좋아요 엄지 */
 const mark=(on,cls='')=>`<svg class="i ${cls}" width="13" height="15" viewBox="0 0 12 14" fill="${on?'currentColor':'none'}" stroke="${on?'currentColor':'#9AA19E'}" stroke-width="1.4" stroke-linejoin="round"><path d="M1 1 H11 V13 L6 9.5 L1 13 Z"/></svg>`;
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 
@@ -487,8 +510,8 @@ const SCREENS=[
 const statusBar='<div style="height:var(--sb)"></div>';
 const SOON='프로토타입에서는 아직 준비 중인 화면이에요';
 const topbar=`<div class="topbar"><div class="logo">${logoSvg(28)}이화이언</div><div class="icons">
-  <button data-act="openSearch" aria-label="검색">${ic('search',25,1.9)}</button><button data-act="msg" data-v="알림이 없어요" aria-label="알림">${ic('bell',25,1.9)}</button>
-  <button data-act="msg" data-v="${SOON}" aria-label="쪽지">${ic('chat',25,1.9)}</button><button data-act="msg" data-v="${SOON}" aria-label="메뉴">${ic('menu',25,1.9)}</button><span class="red"></span></div></div>`;
+  <button data-act="msg" data-v="${SOON}" aria-label="검색">${ic('search',25,1.9)}</button><button data-act="msg" data-v="알림이 없어요" aria-label="알림">${ic('bell',25,1.9)}</button>
+  <button data-act="msg" data-v="${SOON}" aria-label="쪽지">${ic('chat',25,1.9)}</button><button data-act="drawer" aria-label="메뉴">${ic('menu',25,1.9)}</button><span class="red"></span></div></div>`;
 const MENU=[['board','이화 계보'],['tt','시간표'],['x','강의실'],['x','평점계산기']];
 const selectBox=(t,open)=>`<div class="selwrap"><button class="board" data-act="menu">${t} <span style="color:#B5BABE;transform:rotate(${open?180:0}deg);transition:transform .2s;display:flex">${ic('chev',16)}</span></button>
   ${open?`<div class="menu">${MENU.map(([v,l])=>`<button class="${l===t?'on':''}" data-act="nav" data-v="${v}">${l}</button>`).join('')}</div>`:''}</div>`;
@@ -570,6 +593,8 @@ class Phone{
     switch(a){
       case 'msg': this.showMsg(d.v); break;
       case 'menu': s.menu=!s.menu; break;
+      case 'drawer': s.drawer=true; s.menu=false; fx.add('drawer'); break;
+      case 'drawerClose': { const d=this.q('.drawer'), m=this.q('.ddim'); d?.classList.add('out'); m?.classList.add('out'); setTimeout(()=>{ s.drawer=false; this.render(); },220); return; }
       case 'menuClose': s.menu=false; break;
       case 'openSheet': s.sheet=true; s.draft=clone(s.filter); fx.add('sheet'); break;
       case 'closeSheet': return this.closeSheet();
@@ -602,7 +627,7 @@ class Phone{
       case 'tab': if(s.tab===d.v) return; s.tab=d.v; s.sort=null; fx.add('cards'); fx.add('fadeBody'); break;
       case 'goTT': s.view='tt'; s.menu=false; fx.add('fade'); break;
       case 'nav': {
-        s.menu=false;
+        s.menu=false; s.drawer=false;
         if(d.v==='x'){ this.showMsg(SOON); break; }
         const to={home:'home',tt:'tt',board:'list'}[d.v]; if(!to) return;
         if(s.view===to){ this.render(); return; }
@@ -662,7 +687,7 @@ class Phone{
   listView(){
     const s=this.s, fx=this.fx, c=conds(s.filter), mine=s.tab==='mine', sel=s.selected&&!mine;
     const l=listFor(s,s.filter);
-    let h=`${statusBar}<div class="scroll">${topbar}${selectBox('이화 계보',s.menu)}
+    let h=`${statusBar}<div class="scroll"><div class="stk">${topbar}${selectBox('이화 계보',s.menu)}</div>
       <div class="title"><h2>이화 계보</h2><p>강의에 대한 족보를 확인해 보세요.</p></div>
       <button class="notice" data-act="msg" data-v="${SOON}"><span style="color:#00A67F">${ic('mega',18)}</span>이화이언 이화계보 게시판 정책</button>`;
     h+=`<div class="srow"><button class="sbox ${sel?'filled':''}" data-act="openSearch">${ic('search',18)}<span>${sel?esc(s.selected.text?`'${s.selected.n}' 포함 글`:label(s.selected)):'강의 찾기'}</span>${sel?`<span class="x" data-act="clearSel">${ic('x',14)}</span>`:''}</button>
@@ -728,7 +753,7 @@ class Phone{
   }
   homeView(){
     const s=this.s, pin=`<svg class="bpin" width="22" height="24" viewBox="0 0 22 24"><path d="M9 13 3 22" stroke="#9A9A9A" stroke-width="1.6" stroke-linecap="round"/><circle cx="13" cy="8" r="6.5" fill="#E5302A"/><circle cx="11" cy="6" r="2" fill="#FF8A80"/></svg>`;
-    return `${statusBar}<div class="scroll">${topbar}${selectBox('바로가기',s.menu)}
+    return `${statusBar}<div class="scroll"><div class="stk">${topbar}${selectBox('바로가기',s.menu)}</div>
       <button class="banner" data-act="msg" data-v="${SOON}"><div class="paper"><span class="btag">${logoSvg(14)}이화이언</span>
         <div class="bcard"><div class="bback"></div><div class="bfront"><small>제 1회</small><b>백일장</b><b class="b2">이벤트</b></div>${pin}</div>
         <span class="bdate">2026.11.13–12.14</span></div></button>
@@ -800,7 +825,7 @@ class Phone{
       ds.forEach(dd=>{ g+=`<button class="blk ${cls}" data-act="ttRemove" data-v="${esc(label(c))}" title="누르면 시간표에서 빼요" style="background:${TT_COLORS[i%TT_COLORS.length]};left:${col(dd)};width:${w};top:${top+(st-H0)*(hh+1)}px;height:${du*(hh+1)-1}px"><b>${esc(c.n)}</b><small>${c.p||'교수 전체'}</small></button>`; });
     });
     const arrow=ic('back',16,2).replace('<svg','<svg style="transform:scaleX(-1)"');
-    return `${statusBar}<div class="scroll">${topbar}${selectBox('시간표',s.menu)}
+    return `${statusBar}<div class="scroll"><div class="stk">${topbar}${selectBox('시간표',s.menu)}</div>
       <div class="title"><h2>시간표</h2><p>나만의 시간표, 이화이언에서 간편하게 만들어 보세요.</p></div>
       <div class="sem"><button data-act="msg" data-v="이전 학기 시간표는 준비 중이에요">${ic('back',22,2)}</button><h3>2026년 2학기</h3><button data-act="msg" data-v="다음 학기 시간표는 준비 중이에요" style="transform:scaleX(-1)">${ic('back',22,2)}</button><button class="add" data-act="msg" data-v="${SOON}">시간표 추가</button></div>
       <div class="ttcard"><span class="k">시간표 제목</span><span class="v">내 시간표</span><span class="lk"><button data-act="msg" data-v="${SOON}">설정 ${arrow}</button><button data-act="msg" data-v="${SOON}">삭제 ${arrow}</button></span>
@@ -809,12 +834,22 @@ class Phone{
       <div class="tt">${g}</div>
       <p class="ttnote">여기에 등록한 강의가 이화계보 ‘내 과목’에 자동으로 보여요. 강의 블록을 누르면 시간표에서 빠져요.</p></div>${tabbar(1)}`;
   }
+  drawer(){
+    const an=this.fx.has('drawer')?'in':'', v=this.s.view;
+    const grp=(t,open)=>`<button class="gh ${open?'on':''}" ${open?'':`data-act="msg" data-v="${SOON}"`}>${t}<span style="display:flex;${open?'transform:rotate(180deg)':''}">${ic('chev',18,2)}</span></button>`;
+    const item=(t,act)=>`<button class="it ${act&&((act==='tt'&&v==='tt')||(act==='board'&&v==='list'))?'cur':''}" ${act?`data-act="nav" data-v="${act}"`:`data-act="msg" data-v="${SOON}"`}>${t}</button>`;
+    return `<div class="ddim ${an}" data-act="drawerClose"></div><aside class="drawer ${an}">
+      <div class="dh"><h3>메뉴</h3><button data-act="drawerClose" aria-label="메뉴 닫기"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 17l-5-5 5-5M18 17l-5-5 5-5"/></svg></button></div>
+      <div class="prof"><span class="av"></span>닉네임</div><div class="lv"><i></i></div>
+      <nav>${grp('이화이언')}${grp('캠퍼스',true)}<div class="items">${item('시간표','tt')}${item('평점계산기')}${item('강의실')}${item('이화 계보','board')}</div>
+      ${grp('벗들의 화원')}${grp('라이프화원')}${grp('진로화원')}</nav></aside>`;
+  }
   render(){
     const s=this.s, fx=this.fx;
     const prev=this.el.querySelector('.scroll'), st=prev?prev.scrollTop:0, sameView=this.lastView===s.view;
     const v=s.view, html=v==='search'?this.searchView():v==='tt'?this.ttView():v==='home'?this.homeView():v==='post'?this.postView():v==='write'?this.writeView():this.listView();
     const vc=fx.has('push')?'fx-push':fx.has('back')?'fx-back':fx.has('fade')?'fx-fade':'';
-    this.el.innerHTML=`<div class="view ${vc}">${html}${s.menu?'<div class="mdim" data-act="menuClose"></div>':''}${s.msg?`<div class="toast msg ${fx.has('msg')?'in':''}">${esc(s.msg)}</div>`:''}</div>`;
+    this.el.innerHTML=`<div class="view ${vc}">${html}${s.menu?'<div class="mdim" data-act="menuClose"></div>':''}${s.drawer?this.drawer():''}${s.msg?`<div class="toast msg ${fx.has('msg')?'in':''}">${esc(s.msg)}</div>`:''}</div>`;
     const sc=this.el.querySelector('.scroll'); if(sc&&sameView&&!fx.has('fade')) sc.scrollTop=st;
     this.lastView=v; if(!s.sheet) this.lastCount=null; fx.clear();
   }
