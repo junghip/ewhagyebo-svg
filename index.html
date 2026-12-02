@@ -303,6 +303,7 @@ body{display:flex;align-items:center;justify-content:center}
 .menu button.on{background:#F2F3F5}
 .menu button:hover{background:#F7F8F9}
 .mdim{position:absolute;inset:0;z-index:15}
+.menu.fl{z-index:17}
 .stk{position:sticky;top:0;z-index:16;background:#fff;padding-bottom:12px}
 @keyframes dropIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 .toast.msg{justify-content:center;text-align:center;bottom:calc(84px + var(--sbot));z-index:60;pointer-events:none}
@@ -603,7 +604,9 @@ const topbar=`<div class="topbar"><div class="logo">${logoSvg(28)}이화이언</
   <button data-act="msg" data-v="${SOON}" aria-label="쪽지">${ic('chat',25,1.9)}</button><button data-act="drawer" aria-label="메뉴">${ic('menu',25,1.9)}</button><span class="red"></span></div></div>`;
 const MENU=[['board','이화 계보'],['tt','시간표'],['room','강의실'],['x','평점계산기']];
 const selectBox=(t,open,blocked)=>`<div class="selwrap"><button class="board" ${blocked?`data-act="msg" data-v="${SOON}"`:'data-act="menu"'}>${t} <span style="color:#B5BABE;transform:rotate(${open?180:0}deg);transition:transform .2s;display:flex">${ic('chev',16)}</span></button>
-  ${open?`<div class="menu">${MENU.map(([v,l])=>`<button class="${l===t?'on':''}" data-act="nav" data-v="${v}">${l}</button>`).join('')}</div>`:''}</div>`;
+  </div>`;
+/* 드롭다운 목록은 스크롤·sticky 영역 밖(.view 바로 아래)에 띄움 — 사파리에서 sticky 밖으로 삐져나온 부분이 터치를 못 받는 문제 */
+const menuList=t=>`<div class="menu fl">${MENU.map(([v,l])=>`<button class="${l===t?'on':''}" data-act="nav" data-v="${v}">${l}</button>`).join('')}</div>`;
 const tabbar=a=>`<div class="tabbar">${[['home','홈','home'],['cap','캠퍼스','board'],['doc','게시판','x'],['horn','공지사항','x'],['user','마이페이지','x']].map(([i,l,v],k)=>`<button class="${k===a?'on':''}" data-act="nav" data-v="${v}">${icf(i)}${l}</button>`).join('')}</div>`;
 const adBanner=()=>`<button class="adbn" data-act="msg" data-v="광고 페이지는 프로토타입에서 열리지 않아요"><span class="adtag">AD</span>
       <span class="adtx"><b>기말 대비 스터디룸 첫 이용 20% 할인</b><small>정문 앞 스터디카페 · 12월 한정</small></span>
@@ -1014,6 +1017,10 @@ class Phone{
     const vc=fx.has('push')?'fx-push':fx.has('back')?'fx-back':fx.has('fade')?'fx-fade':'';
     this.el.innerHTML=`<div class="view ${vc}">${html}${s.menu?'<div class="mdim" data-act="menuClose"></div>':''}${s.drawer?this.drawer():''}${s.msg?`<div class="toast msg ${fx.has('msg')?'in':''}">${esc(s.msg)}</div>`:''}</div>`;
     const sc=this.el.querySelector('.scroll'); if(sc&&sameView&&!fx.has('fade')) sc.scrollTop=st;
+    if(s.menu){ const b=this.el.querySelector('.selwrap .board'), vw=this.el.querySelector('.view');
+      if(b&&vw){ const k=vw.getBoundingClientRect().width/vw.offsetWidth, br=b.getBoundingClientRect(), vr=vw.getBoundingClientRect();
+        vw.insertAdjacentHTML('beforeend',menuList(b.firstChild.textContent.trim()));
+        vw.lastElementChild.style.top=((br.bottom-vr.top)/k+6)+'px'; } }
     if(sameView) for(const [k,y] of keep){ const e=this.el.querySelector(k); if(e) e.scrollTop=y; }
     this.lastView=v; if(!s.sheet) this.lastCount=null; fx.clear();
   }
