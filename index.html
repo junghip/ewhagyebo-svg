@@ -767,7 +767,7 @@ class Phone{
     }
     this.render();
   }
-  matches(q){ q=q.trim(); if(!q) return []; const w=this.s.searchFor==='write'; return COURSES.filter(c=>(c.n.includes(q)||(c.p&&c.p.includes(q)))&&(!w||c.p)); }  // 글쓰기에선 '교수 전체' 제외
+  matches(q){ q=q.trim(); if(!q) return []; const w=this.s.searchFor==='write'; return [...COURSES,...LECS].filter(c=>(c.n.includes(q)||(c.p&&c.p.includes(q)))&&(!w||c.p)); }  // 글쓰기에선 '교수 전체' 제외
   searchResults(){
     const q=this.s.q.trim();
     const ad=this.s.searchFor==='write'?'':adBanner();
@@ -777,7 +777,7 @@ class Phone{
     const m=this.matches(q), hl=t=>esc(t).split(esc(q)).join(`<mark>${esc(q)}</mark>`);
     const profHit=m.some(c=>c.p&&c.p.includes(q)), tn=applyF(POSTS.filter(p=>(p.t+' '+p.pv).includes(q)),this.s.filter).length;
     return `${m.length?`<div class="lbl">과목 · 교수 선택</div>`:''}
-      ${m.map((c,i)=>`<button class="sug" data-act="pick" data-i="${i}" style="animation-delay:${i*.04}s"><div><div class="n">${hl(c.n)}</div><div class="p">${c.p?hl(c.p)+' 교수':'교수 전체'}</div></div><span class="k">글 ${applyF(POSTS.filter(p=>ofCourse(p,c)),this.s.filter).length}</span></button>`).join('')}
+      ${m.map((c,i)=>`<button class="sug" data-act="pick" data-i="${i}" style="animation-delay:${i*.04}s"><div><div class="n">${hl(c.n)}</div><div class="p">${c.p?hl(c.p)+' 교수':'교수 전체'}${c.sec?` · ${c.sec}분반`:''}</div></div><span class="k">글 ${applyF(POSTS.filter(p=>ofCourse(p,c)),this.s.filter).length}</span></button>`).join('')}
       ${profHit?'':`<div class="lbl">교수명이 '${esc(q)}'인 결과 없음</div>`}
       ${this.s.searchFor==='write'?'':`<button class="txt" data-act="textSearch"><span style="color:#6B7370">${ic('search',16)}</span>'${esc(q)}'이 제목·내용에 들어간 글 보기<span class="k" style="margin-left:auto;font-size:12px;color:#666">${tn}</span></button>`}`;
   }
