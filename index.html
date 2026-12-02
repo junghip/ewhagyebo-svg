@@ -498,6 +498,19 @@ COURSE_DEFS.forEach(([n,p,cnt])=>{ for(let i=0;i<cnt;i++){
     likes:Math.floor(rnd()*14),cm:Math.floor(rnd()*7)});
 }});
 const INIT_LIKED=POSTS.filter(()=>rnd()<.22).map(p=>p.id), INIT_SCRAP=POSTS.filter(()=>rnd()<.16).map(p=>p.id);
+/* 실제 강의(lectures.js) 분반마다 붙이는 임시 계보 글 — 프로토타입 예시일 뿐 실제 시험 내용 아님 */
+const PV_X={
+ '중간고사':['객관식 15문항 + 약술형 2문항이었어요','강의 PPT 위주로 나왔고 성서 본문 해석 문제 있었어요','종교개혁 파트 비중이 컸어요','범위는 7주차까지, 개념 서술 위주','오픈북 아니고 암기 많이 필요해요'],
+ '기말고사':['서술형 3문항 중 2개 골라 쓰기','중간 이후 범위만, 현대 사회와 종교 주제 서술','개요 미리 알려주셨어요. A4 1장 분량','수업 중 토론 주제가 그대로 나왔어요'],
+ '퀴즈':['출석 대신 보는 OX 퀴즈, 지난 주 내용','5문항 단답형, 10분','매주 보는 쪽지시험 모아봤어요'],
+ '그 외':['리포트 주제와 채점 기준 정리','조별 발표 평가표 공유해요','성찰 에세이 양식이에요']};
+LEC_DATA.forEach(c=>{ const cnt=3+Math.floor(rnd()*6); for(let i=0;i<cnt;i++){
+  const term=CUR-Math.floor(rnd()*rnd()*10), y=Math.floor(term/2), sem=term%2+1;
+  let kind=wkind(); if(term===CUR&&kind==='기말고사') kind=rnd()<.7?'중간고사':'퀴즈';
+  POSTS.push({id:POSTS.length,n:c.n,p:c.p,sec:c.sec,y,sem,term,kind,t:`${c.n}/${c.p}`,pv:rnd()<.25?'':pickR(PV_X[kind]),
+    img:rnd()<.5?0:1+Math.floor(rnd()*3),v:3+Math.floor(rnd()*50*(1+(CUR-term)*.35)),created:mkDate(y,sem,kind,term),
+    likes:Math.floor(rnd()*12),cm:Math.floor(rnd()*6)});
+}});
 // 검색 자동완성용 과목·교수 목록 (같은 과목에 교수가 여럿이면 '교수 전체'도)
 const COURSES=[];
 [...new Set(COURSE_DEFS.map(c=>c[0]))].forEach(n=>{
@@ -544,7 +557,7 @@ function conds(f){
 }
 const clone=o=>JSON.parse(JSON.stringify(o));
 const label=c=>c.n+(c.p?' · '+c.p:'')+(c.sec?` · ${c.sec}분반`:'');
-const ofCourse=(p,c)=>p.n===c.n&&(!c.p||p.p===c.p);
+const ofCourse=(p,c)=>p.n===c.n&&(!c.p||p.p===c.p)&&(!c.sec||p.sec===c.sec);
 
 /* 시간표: 강의 검색으로 차례대로 추가되는 강의와 시간 */
 const TT_POOL=[{n:'통합적사고와글쓰기',p:'김수경'},{n:'자료구조',p:'최OO'},{n:'UX디자인',p:'정OO'},{n:'일반화학',p:'한OO'}].map(x=>COURSES.find(c=>c.n===x.n&&c.p===x.p));
@@ -760,7 +773,7 @@ class Phone{
       case 'wCancel': s.view=s.writeFrom||'list'; fx.add('back'); break;
       case 'wSubmit': {
         const w=s.wd; if(!this.writeReady()) return;
-        const np={id:POSTS.length,n:w.course.n,p:w.course.p,y:w.year,sem:w.sem,term:TERM(w.year,w.sem),kind:w.kind,t:`${w.course.n}/${w.course.p}`,
+        const np={id:POSTS.length,n:w.course.n,p:w.course.p,sec:w.course.sec,y:w.year,sem:w.sem,term:TERM(w.year,w.sem),kind:w.kind,t:`${w.course.n}/${w.course.p}`,
           pv:w.content.trim().split('\n')[0].slice(0,60),body:w.content.trim(),img:w.img,v:0,created:new Date(NOW.getTime()+1),likes:0,cm:0};
         POSTS.push(np); s.postId=np.id; s.postFrom='list'; s.view='post'; s.sort=null; s.tab='all'; s.selected=null; s.liked=s.scrap=false; /* 뒤로 가면 전체 최신순 맨 위에 새 글 */ fx.add('push'); this.showMsg('계보를 등록했어요'); break; }
       default: return;
