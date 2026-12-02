@@ -427,6 +427,7 @@ body{display:flex;align-items:center;justify-content:center}
   </span></div>
   <div class="island"></div><div class="homebar"></div>
 </div></div>
+<script src="lectures.js"></script>
 <script>
 /* ---------- icons ---------- */
 const P={
@@ -542,24 +543,19 @@ function conds(f){
   return c;
 }
 const clone=o=>JSON.parse(JSON.stringify(o));
-const label=c=>c.n+(c.p?' · '+c.p:'');
+const label=c=>c.n+(c.p?' · '+c.p:'')+(c.sec?` · ${c.sec}분반`:'');
 const ofCourse=(p,c)=>p.n===c.n&&(!c.p||p.p===c.p);
 
 /* 시간표: 강의 검색으로 차례대로 추가되는 강의와 시간 */
 const TT_POOL=[{n:'통합적사고와글쓰기',p:'김수경'},{n:'자료구조',p:'최OO'},{n:'UX디자인',p:'정OO'},{n:'일반화학',p:'한OO'}].map(x=>COURSES.find(c=>c.n===x.n&&c.p===x.p));
-const SLOTS={'통합적사고와글쓰기 · 김수경':[[1,3],10.5,1.5],'통합적사고와글쓰기 · 홍성훈':[[0,2],9,1.5],'통합과학의이해 · 이OO':[[4],13,3],
- '전자회로II · 김OO':[[0,2],15,1.5],'디지털통신 · 박OO':[[1,3],13,1.5],'주제로살펴보는서양사 · 김OO':[[2],10.5,2.5],'자료구조 · 최OO':[[0,2],13,1.5],
- '미시경제원론 · 정OO':[[1,3],15,1.5],'UX디자인 · 정OO':[[0],10.5,2.5],'일반화학 · 한OO':[[1,4],9,1.5]};
-/* 시간표 '강의 검색'에 나오는 강의 정보 (COURSES 객체에 그대로 붙임 → 내 과목·계보 검색과 같은 과목) */
-const LEC_META={'통합적사고와글쓰기':['교양','호크마교양대학',1],'통합과학의이해':['교양','호크마교양대학',1],'전자회로II':['전공','공과대학',3],
- '디지털통신':['전공','공과대학',3],'주제로살펴보는서양사':['교양','인문과학대학',2],'자료구조':['전공','인공지능대학',2],'미시경제원론':['전공','사회과학대학',1],
- 'UX디자인':['전공','조형예술대학',3],'일반화학':['교양','자연과학대학',1]};
-const PLACES=['ECC B142','공학관 B161','포스코관 B152','학관 304','조형예술관 A동 201','종합과학관 C동 101'];
+const SLOTS={'통합적사고와글쓰기 · 김수경':[[1,10.5,1.5],[3,10.5,1.5]],'통합적사고와글쓰기 · 홍성훈':[[0,9,1.5],[2,9,1.5]],'통합과학의이해 · 이OO':[[4,13,3]],'전자회로II · 김OO':[[0,15,1.5],[2,15,1.5]],'디지털통신 · 박OO':[[1,13,1.5],[3,13,1.5]],'주제로살펴보는서양사 · 김OO':[[2,10.5,2.5]],'자료구조 · 최OO':[[0,13,1.5],[2,13,1.5]],'미시경제원론 · 정OO':[[1,15,1.5],[3,15,1.5]],'UX디자인 · 정OO':[[0,10.5,2.5]],'일반화학 · 한OO':[[1,9,1.5],[4,9,1.5]]};
+/* 시간표 '강의 검색' = 실제 2026-2 수강편람 (lectures.js, gen_lectures.py로 변환). 교수명은 가림 처리 */
 const hm=h=>`${pad(Math.floor(h))}:${pad(Math.round(h%1*60))}`;
-const LECS=COURSES.filter(c=>c.p).map((c,i)=>{ const [kind,col,gr]=LEC_META[c.n], sl=SLOTS[label(c)];
-  return Object.assign(c,{code:String(39520+i*7),sec:pad(1+COURSES.filter(x=>x.p&&x.n===c.n).indexOf(c)),kind,col,gr,cr:3,place:PLACES[i%PLACES.length],
-    time:sl?`${sl[0].map(d=>'월화수목금토일'[d]).join('')} ${hm(sl[1])}–${hm(sl[1]+sl[2])}`:'-'}); });
+const LECS=LEC_DATA.map(c=>({...c,time:c.slots.length?c.slots.map(([d,st,du],k)=>`${'월화수목금토일'[d]} ${c.per[k][1]}${c.per[k][2]!==c.per[k][1]?'~'+c.per[k][2]:''}교시(${hm(st)}–${hm(st+du)})`).join(' · '):'-'}));
 const lecOf=l=>LECS.find(c=>label(c)===l);
+/* 시간표 자리: [요일, 시작 시각, 길이] 목록 */
+const slotOf=(c,i)=>c.slots||SLOTS[label(c)]||[[5,9+i*1.5,1.5]];
+const overlap=(a,b)=>slotOf(a,0).some(([d,s,u])=>slotOf(b,0).some(([d2,s2,u2])=>d===d2&&s<s2+u2&&s2<s+u));
 const TT_COLORS=['#A9F0D5','#D9D2FF','#FFE0B8','#CDE6FF','#FFD3DC'];
 
 function base(){return{view:'list',tab:'all',sheet:false,menu:false,filter:newFilter(),draft:newFilter(),
@@ -730,6 +726,8 @@ class Phone{
       case 'lecPage': s.lecPage=Math.max(0,Math.min(+d.v,this.lecPages()-1)); this.q('.lecbody')&&(this.q('.lecbody').scrollTop=0); break;
       case 'lecAdd': { const c=lecOf(d.v); if(!c) return;
         if(s.mine.some(m=>label(m)===d.v)){ this.showMsg('이미 시간표에 있는 강의예요'); break; }
+        { const same=s.mine.find(m=>m.code&&m.code===c.code); if(same){ this.showMsg(`같은 과목 ${same.sec}분반이 이미 시간표에 있어요`); break; } }
+        { const hit=s.mine.find((m,i)=>overlap(m,c)); if(hit){ this.showMsg(`‘${hit.n}’ 수업과 시간이 겹쳐요`); break; } }
         s.mine.push(c); this.lastAdded=d.v; fx.add('grow'); this.showMsg('시간표에 추가했어요 · 이화 계보 ‘내 과목’에도 보여요'); break; }
       case 'lecDetail': s.lecDetail=d.v; break;
       case 'lecDetailClose': s.lecDetail=null; break;
@@ -814,7 +812,7 @@ class Phone{
       body+=`<div class="l3"><button class="t ${s.liked?'on':''}" data-act="like">${heart(s.liked,fx.has('like')?'pop':'')}공감한 글</button><span class="sep"></span>
         <button class="t ${s.scrap?'on':''}" data-act="scrap">${mark(s.scrap,fx.has('scrapfx')?'pop':'')}스크랩한 글</button>
         <button class="sort" data-act="sort"><span class="${fx.has('sortfx')?'tick':''}">${sortOf(s)}</span>${ic('chev',14)}</button></div>`;
-      body+=`<div class="cards ${fx.has('cards')?'fx':''}">${l.length?l.map(card).join(''):`<div class="nores">조건에 맞는 글이 없어요<br><button data-act="clearAll">필터 모두 해제</button></div>`}</div><div style="height:90px"></div>`;
+      body+=`<div class="cards ${fx.has('cards')?'fx':''}">${l.length?l.map(card).join(''):(sel&&!ctxPosts(s).length?`<div class="nores">아직 올라온 계보가 없어요<br><button data-act="write">첫 계보 작성하기</button></div>`:`<div class="nores">조건에 맞는 글이 없어요<br><button data-act="clearAll">필터 모두 해제</button></div>`)}</div><div style="height:90px"></div>`;
     }
     h+=`<div class="${fx.has('fadeBody')?'fx-fade':''}">${body}</div></div>`;
     h+=`<button class="fab ${s.toast?'up':''}" data-act="write" aria-label="계보 작성">${ic('write',24)}</button>${tabbar(1)}`;
@@ -916,8 +914,8 @@ class Phone{
     let g=`<div class="row hd"><div></div>${days.map(d=>`<div>${d}</div>`).join('')}</div>`;
     for(let h=H0;h<H1;h++) g+=`<div class="row hr"><div>${pad(h)}</div>${'<div></div>'.repeat(7)}</div>`;
     s.mine.forEach((c,i)=>{
-      const [ds,st,du]=SLOTS[label(c)]||[[5],9+i*1.5,1.5], cls=this.fx.has('grow')&&this.lastAdded===label(c)?'grow':'';
-      ds.forEach(dd=>{ g+=`<button class="blk ${cls}" data-act="ttRemove" data-v="${esc(label(c))}" title="누르면 시간표에서 빼요" style="background:${TT_COLORS[i%TT_COLORS.length]};left:${col(dd)};width:${w};top:${top+(st-H0)*(hh+1)}px;height:${du*(hh+1)-1}px"><b>${esc(c.n)}</b><small>${c.p||'교수 전체'}</small></button>`; });
+      const cls=this.fx.has('grow')&&this.lastAdded===label(c)?'grow':'';
+      slotOf(c,i).forEach(([dd,st,du])=>{ g+=`<button class="blk ${cls}" data-act="ttRemove" data-v="${esc(label(c))}" title="누르면 시간표에서 빼요" style="background:${TT_COLORS[i%TT_COLORS.length]};left:${col(dd)};width:${w};top:${top+(st-H0)*(hh+1)}px;height:${du*(hh+1)-1}px"><b>${esc(c.n)}</b><small>${c.p||'교수 전체'}</small></button>`; });
     });
     return `<div class="tt">${g}</div>`;
   }
