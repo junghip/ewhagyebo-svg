@@ -357,18 +357,19 @@ body{display:flex;align-items:center;justify-content:center}
 .card.read .ct{color:#9AA19E;font-weight:400}
 .card.read .cp{color:#B4BAB7}
 /* 계보 작성 */
-.wnote{display:flex;gap:8px;align-items:flex-start;margin-top:12px;padding:12px 14px;border-radius:8px;background:#FFF5E9;font-size:13px;line-height:1.5;color:#6A4A1F}
-.wnote b{font-weight:600;color:#C2410C}
-.wnote .i{flex:none;margin-top:1px;color:#E07A1F}
-.wl em.req{color:#E0503A}
-.werr{margin-top:6px;font-size:12px;color:#E0503A}
-.wfield.err,.wsel.err,.editor.err{border-color:#F0A497}
-.chips.err .chip{box-shadow:inset 0 0 0 1px #F0A497}
+.wnote{display:flex;gap:8px;align-items:flex-start;margin-top:12px;padding:12px 14px;border-radius:8px;background:#E5F6F1;font-size:13px;line-height:1.5;color:#329872}
+.wnote b{font-weight:600;color:#329872}
+.wnote .i{flex:none;margin-top:1px;color:#329872}
+.wl em.req{color:#329872}
+.werr{margin-top:6px;font-size:12px;color:#329872}
+.wfield.err,.wsel.err,.editor.err{border-color:#329872}
+.chips.err .chip{box-shadow:inset 0 0 0 1px #329872}
 .wsel .ph{color:#A6ACB1}
-.wsel select.empty{color:#A6ACB1}
+.wsel{position:relative}.wsel select.empty{color:transparent}
+.wsel .wph{position:absolute;left:14px;font-size:15px;color:#A6ACB1;pointer-events:none}
 .wfoot~.toast.msg{bottom:calc(84px + var(--sbot))}
 .wmd p{margin:12px 0 0;font-size:14px;line-height:1.6;color:#555}
-.wmd p b{color:#C2410C;font-weight:600}
+.wmd p b{color:#329872;font-weight:600}
 .wmd .sum{margin-top:14px;padding:12px 14px;border-radius:8px;background:#F8F9FA;font-size:13px;line-height:1.6;color:#555}
 .wmd .sum b{display:block;font-size:14px;color:#1E2420;font-weight:600}
 .wmd .bt2{display:flex;gap:8px;margin-top:18px}
@@ -405,7 +406,7 @@ body{display:flex;align-items:center;justify-content:center}
 .wimgs button{position:absolute;right:-6px;top:-6px;width:20px;height:20px;border-radius:10px;background:#555;color:#fff;display:grid;place-items:center}
 .wsum{margin-top:18px;padding:12px 14px;border-radius:8px;background:#F8F9FA;font-size:13px;line-height:1.6;color:#555}
 .wsum b{display:block;font-size:14px;font-weight:600;color:#1E2420}
-.wsum em{display:block;font-style:normal;color:#E0503A}
+.wsum em{display:block;font-style:normal;color:#329872}
 .wfoot{position:absolute;left:0;right:0;bottom:0;padding:12px 16px calc(12px + var(--sbot));background:#fff;border-top:1px solid #EEEFF0;display:flex;justify-content:flex-end;gap:8px;z-index:4}
 .wfoot button{height:44px;padding:0 22px;border-radius:8px;font-size:15px}
 .wfoot .no{background:#F4F5F7;color:#333}
@@ -711,7 +712,7 @@ class Phone{
     const t=e.target, s=this.s;
     if(t.classList.contains('q-input')){ s.q=t.value; this.q('.results').innerHTML=this.searchResults(); this.q('.sin').classList.toggle('has',!!t.value); }
     else if(t.dataset.lq!==undefined){ s.lq=t.value; s.lecPage=0; this.q('.lecres').innerHTML=this.lecList(); this.q('.pager').outerHTML=this.pager(); }
-    else if(t.dataset.wf){ s.wd[t.dataset.wf]=t.dataset.wf==='year'?(t.value?+t.value:null):t.value; if(t.dataset.wf==='year') t.classList.toggle('empty',!t.value); this.updateWrite(); }
+    else if(t.dataset.wf){ s.wd[t.dataset.wf]=t.dataset.wf==='year'?(t.value?+t.value:null):t.value; if(t.dataset.wf==='year'){ t.classList.toggle('empty',!t.value); const ph=t.parentElement.querySelector('.wph'); if(t.value) ph?.remove(); else if(!ph) t.insertAdjacentHTML('afterend','<span class="wph">수강년도 선택</span>'); } this.updateWrite(); }
     else if(t.dataset.w){
       s.draft[t.dataset.w]=(t.dataset.w==='from'||t.dataset.w==='to')?+t.value:t.value;
       const n=listFor(s,s.draft).length, sp=this.q('.sh-btns .ap span');   // 입력 중에도 결과 수 바로 갱신
@@ -976,7 +977,7 @@ class Phone{
         <div class="wl">과목 ${REQ}</div>${course}
         ${mineP.length?`<div class="wl2">내 과목에서 바로 고르기</div><div class="chips">${mineP.map((m,i)=>`<button class="chip ${w.course&&label(w.course)===label(m)?'on':''}" data-act="wCourse" data-i="${i}">${esc(m.n)} · ${esc(m.p)}</button>`).join('')}</div>`:''}
         <div class="wl">수강년도 ${REQ}</div>
-        <label class="wsel ${E('year')}" data-req="year"><select data-wf="year" class="${w.year?'':'empty'}"><option value="" ${w.year?'':'selected'}>수강년도 선택</option>${YEARS.slice().reverse().map(y=>`<option value="${y}" ${w.year===y?'selected':''}>${y}년</option>`).join('')}</select>${ic('chev',16)}</label>${ER('year')}
+        <label class="wsel ${E('year')}" data-req="year"><select data-wf="year" class="${w.year?'':'empty'}"><option value="" ${w.year?'':'selected'} style="color:#A6ACB1">수강년도 선택</option>${YEARS.slice().reverse().map(y=>`<option value="${y}" ${w.year===y?'selected':''} style="color:#333">${y}년</option>`).join('')}</select>${w.year?'':'<span class="wph">수강년도 선택</span>'}${ic('chev',16)}</label>${ER('year')}
         <div class="wl">학기 ${REQ}</div>
         <div class="chips ${E('sem')}" data-req="sem">${[1,2].map(n=>`<button class="chip ${w.sem===n?'on':''}" data-act="wSem" data-v="${n}">${n}학기</button>`).join('')}</div>${ER('sem')}
         <div class="wl">계보 종류 ${REQ}</div>
