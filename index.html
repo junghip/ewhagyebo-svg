@@ -340,19 +340,13 @@ body{display:flex;align-items:center;justify-content:center}
 .drawer .it{display:block;width:100%;text-align:left;height:50px;padding:0 22px;font-size:16px;color:#444}
 .drawer .it.cur{color:var(--g);font-weight:600}
 .drawer .it:active{background:#EEF0F2}
-/* 홈 > 이화 계보 바로가기 */
-.gyebo{display:block;width:calc(100% - 32px);margin:14px 16px 0;text-align:left;border-radius:12px;background:var(--gl);padding:16px 16px 14px}
-.gyebo .gt{display:flex;align-items:center;gap:10px}
-.gyebo .gic{width:38px;height:38px;border-radius:10px;background:var(--g);color:#fff;display:grid;place-items:center;flex:none}
-.gyebo .gtx{flex:1;min-width:0}
-.gyebo .gtx b{display:block;font-size:16px;font-weight:600;color:#1E2420}
-.gyebo .gtx small{display:block;margin-top:3px;font-size:13px;color:#5B6461}
-.gyebo .gnew{flex:none;font-size:12px;font-weight:600;color:var(--g);background:#fff;border-radius:11px;padding:3px 8px}
-.gyebo .gar{flex:none;display:flex;color:#6B7370;transform:scaleX(-1)}
-.gchips{display:flex;gap:6px;margin-top:12px;overflow-x:auto;scrollbar-width:none}
-.gchips::-webkit-scrollbar{display:none}
-.gchips span{flex:none;height:30px;padding:0 12px;border-radius:15px;background:#fff;font-size:13px;font-weight:500;color:#333;display:inline-flex;align-items:center}
-.gchips span.add{color:var(--g)}
+/* 홈 > 블록 메뉴 (비밀단어 / 이화 계보) */
+.hblocks{display:flex;gap:10px;margin:14px 16px 0;padding:12px;border-radius:16px;background:#F4F5F6}
+.hb{position:relative;flex:1;height:124px;border-radius:14px;background:#fff;text-align:left;padding:16px 14px 0;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start}
+.hb b{display:block;font-size:17px;line-height:1.3;font-weight:600;color:#1E2420;letter-spacing:-.3px}
+.hb small{display:block;margin-top:5px;font-size:13px;color:#8E949A}
+.hb .hi{position:absolute;right:10px;bottom:10px;display:flex}
+.hb:active{background:#F7F8F7}
 /* 읽은 계보 */
 .card.read .ct{color:#9AA19E;font-weight:400}
 .card.read .cp{color:#B4BAB7}
@@ -764,7 +758,7 @@ class Phone{
       case 'toastMine': clearTimeout(this.toastT); s.toast=false; s.tab='mine'; s.chip=s.mine.length?label(s.mine[s.mine.length-1]):'all'; s.selected=null; s.sort=null; fx.add('fade'); fx.add('cards'); break;
       case 'tab': if(s.tab===d.v) return; s.tab=d.v; s.sort=null; fx.add('cards'); fx.add('fadeBody'); break;
       case 'homeChip': s.view='list'; s.tab='mine'; s.chip=d.v; s.selected=null; s.sort=null; fx.add('fade'); fx.add('cards'); break;
-      case 'homeGyebo': s.view='list'; s.tab=s.mine.length?'mine':'all'; s.selected=null; s.sort=null; fx.add('fade'); fx.add('cards'); break;
+      case 'homeGyebo': s.view='list'; s.menu=false; fx.add('fade'); break;
       case 'goTT': s.view='tt'; s.menu=false; fx.add('fade'); break;
       case 'nav': {
         s.menu=false; s.drawer=false;
@@ -926,12 +920,11 @@ class Phone{
       <div style="height:20px"></div></div>${tabbar(0)}`;
   }
   gyeboShortcut(){
-    const s=this.s, nw=POSTS.filter(p=>NOW-p.created<3*86400e3&&!s.readIds.has(p.id)).length;
-    const mine=s.mine.length?`${s.mine.length}개 과목의 족보를 모아봐요`:'강의별 시험 족보를 확인해 보세요';
-    const book=`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H19v15H5.5A1.5 1.5 0 0 0 4 19.5z"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H19v-3"/><path d="M9 8h6"/></svg>`;
-    return `<button class="gyebo" data-act="homeGyebo"><div class="gt"><span class="gic">${book}</span><span class="gtx"><b>이화 계보</b><small>${mine}</small></span>
-      ${nw?`<span class="gnew">새 글 ${nw}</span>`:''}<span class="gar">${ic('back',18,2)}</span></div>
-      <div class="gchips">${s.mine.length?s.mine.map(m=>`<span data-act="homeChip" data-v="${esc(label(m))}">${esc(m.n)}</span>`).join(''):'<span data-act="homeGyebo">전체 계보</span><span class="add" data-act="goTT">+ 내 과목 추가</span>'}</div></button>`;
+    /* 홈 블록 메뉴 2개: 비밀단어(완료 상태) / 이화 계보(→ 이화 계보 목록) */
+    const key=`<svg width="46" height="46" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#E5F6F1"/><circle cx="19" cy="22" r="7" fill="none" stroke="#00A67F" stroke-width="3"/><path d="M24.5 26.5 34 36M30 32l3-3M33 35l2.5-2.5" stroke="#00A67F" stroke-width="3" stroke-linecap="round"/><circle cx="36" cy="13" r="7" fill="#00A67F"/><path d="M32.8 13l2.2 2.2 4-4.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    const book=`<svg width="46" height="46" viewBox="0 0 48 48"><rect x="9" y="7" width="28" height="34" rx="4" fill="#00A67F"/><rect x="13" y="7" width="24" height="30" rx="3" fill="#2FBF95"/><path d="M19 16h12M19 21h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M9 37a4 4 0 0 1 4-4h24v8H13a4 4 0 0 1-4-4z" fill="#E5F6F1"/><path d="M31 7v12l3-2 3 2V7" fill="#FFD166"/></svg>`;
+    return `<div class="hblocks"><button class="hb" data-act="msg" data-v="이번 달 비밀단어는 이미 입력했어요"><b>비밀단어<br>입력 완료!</b><small>(2026-11-16)</small><span class="hi">${key}</span></button>
+      <button class="hb" data-act="homeGyebo"><b>이화 계보</b><small>강의별 시험 족보</small><span class="hi">${book}</span></button></div>`;
   }
   postView(){
     const s=this.s, fx=this.fx, isIssue=String(s.postId).startsWith('i');
