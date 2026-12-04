@@ -347,6 +347,7 @@ body{display:flex;align-items:center;justify-content:center}
 .hb small{display:block;margin-top:5px;font-size:13px;color:#8E949A}
 .hb .hi{position:absolute;right:10px;bottom:10px;display:flex}
 .hb:active{background:#F7F8F7}
+.hb.big{flex:1.45}.hb.big b{font-size:20px}.hb.big small{font-size:14px}
 /* 읽은 계보 */
 .card.read .ct{color:#9AA19E;font-weight:400}
 .card.read .cp{color:#B4BAB7}
@@ -923,8 +924,8 @@ class Phone{
     /* 홈 블록 메뉴 2개: 비밀단어(완료 상태) / 이화 계보(→ 이화 계보 목록) */
     const key=`<svg width="46" height="46" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#E5F6F1"/><circle cx="19" cy="22" r="7" fill="none" stroke="#00A67F" stroke-width="3"/><path d="M24.5 26.5 34 36M30 32l3-3M33 35l2.5-2.5" stroke="#00A67F" stroke-width="3" stroke-linecap="round"/><circle cx="36" cy="13" r="7" fill="#00A67F"/><path d="M32.8 13l2.2 2.2 4-4.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
     const book=`<svg width="46" height="46" viewBox="0 0 48 48"><rect x="9" y="7" width="28" height="34" rx="4" fill="#00A67F"/><rect x="13" y="7" width="24" height="30" rx="3" fill="#2FBF95"/><path d="M19 16h12M19 21h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M9 37a4 4 0 0 1 4-4h24v8H13a4 4 0 0 1-4-4z" fill="#E5F6F1"/><path d="M31 7v12l3-2 3 2V7" fill="#FFD166"/></svg>`;
-    return `<div class="hblocks"><button class="hb" data-act="msg" data-v="이번 달 비밀단어는 이미 입력했어요"><b>비밀단어<br>입력 완료!</b><small>(2026-11-16)</small><span class="hi">${key}</span></button>
-      <button class="hb" data-act="homeGyebo"><b>이화 계보</b><small>강의별 시험 족보</small><span class="hi">${book}</span></button></div>`;
+    return `<div class="hblocks"><button class="hb big" data-act="homeGyebo"><b>이화 계보</b><small>강의별 시험 족보</small><span class="hi">${book.replace(/width="46" height="46"/,'width="60" height="60"')}</span></button>
+      <button class="hb" data-act="msg" data-v="이번 달 비밀단어는 이미 입력했어요"><b>비밀단어<br>입력 완료!</b><small>(2026-11-16)</small><span class="hi">${key}</span></button></div>`;
   }
   postView(){
     const s=this.s, fx=this.fx, isIssue=String(s.postId).startsWith('i');
