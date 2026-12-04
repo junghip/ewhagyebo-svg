@@ -416,6 +416,10 @@ body{display:flex;align-items:center;justify-content:center}
 @keyframes grow{from{transform:scaleY(0);opacity:0}to{transform:none;opacity:1}}
 
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* 컴퓨터에서 폰 화면 위에 마우스가 오면 커서 대신 터치 원 */
+.tcur{position:fixed;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(40,44,42,.18);border:1.5px solid rgba(255,255,255,.85);box-shadow:0 1px 6px rgba(0,0,0,.18);pointer-events:none;z-index:9999;opacity:0;transition:opacity .15s,transform .12s,background .12s;will-change:left,top}
+.tcur.on{opacity:1}.tcur.down{transform:scale(.78);background:rgba(40,44,42,.32)}
+@media (hover:hover) and (pointer:fine) and (min-width:501px){ .phone,.phone *{cursor:none!important} }
 </style>
 </head>
 <body>
@@ -1037,6 +1041,18 @@ addEventListener('hashchange',fromHash); fromHash();
 const dev=document.querySelector('.device');
 const fit=()=>{ dev.style.transform=innerWidth<=500?'':`scale(${Math.min(1,(innerHeight-60)/876,(innerWidth-32)/417)})`; };
 addEventListener('resize',fit); fit();
+/* 터치 원 커서: 마우스(정밀 포인터)가 있는 컴퓨터에서만 */
+if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+  const ph=document.getElementById('phone'), tc=document.createElement('div'); tc.className='tcur'; document.body.appendChild(tc);
+  const mob=()=>innerWidth<=500;
+  const sz=()=>{ const k=ph.getBoundingClientRect().width/ph.offsetWidth||1; tc.style.width=tc.style.height=44*k+'px'; tc.style.margin=`${-22*k}px 0 0 ${-22*k}px`; };
+  ph.addEventListener('pointerenter',e=>{ if(e.pointerType!=='mouse'||mob()) return; sz(); tc.classList.add('on'); });
+  ph.addEventListener('pointerleave',()=>tc.classList.remove('on','down'));
+  ph.addEventListener('pointermove',e=>{ if(e.pointerType!=='mouse'||mob()) return; tc.style.left=e.clientX+'px'; tc.style.top=e.clientY+'px'; tc.classList.add('on'); });
+  ph.addEventListener('pointerdown',e=>{ if(e.pointerType==='mouse') tc.classList.add('down'); });
+  addEventListener('pointerup',()=>tc.classList.remove('down'));
+  addEventListener('resize',()=>tc.classList.contains('on')&&sz());
+}
 </script>
 </body>
 </html>
